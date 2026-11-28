@@ -601,3 +601,4 @@ body.dua-facil .pau-texto{font-size:19px;text-align:left}
 .prog-sub{font-size:14px;font-weight:400;color:#5A4A35}
 .prog-todo{margin:10px 0 0;font-weight:600}
 .prog-todo a{color:var(--rojo)}
+.cab-pag + #programaciones{padding-top:28px}
