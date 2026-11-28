@@ -56,6 +56,24 @@
 
 <section class="pau">
   <div class="wrap">
+    <div class="dua-barra" role="group" aria-label="Opciones de lectura">
+      <span>Estudia a tu manera:</span>
+      <button type="button" data-dua="menos" aria-label="Letra más pequeña">A−</button>
+      <button type="button" data-dua="mas" aria-label="Letra más grande">A+</button>
+      <button type="button" data-dua="facil" aria-pressed="false">Letra fácil de leer</button>
+      <button type="button" data-dua="oir">Escuchar el texto</button>
+    </div>
+    <div class="dua-resumen">
+      <h2>En pocas palabras</h2>
+      <p>Horacio aconseja a Leucónoe que no intente saber cuánto vivirá consultando a los astrólogos: hay que aceptar lo que venga, disfrutar del presente y no confiar en el mañana.</p>
+      <ul><li>No consultes el futuro: no es lícito saberlo.</li><li>Acepta lo que venga, sea mucho o poco tiempo.</li><li>Sé sensata: filtra el vino, recorta las esperanzas largas.</li><li>"Carpe diem": aprovecha el día.</li></ul>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Antes de leer: palabras clave</h2>
+      <dl class="dua-glosario"><dt>Leucónoe</dt><dd>Muchacha a la que se dirige el poema.</dd><dt>Cálculos babilonios</dt><dd>Horóscopos de los astrólogos caldeos.</dd><dt>Epicureísmo</dt><dd>Filosofía que busca el placer sereno y la tranquilidad.</dd></dl>
+    </div>
+
     <div class="pau-bloque">
       <h2>El texto traducido</h2>
       <p class="pau-contexto">Contexto: Horacio aconseja a Leucónoe que no intente averiguar el futuro con la astrología y que disfrute del presente.</p>
@@ -72,6 +90,15 @@
       <h2>Guía para comentarlo</h2>
       <p>Las cuestiones siguen las posibles preguntas que propone la coordinación de Latín II. Intenta contestarlas antes de abrir la respuesta orientativa.</p>
       <div class="faq-pau"><details><summary>1. Identifica la obra y el autor</summary><div class="resp"><p>Es la oda 11 del libro I de las <em>Odas</em> (<em>Carmina</em>) de <strong>Quinto Horacio Flaco</strong> (65-8 a. C.), nacido en Venusia, hijo de un liberto. Estudió en Roma y en Atenas, luchó en Filipos con Bruto y, tras la derrota, Virgilio lo presentó a <strong>Mecenas</strong>, que le regaló una finca en la Sabina. Fue el poeta oficial de la época de Augusto. Escribió <em>Epodos</em>, <em>Sátiras</em>, <em>Odas</em> (cuatro libros), <em>Epístolas</em> y el <em>Arte poética</em>.</p></div></details><details><summary>2. ¿A qué género pertenece? Explica sus características</summary><div class="resp"><p>Es <strong>lírica</strong>: poesía en primera persona, breve y en metros griegos, que expresa sentimientos y reflexiones. Horacio se presenta como el continuador en latín de Alceo y Safo. Rasgos del texto:</p><ul><li><strong>Apóstrofe</strong> a una destinataria, Leucónoe, con imperativos: "no preguntes", "sé sensata", "aprovecha".</li><li><strong>Reflexión moral</strong> sobre la vida, propia de la lírica de Horacio, influida por el epicureísmo.</li><li><strong>Imagen de la naturaleza</strong>: el invierno que rompe el mar contra los acantilados.</li><li><strong>Final memorable</strong>, en forma de sentencia: <em>carpe diem quam minimum credula postero</em>.</li></ul></div></details><details><summary>3. ¿Qué tópicos literarios aparecen? ¿Qué influencia han tenido?</summary><div class="resp"><p>Es el poema que da nombre al <strong><em>carpe diem</em></strong> ("aprovecha el día"): como no sabemos cuándo moriremos, hay que disfrutar del presente. Va unido al <strong><em>tempus fugit</em></strong> ("habrá huido el tiempo envidioso") y a la <strong>brevedad de la vida</strong> (<em>spatio brevi</em>). El tópico se repite en toda la literatura europea: Garcilaso ("coged de vuestra alegre primavera / el dulce fruto"), Góngora ("Mientras por competir con tu cabello"), Ronsard o el cine (<em>El club de los poetas muertos</em>).</p></div></details><details><summary>4. ¿Cuál es el tema? ¿Quién es Leucónoe?</summary><div class="resp"><p>El tema es la <strong>invitación a disfrutar del presente</strong> sin preocuparse por el futuro, que solo conocen los dioses. Leucónoe es una mujer, probablemente imaginaria (su nombre griego significa quizá "mente clara" o "mente ingenua"), que consulta a los astrólogos babilonios (los "caldeos"), muy de moda en Roma, para saber cuánto vivirá.</p></div></details></div>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Escribe tu comentario</h2>
+      <p>Contesta aquí las cuestiones de la guía con tus propias palabras. Lo que escribas se guarda solo en este navegador y puedes descargarlo. Si lo prefieres, hazlo a mano, como en el examen, y usa la lista para revisarlo.</p>
+      <label for="dua-comentario" class="vh">Tu comentario</label>
+      <textarea id="dua-comentario" spellcheck="true"></textarea>
+      <ul class="dua-check"><li><label><input type="checkbox"> He identificado la obra y el autor, con su época.</label></li><li><label><input type="checkbox"> He dicho el género y he explicado dos rasgos con ejemplos del texto.</label></li><li><label><input type="checkbox"> He comentado los tópicos o ideas principales.</label></li><li><label><input type="checkbox"> He respondido a la cuestión sobre el contenido o los personajes.</label></li><li><label><input type="checkbox"> He repasado la ortografía y la presentación.</label></li></ul>
+      <p><button type="button" class="btn btn-ocre" id="dua-descargar">Descargar mi comentario</button></p>
     </div>
 
     <div class="pau-bloque">
@@ -103,6 +130,7 @@ if(res===qs.length&&ok===qs.length)fiesta()});
 f.querySelectorAll('.q-exp').forEach(function(x){x.dataset.e=x.textContent});
 document.getElementById('quiz-otra').addEventListener('click',function(){f.reset();f.querySelectorAll('.q').forEach(function(q){q.classList.remove('bien','mal');q.querySelector('.q-exp').hidden=true});r.textContent=''});})();
 </script>
+<script src="../dua.js" defer></script>
 </main>
 
 <div class="greca" aria-hidden="true"></div>
