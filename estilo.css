@@ -530,3 +530,18 @@ header.top nav a[aria-current="page"]{color:#F0C98A}
 .ref-fichas{margin-top:20px}
 @media (max-width:700px){.ref-juego{grid-template-columns:1fr}.ref-marcador{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .ref-ficha-cat{font-family:var(--sans);font-size:13px;font-weight:500;color:var(--ocre-osc);margin-left:8px}
+/* Latín II en la PAU */
+.pau-lat{margin:14px 0 0;background:#FBF6EE;border:1px solid var(--ocre);border-left:5px solid var(--ocre-osc)}
+.pau-lat summary{cursor:pointer;padding:12px 18px;font-family:var(--serif);font-size:20px;font-weight:600;color:var(--rojo-osc)}
+.pau-lat .pau-lat-txt{margin:0 14px 10px;background:#fff;font-style:italic}
+.pau-lat .pau-fuente{margin:0 18px 14px}
+.pau-lat-txt.verso .lat-l{display:block;padding-left:3.2em;text-indent:-3.2em;margin:0 0 2px}
+.pau-lat-txt.verso .v{display:inline-block;width:2.6em;margin-right:.6em;text-align:right;font-style:normal;vertical-align:baseline}
+.pau-lat-txt .v-oculto{visibility:hidden}
+.pau-lat-txt .lat-sep,.pau-lat-txt .lat-lag{color:var(--ocre-osc);font-style:normal}
+.pau-lat-txt .lat-sep{text-align:center;padding:6px 0}
+.pau-tabla .pau-gen th{background:var(--negro);color:var(--marfil);font-family:var(--serif);font-size:19px;letter-spacing:.03em}
+.ref-grupo{font-size:clamp(24px,3vw,30px);margin:28px 0 12px}
+.pau-cambio{margin-top:14px}.pau-cambio a{color:var(--ocre);font-weight:600}
+.pau-nav{line-height:1.8}
+.quiz .q.mal .q-exp{color:#7A1F17}
