@@ -602,3 +602,18 @@ body.dua-facil .pau-texto{font-size:19px;text-align:left}
 .prog-todo{margin:10px 0 0;font-weight:600}
 .prog-todo a{color:var(--rojo)}
 .cab-pag + #programaciones{padding-top:28px}
+/* Mochuelo junto al nombre, en la cabecera */
+.marca{flex-direction:row;align-items:center;gap:14px}
+.marca-txt{display:flex;flex-direction:column;line-height:1.1}
+.marca-logo{flex:none;display:flex;align-items:center;justify-content:center;width:78px;height:78px;border-radius:50%;background:var(--marfil);border:3px solid var(--ocre)}
+.marca-logo img{height:62px;width:auto}
+@media (max-width:620px){.marca-logo{width:60px;height:60px}.marca-logo img{height:47px}}
+.marca .marca-txt{font-family:inherit;font-size:inherit;letter-spacing:0;color:var(--marfil)}
+.marca .marca-txt span{font-family:var(--sc);font-size:15px;letter-spacing:.16em;color:var(--ocre)}
+.marca-logo{width:68px;height:68px}.marca-logo img{height:54px}
+header.top .wrap{gap:10px 20px}
+@media (min-width:621px){header.top nav{gap:4px 13px}}
+.marca{gap:10px}
+.marca-logo{width:60px;height:60px;border-width:2.5px}.marca-logo img{height:48px}
+.marca .marca-txt span{letter-spacing:.1em}
+@media (min-width:621px){header.top nav{gap:4px 12px}}
