@@ -500,3 +500,33 @@ header.top nav a[aria-current="page"]{color:#F0C98A}
 .quiz button{cursor:pointer;border:0;font-family:var(--sans)}
 .quiz .quiz-otra{background:transparent;border:1.5px solid var(--rojo);color:var(--rojo)}
 .cab-pag .eyebrow a{color:inherit}
+
+/* Juego de referentes */
+.ref-marcador{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:900px;margin-bottom:18px}
+.ref-marcador div{background:var(--negro);color:var(--marfil);text-align:center;padding:10px 6px}
+.ref-marcador span{display:block;font-family:var(--serif);font-size:34px;font-weight:700;color:var(--ocre);line-height:1}
+.ref-marcador small{font-size:13px}
+.ref-pasos{max-width:900px;padding-left:22px}
+.ref-juego{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:1000px}
+.ref-col{display:flex;flex-direction:column;gap:12px}
+.ref-nombre{background:#FBF6EE;border:1px solid var(--ocre);padding:10px}
+.ref-nombre.bien{border:2px solid #1E5B2E;background:#EEF6EC}.ref-nombre.mal{border:2px solid var(--rojo);background:#FBEDEA}
+.ref-btn,.ref-rasgo{display:block;width:100%;text-align:left;font-family:var(--sans);font-size:17px;padding:12px 14px;background:#fff;border:2px solid var(--marfil-2);cursor:pointer;color:var(--tinta)}
+.ref-btn{font-family:var(--serif);font-size:23px;font-weight:700;color:var(--rojo-osc)}
+.ref-btn[aria-pressed="true"]{outline:3px solid var(--ocre);background:#FFF6E3}
+.ref-rasgo{min-height:64px}
+.ref-btn:hover,.ref-rasgo:hover{border-color:var(--ocre)}
+.ref-cats{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.ref-cat{font-size:13.5px;padding:6px 10px;border:1px solid var(--ocre-osc);background:transparent;color:var(--ocre-osc);border-radius:16px;cursor:pointer;font-family:var(--sans)}
+.ref-cat[aria-pressed="true"]{background:var(--ocre-osc);color:#fff}
+.ref-fb{margin:6px 0 0;font-size:15px}
+.ref-pie{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0 40px}
+.ref-pie button{cursor:pointer;border:0;font-family:var(--sans)}
+.ref-pie .quiz-otra{background:transparent;border:1.5px solid var(--rojo);color:var(--rojo)}
+.ref-res{font-weight:600;margin:0;font-size:18px}
+.ref-fiesta{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:30}
+.ref-fiesta i{position:absolute;top:-12px;width:10px;height:14px;animation:caer 2.2s ease-in forwards}
+@keyframes caer{to{transform:translateY(105vh) rotate(540deg)}}
+.ref-fichas{margin-top:20px}
+@media (max-width:700px){.ref-juego{grid-template-columns:1fr}.ref-marcador{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ref-ficha-cat{font-family:var(--sans);font-size:13px;font-weight:500;color:var(--ocre-osc);margin-left:8px}
