@@ -48,7 +48,7 @@
 <main id="contenido">
 <section class="cab-pag">
   <div class="wrap">
-    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 2</p>
+    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 2 · Épica</p>
     <h1>Ulises y el cíclope Polifemo</h1>
     <p class="intro">Homero, <i>Odisea</i>, canto IX, versos 360-398. Épica.</p>
   </div>
@@ -56,6 +56,24 @@
 
 <section class="pau">
   <div class="wrap">
+    <div class="dua-barra" role="group" aria-label="Opciones de lectura">
+      <span>Estudia a tu manera:</span>
+      <button type="button" data-dua="menos" aria-label="Letra más pequeña">A−</button>
+      <button type="button" data-dua="mas" aria-label="Letra más grande">A+</button>
+      <button type="button" data-dua="facil" aria-pressed="false">Letra fácil de leer</button>
+      <button type="button" data-dua="oir">Escuchar el texto</button>
+    </div>
+    <div class="dua-resumen">
+      <h2>En pocas palabras</h2>
+      <p>Ulises emborracha al cíclope Polifemo, le dice que se llama "Nadie" y, cuando se duerme, le clava en el único ojo una estaca ardiendo. Cuando los otros cíclopes acuden a sus gritos, Polifemo responde que "Nadie" lo está matando, y se marchan.</p>
+      <ul><li>Ulises da vino al cíclope para dormirlo.</li><li>El engaño del nombre: "Nadie".</li><li>La estaca al rojo en el ojo, con un símil del herrero.</li><li>Los otros cíclopes no lo ayudan: "Nadie me mata".</li></ul>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Antes de leer: palabras clave</h2>
+      <dl class="dua-glosario"><dt>Cíclope</dt><dd>Gigante con un solo ojo; Polifemo es hijo de Poseidón.</dd><dt>Métis</dt><dd>Astucia, la gran virtud de Ulises.</dd><dt>Símil</dt><dd>Comparación larga típica de la épica.</dd></dl>
+    </div>
+
     <div class="pau-bloque">
       <h2>El texto</h2>
       <p class="pau-contexto">Contexto: Ulises cuenta a los feacios cómo quedó atrapado con sus compañeros en la cueva del cíclope Polifemo, que ya ha devorado a varios de ellos. Ha emborrachado al gigante con un vino muy fuerte.</p>
@@ -84,6 +102,15 @@
     </div>
 
     <div class="pau-bloque">
+      <h2>Escribe tu comentario</h2>
+      <p>Contesta aquí las cuestiones de la guía con tus propias palabras. Lo que escribas se guarda solo en este navegador y puedes descargarlo. Si lo prefieres, hazlo a mano, como en el examen, y usa la lista para revisarlo.</p>
+      <label for="dua-comentario" class="vh">Tu comentario</label>
+      <textarea id="dua-comentario" spellcheck="true"></textarea>
+      <ul class="dua-check"><li><label><input type="checkbox"> He dicho el género y lo he justificado.</label></li><li><label><input type="checkbox"> He identificado el autor y su época.</label></li><li><label><input type="checkbox"> He explicado los rasgos del género con un ejemplo del texto.</label></li><li><label><input type="checkbox"> He respondido a la cuestión sobre el contenido o los personajes.</label></li><li><label><input type="checkbox"> He repasado la ortografía y la presentación.</label></li></ul>
+      <p><button type="button" class="btn btn-ocre" id="dua-descargar">Descargar mi comentario</button></p>
+    </div>
+
+    <div class="pau-bloque">
       <h2>Cuestionario</h2>
       <p>6 preguntas. Marca una respuesta en cada una y pulsa "Comprobar".</p>
       <form class="quiz" id="quiz" novalidate>
@@ -108,6 +135,7 @@ if(s){res++;if(s.value==='1'){ok++;q.classList.add('bien')}else q.classList.add(
 r.textContent=res<qs.length?'Has respondido '+res+' de '+qs.length+'. Aciertos: '+ok+'.':'Aciertos: '+ok+' de '+qs.length+'.'});
 document.getElementById('quiz-otra').addEventListener('click',function(){f.reset();f.querySelectorAll('.q').forEach(function(q){q.classList.remove('bien','mal');q.querySelector('.q-exp').hidden=true});r.textContent=''});})();
 </script>
+<script src="dua.js" defer></script>
 </main>
 
 <div class="greca" aria-hidden="true"></div>

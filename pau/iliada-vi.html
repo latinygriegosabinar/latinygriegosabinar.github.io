@@ -48,7 +48,7 @@
 <main id="contenido">
 <section class="cab-pag">
   <div class="wrap">
-    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 1</p>
+    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 1 · Épica</p>
     <h1>Despedida de Héctor y Andrómaca</h1>
     <p class="intro">Homero, <i>Ilíada</i>, canto VI, versos 392-416. Épica.</p>
   </div>
@@ -56,6 +56,24 @@
 
 <section class="pau">
   <div class="wrap">
+    <div class="dua-barra" role="group" aria-label="Opciones de lectura">
+      <span>Estudia a tu manera:</span>
+      <button type="button" data-dua="menos" aria-label="Letra más pequeña">A−</button>
+      <button type="button" data-dua="mas" aria-label="Letra más grande">A+</button>
+      <button type="button" data-dua="facil" aria-pressed="false">Letra fácil de leer</button>
+      <button type="button" data-dua="oir">Escuchar el texto</button>
+    </div>
+    <div class="dua-resumen">
+      <h2>En pocas palabras</h2>
+      <p>Héctor se despide de su esposa Andrómaca y de su hijo pequeño, Astianacte, junto a las puertas Esceas de Troya, antes de volver a la batalla. Andrómaca llora y le pide que no la deje viuda: él es ahora para ella padre, madre, hermano y esposo.</p>
+      <ul><li>Encuentro junto a las puertas Esceas.</li><li>El niño se llama Astianacte, "señor de la ciudad", porque su padre defiende Troya.</li><li>Aquiles mató al padre y a los hermanos de Andrómaca.</li><li>"Héctor, tú eres para mí padre, madre, hermano y esposo".</li></ul>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Antes de leer: palabras clave</h2>
+      <dl class="dua-glosario"><dt>Puertas Esceas</dt><dd>Puertas principales de la muralla de Troya.</dd><dt>Ilión</dt><dd>Otro nombre de Troya.</dd><dt>Epíteto</dt><dd>Adjetivo fijo que acompaña a un nombre: "Héctor, el de tremolante casco".</dd><dt>Hexámetro dactílico</dt><dd>Verso de la épica griega.</dd></dl>
+    </div>
+
     <div class="pau-bloque">
       <h2>El texto</h2>
       <p class="pau-contexto">Contexto: la guerra va mal para los troyanos. Héctor ha vuelto un momento a la ciudad y, antes de regresar al combate, busca a su esposa. La encuentra junto a las puertas de la muralla.</p>
@@ -85,6 +103,15 @@
     </div>
 
     <div class="pau-bloque">
+      <h2>Escribe tu comentario</h2>
+      <p>Contesta aquí las cuestiones de la guía con tus propias palabras. Lo que escribas se guarda solo en este navegador y puedes descargarlo. Si lo prefieres, hazlo a mano, como en el examen, y usa la lista para revisarlo.</p>
+      <label for="dua-comentario" class="vh">Tu comentario</label>
+      <textarea id="dua-comentario" spellcheck="true"></textarea>
+      <ul class="dua-check"><li><label><input type="checkbox"> He dicho el género y lo he justificado.</label></li><li><label><input type="checkbox"> He identificado el autor y su época.</label></li><li><label><input type="checkbox"> He explicado los rasgos del género con un ejemplo del texto.</label></li><li><label><input type="checkbox"> He respondido a la cuestión sobre el contenido o los personajes.</label></li><li><label><input type="checkbox"> He repasado la ortografía y la presentación.</label></li></ul>
+      <p><button type="button" class="btn btn-ocre" id="dua-descargar">Descargar mi comentario</button></p>
+    </div>
+
+    <div class="pau-bloque">
       <h2>Cuestionario</h2>
       <p>Ocho preguntas. Marca una respuesta en cada una y pulsa "Comprobar".</p>
       <form class="quiz" id="quiz" novalidate>
@@ -111,6 +138,7 @@ if(s){res++;if(s.value==='1'){ok++;q.classList.add('bien')}else q.classList.add(
 r.textContent=res<qs.length?'Has respondido '+res+' de '+qs.length+'. Aciertos: '+ok+'.':'Aciertos: '+ok+' de '+qs.length+'.'});
 document.getElementById('quiz-otra').addEventListener('click',function(){f.reset();f.querySelectorAll('.q').forEach(function(q){q.classList.remove('bien','mal');q.querySelector('.q-exp').hidden=true});r.textContent=''});})();
 </script>
+<script src="dua.js" defer></script>
 </main>
 
 <div class="greca" aria-hidden="true"></div>

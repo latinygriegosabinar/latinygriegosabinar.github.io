@@ -48,7 +48,7 @@
 <main id="contenido">
 <section class="cab-pag">
   <div class="wrap">
-    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 8</p>
+    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 8 · Lírica</p>
     <h1>Me parece igual a los dioses</h1>
     <p class="intro">Safo de Lesbos, fragmento 2 D. Lírica.</p>
   </div>
@@ -56,6 +56,24 @@
 
 <section class="pau">
   <div class="wrap">
+    <div class="dua-barra" role="group" aria-label="Opciones de lectura">
+      <span>Estudia a tu manera:</span>
+      <button type="button" data-dua="menos" aria-label="Letra más pequeña">A−</button>
+      <button type="button" data-dua="mas" aria-label="Letra más grande">A+</button>
+      <button type="button" data-dua="facil" aria-pressed="false">Letra fácil de leer</button>
+      <button type="button" data-dua="oir">Escuchar el texto</button>
+    </div>
+    <div class="dua-resumen">
+      <h2>En pocas palabras</h2>
+      <p>Safo dice que le parece igual a los dioses el hombre que está sentado junto a la mujer que ella ama y la oye reír. Ella, al verla, siente que le falla todo el cuerpo: la voz, la vista, el oído, y se cree a punto de morir.</p>
+      <ul><li>Los celos y la admiración por el hombre que está junto a ella.</li><li>Síntomas físicos del amor: fuego, sudor, temblor, palidez.</li><li>"Me parezco poco menos que muerta".</li><li>Catulo imitó este poema en su poema 51.</li></ul>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Antes de leer: palabras clave</h2>
+      <dl class="dua-glosario"><dt>Síntomas del amor</dt><dd>Descripción física del enamoramiento, tópico que nace aquí.</dd><dt>Lesbos</dt><dd>Isla de Safo, en el mar Egeo.</dd><dt>Monodia</dt><dd>Canto para una sola voz.</dd></dl>
+    </div>
+
     <div class="pau-bloque">
       <h2>El texto</h2>
       <p class="pau-contexto">Contexto: la poeta contempla a la muchacha que ama mientras esta habla y ríe con un hombre, y describe lo que siente.</p>
@@ -76,6 +94,15 @@
         <details><summary>3. Explica los rasgos del género con ejemplos del texto</summary><div class="resp"><ul><li><strong>Primera persona y emoción intensa:</strong> "me sobresalta el corazón", "me parece que estoy a punto de morir".</li><li><strong>Descripción de los síntomas del amor:</strong> la voz que no sale, el fuego bajo la piel, la vista nublada, el zumbido en los oídos, el sudor, el temblor y la palidez.</li><li><strong>Comparaciones:</strong> "igual a los dioses", "más pálida que la hierba".</li><li><strong>Brevedad y estrofas</strong> pensadas para el canto.</li></ul></div></details>
         <details><summary>4. ¿Cómo describe Safo el amor?</summary><div class="resp"><p>Como una <strong>experiencia física y casi una enfermedad</strong>: ver a la amada le quita la voz, la vista y el oído, le provoca fuego, sudor, temblor y palidez, hasta sentirse al borde de la muerte. El hombre que está junto a la muchacha le parece "igual a los dioses" porque puede escucharla sin perder el sentido. Es uno de los poemas de amor más imitados de la literatura: lo tradujo Catulo al latín.</p></div></details>
       </div>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Escribe tu comentario</h2>
+      <p>Contesta aquí las cuestiones de la guía con tus propias palabras. Lo que escribas se guarda solo en este navegador y puedes descargarlo. Si lo prefieres, hazlo a mano, como en el examen, y usa la lista para revisarlo.</p>
+      <label for="dua-comentario" class="vh">Tu comentario</label>
+      <textarea id="dua-comentario" spellcheck="true"></textarea>
+      <ul class="dua-check"><li><label><input type="checkbox"> He dicho el género y lo he justificado.</label></li><li><label><input type="checkbox"> He identificado el autor y su época.</label></li><li><label><input type="checkbox"> He explicado los rasgos del género con un ejemplo del texto.</label></li><li><label><input type="checkbox"> He respondido a la cuestión sobre el contenido o los personajes.</label></li><li><label><input type="checkbox"> He repasado la ortografía y la presentación.</label></li></ul>
+      <p><button type="button" class="btn btn-ocre" id="dua-descargar">Descargar mi comentario</button></p>
     </div>
 
     <div class="pau-bloque">
@@ -103,6 +130,7 @@ if(s){res++;if(s.value==='1'){ok++;q.classList.add('bien')}else q.classList.add(
 r.textContent=res<qs.length?'Has respondido '+res+' de '+qs.length+'. Aciertos: '+ok+'.':'Aciertos: '+ok+' de '+qs.length+'.'});
 document.getElementById('quiz-otra').addEventListener('click',function(){f.reset();f.querySelectorAll('.q').forEach(function(q){q.classList.remove('bien','mal');q.querySelector('.q-exp').hidden=true});r.textContent=''});})();
 </script>
+<script src="dua.js" defer></script>
 </main>
 
 <div class="greca" aria-hidden="true"></div>

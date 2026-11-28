@@ -48,7 +48,7 @@
 <main id="contenido">
 <section class="cab-pag">
   <div class="wrap">
-    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 7</p>
+    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 7 · Lírica</p>
     <h1>Himno a Afrodita</h1>
     <p class="intro">Safo de Lesbos, fragmento 1. Lírica.</p>
   </div>
@@ -56,6 +56,24 @@
 
 <section class="pau">
   <div class="wrap">
+    <div class="dua-barra" role="group" aria-label="Opciones de lectura">
+      <span>Estudia a tu manera:</span>
+      <button type="button" data-dua="menos" aria-label="Letra más pequeña">A−</button>
+      <button type="button" data-dua="mas" aria-label="Letra más grande">A+</button>
+      <button type="button" data-dua="facil" aria-pressed="false">Letra fácil de leer</button>
+      <button type="button" data-dua="oir">Escuchar el texto</button>
+    </div>
+    <div class="dua-resumen">
+      <h2>En pocas palabras</h2>
+      <p>Safo, que sufre por un amor no correspondido, pide ayuda a Afrodita y recuerda cómo la diosa ya bajó otras veces en su carro, sonriendo, para preguntarle qué le pasaba y prometerle que la amada acabaría queriéndola.</p>
+      <ul><li>Es un himno: invocación, recuerdo de ayudas anteriores y petición.</li><li>Afrodita baja del cielo en un carro tirado por gorriones.</li><li>La diosa habla con Safo en estilo directo.</li><li>"Sé tú mi aliada": el amor como una guerra.</li></ul>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Antes de leer: palabras clave</h2>
+      <dl class="dua-glosario"><dt>Himno</dt><dd>Poema de súplica a una divinidad.</dd><dt>Estrofa sáfica</dt><dd>Tres versos sáficos y un adónico.</dd><dt>Lírica monódica</dt><dd>Poesía para cantar una sola voz con la lira.</dd></dl>
+    </div>
+
     <div class="pau-bloque">
       <h2>El texto</h2>
       <p class="pau-contexto">Contexto: la poeta, que sufre por un amor no correspondido, pide ayuda a Afrodita, diosa del amor, y recuerda que ya la socorrió otras veces.</p>
@@ -80,6 +98,15 @@
         <details><summary>3. Explica los rasgos del género con ejemplos del texto</summary><div class="resp"><ul><li><strong>Primera persona y sentimientos:</strong> la poeta habla de sí misma y de su sufrimiento amoroso ("no me abatas el alma", "mi alma enloquecida"); incluso se nombra: "¿Quién, Safo, te hace daño?".</li><li><strong>Forma de himno o plegaria:</strong> invocación a la diosa con epítetos ("la del trono de mil colores", "hija de Zeus, tejedora de engaños"), recuerdo de ayudas anteriores ("si alguna vez, en otro tiempo…") y petición final ("ven a mí también ahora").</li><li><strong>Brevedad y estrofas:</strong> siete estrofas sáficas, pensadas para el canto.</li><li><strong>Imágenes vivas:</strong> el carro de oro tirado por gorriones y la diosa sonriente.</li></ul></div></details>
         <details><summary>4. ¿Por qué se invoca a Afrodita?</summary><div class="resp"><p>Porque es la <strong>diosa del amor</strong> y la poeta sufre por una persona que no le corresponde. Le pide que vuelva a ayudarla, como ya hizo otras veces, y que haga que esa persona la ame. Al final le pide que sea su "aliada": una palabra del lenguaje de la guerra que presenta el amor como una batalla.</p></div></details>
       </div>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Escribe tu comentario</h2>
+      <p>Contesta aquí las cuestiones de la guía con tus propias palabras. Lo que escribas se guarda solo en este navegador y puedes descargarlo. Si lo prefieres, hazlo a mano, como en el examen, y usa la lista para revisarlo.</p>
+      <label for="dua-comentario" class="vh">Tu comentario</label>
+      <textarea id="dua-comentario" spellcheck="true"></textarea>
+      <ul class="dua-check"><li><label><input type="checkbox"> He dicho el género y lo he justificado.</label></li><li><label><input type="checkbox"> He identificado el autor y su época.</label></li><li><label><input type="checkbox"> He explicado los rasgos del género con un ejemplo del texto.</label></li><li><label><input type="checkbox"> He respondido a la cuestión sobre el contenido o los personajes.</label></li><li><label><input type="checkbox"> He repasado la ortografía y la presentación.</label></li></ul>
+      <p><button type="button" class="btn btn-ocre" id="dua-descargar">Descargar mi comentario</button></p>
     </div>
 
     <div class="pau-bloque">
@@ -109,6 +136,7 @@ if(s){res++;if(s.value==='1'){ok++;q.classList.add('bien')}else q.classList.add(
 r.textContent=res<qs.length?'Has respondido '+res+' de '+qs.length+'. Aciertos: '+ok+'.':'Aciertos: '+ok+' de '+qs.length+'.'});
 document.getElementById('quiz-otra').addEventListener('click',function(){f.reset();f.querySelectorAll('.q').forEach(function(q){q.classList.remove('bien','mal');q.querySelector('.q-exp').hidden=true});r.textContent=''});})();
 </script>
+<script src="dua.js" defer></script>
 </main>
 
 <div class="greca" aria-hidden="true"></div>
