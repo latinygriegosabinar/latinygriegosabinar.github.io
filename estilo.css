@@ -469,3 +469,34 @@ header.top nav a[aria-current="page"]{color:#F0C98A}
   .banda:not(.entera) img{animation:acercar 40s ease-in-out infinite alternate;transform-origin:50% 50%}
   @keyframes acercar{from{transform:scale(1)}to{transform:scale(1.08)}}
 }
+
+/* Preparar la PAU */
+.pau{padding:48px 0 72px}
+.pau-bloque{max-width:900px;margin:0 0 48px}
+.pau-bloque h2{font-size:clamp(30px,4vw,42px);margin-bottom:14px}
+.pau-lista{padding-left:22px}.pau-lista li{margin-bottom:8px}
+.pau-aviso{background:#FBF6EE;border-left:5px solid var(--ocre);padding:12px 16px}
+.pau-fuente{font-size:15px;color:#4A3F35}
+.pau-tabla-caja{overflow-x:auto}
+.pau-tabla{border-collapse:collapse;width:100%;font-size:16px;background:#FBF6EE}
+.pau-tabla th,.pau-tabla td{border:1px solid var(--ocre);padding:8px 10px;text-align:left;vertical-align:top}
+.pau-tabla th{background:var(--marfil-2);font-weight:600}
+.pau-ok{color:#1E5B2E;font-weight:600}.pau-prox{color:#4A3F35}
+.pau-contexto{font-style:italic}
+.pau-texto{background:#FBF6EE;border:1px solid var(--ocre);padding:18px 22px;font-family:var(--serif);font-size:21px;line-height:1.55}
+.pau-texto p{margin:0 0 12px}.pau-texto .v{font-family:var(--sans);font-size:12px;color:var(--ocre-osc);margin-right:8px;vertical-align:super}
+.faq-pau{display:flex;flex-direction:column;gap:10px}
+.faq-pau details{background:#FBF6EE;border:1px solid var(--ocre);border-left:5px solid var(--rojo)}
+.faq-pau summary{cursor:pointer;padding:14px 18px;font-family:var(--serif);font-size:21px;font-weight:600;color:var(--rojo-osc)}
+.faq-pau .resp{padding:0 20px 14px}
+.quiz .q{border:1px solid var(--ocre);background:#FBF6EE;margin:0 0 12px;padding:12px 16px}
+.quiz legend{font-weight:600;padding:0 4px}
+.quiz label{display:block;padding:6px 0;cursor:pointer}
+.quiz .q.bien{border-left:6px solid #1E5B2E}.quiz .q.mal{border-left:6px solid var(--rojo)}
+.quiz .q-exp{margin:8px 0 0;font-size:16px;color:#2F2A25}
+.quiz-pie{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.quiz-res{font-weight:600;margin:0}
+.pau-volver{margin-top:8px}
+.quiz button{cursor:pointer;border:0;font-family:var(--sans)}
+.quiz .quiz-otra{background:transparent;border:1.5px solid var(--rojo);color:var(--rojo)}
+.cab-pag .eyebrow a{color:inherit}
