@@ -569,3 +569,13 @@ body.dua-facil .pau-texto{font-size:19px;text-align:left}
 .dua-pista-btn{cursor:pointer;min-height:36px}
 #dua-descargar{border:0;cursor:pointer}
 @media print{.dua-barra,.dua-pista-btn,.dua-ver-btn,#dua-descargar{display:none}}
+.cab-pag .pau-pestanas{margin:22px 0 0}
+.cab-pag .pau-pestanas a{font-family:var(--sans);font-size:18px;border-color:var(--ocre);color:var(--marfil);min-height:44px;display:inline-flex;align-items:center}
+.cab-pag .pau-pestanas a[aria-current="page"]{background:var(--ocre);color:var(--negro)}
+.cab-pag .pau-pestanas a:hover{background:var(--ocre-osc);color:#fff}
+.pau-elige{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;max-width:900px}
+.pau-elige a{display:flex;flex-direction:column;gap:8px;padding:28px 26px;background:var(--rojo);color:var(--marfil);text-decoration:none;border:3px solid var(--ocre);transition:transform .15s,background .15s}
+.pau-elige a:hover,.pau-elige a:focus-visible{background:var(--rojo-osc);transform:translateY(-3px)}
+.pau-elige-t{font-family:var(--serif);font-size:40px;font-weight:600;line-height:1.1}
+.pau-elige-t::after{content:" →";color:var(--ocre)}
+.pau-elige-d{font-family:var(--sans);font-size:17px;line-height:1.5}
