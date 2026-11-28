@@ -48,7 +48,7 @@
 <main id="contenido">
 <section class="cab-pag">
   <div class="wrap">
-    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 11</p>
+    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 11 · Drama · Tragedia</p>
     <h1>Las leyes no escritas e inmutables de los dioses</h1>
     <p class="intro">Sófocles, <i>Antígona</i>, versos 446-470. Tragedia.</p>
   </div>
@@ -56,6 +56,24 @@
 
 <section class="pau">
   <div class="wrap">
+    <div class="dua-barra" role="group" aria-label="Opciones de lectura">
+      <span>Estudia a tu manera:</span>
+      <button type="button" data-dua="menos" aria-label="Letra más pequeña">A−</button>
+      <button type="button" data-dua="mas" aria-label="Letra más grande">A+</button>
+      <button type="button" data-dua="facil" aria-pressed="false">Letra fácil de leer</button>
+      <button type="button" data-dua="oir">Escuchar el texto</button>
+    </div>
+    <div class="dua-resumen">
+      <h2>En pocas palabras</h2>
+      <p>Antígona ha enterrado a su hermano Polinices contra la orden del rey Creonte. Ante él, defiende que las leyes no escritas de los dioses están por encima de los decretos de un hombre y que no le importa morir.</p>
+      <ul><li>Creonte prohibió enterrar a Polinices, traidor a Tebas.</li><li>Antígona reconoce que lo ha hecho.</li><li>Leyes no escritas de los dioses frente a la ley del rey.</li><li>Antígona acepta la muerte.</li></ul>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Antes de leer: palabras clave</h2>
+      <dl class="dua-glosario"><dt>Agón</dt><dd>Enfrentamiento verbal entre dos personajes.</dd><dt>Leyes no escritas</dt><dd>Normas eternas de los dioses, como enterrar a los muertos.</dd><dt>Tebas</dt><dd>Ciudad de Edipo y de su familia.</dd></dl>
+    </div>
+
     <div class="pau-bloque">
       <h2>El texto</h2>
       <p class="pau-contexto">Contexto: Creonte, rey de Tebas, ha prohibido enterrar a Polinices, que murió atacando la ciudad. Su hermana Antígona lo ha enterrado de todos modos y ha sido detenida. Creonte la interroga.</p>
@@ -77,6 +95,15 @@
         <details><summary>3. Explica los rasgos del género con ejemplos del texto</summary><div class="resp"><ul><li><strong>Diálogo entre actores</strong> con un conflicto fuerte: Creonte frente a Antígona.</li><li><strong>Personaje trágico:</strong> Antígona, de la familia real de Tebas, que sabe que va a morir y lo acepta.</li><li><strong>Choque de dos leyes:</strong> el decreto del rey frente a las leyes de los dioses.</li><li><strong>Preguntas retóricas y lenguaje elevado:</strong> "¿cómo no va a ganar con la muerte?".</li><li><strong>Presencia del destino y de lo religioso:</strong> Zeus, la Justicia, el deber de enterrar a los muertos.</li></ul></div></details>
         <details><summary>4. ¿Por qué desobedece Antígona a Creonte?</summary><div class="resp"><p>Porque por encima del decreto de un rey están <strong>las leyes no escritas de los dioses</strong>, eternas e inquebrantables, que obligan a dar sepultura a los muertos, y más aún a un hermano. Antígona prefiere morir antes que dejar a Polinices sin enterrar. La obra plantea un conflicto que sigue vigente: la ley del Estado frente a la conciencia y las leyes morales.</p></div></details>
       </div>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Escribe tu comentario</h2>
+      <p>Contesta aquí las cuestiones de la guía con tus propias palabras. Lo que escribas se guarda solo en este navegador y puedes descargarlo. Si lo prefieres, hazlo a mano, como en el examen, y usa la lista para revisarlo.</p>
+      <label for="dua-comentario" class="vh">Tu comentario</label>
+      <textarea id="dua-comentario" spellcheck="true"></textarea>
+      <ul class="dua-check"><li><label><input type="checkbox"> He dicho el género y lo he justificado.</label></li><li><label><input type="checkbox"> He identificado el autor y su época.</label></li><li><label><input type="checkbox"> He explicado los rasgos del género con un ejemplo del texto.</label></li><li><label><input type="checkbox"> He respondido a la cuestión sobre el contenido o los personajes.</label></li><li><label><input type="checkbox"> He repasado la ortografía y la presentación.</label></li></ul>
+      <p><button type="button" class="btn btn-ocre" id="dua-descargar">Descargar mi comentario</button></p>
     </div>
 
     <div class="pau-bloque">
@@ -104,6 +131,7 @@ if(s){res++;if(s.value==='1'){ok++;q.classList.add('bien')}else q.classList.add(
 r.textContent=res<qs.length?'Has respondido '+res+' de '+qs.length+'. Aciertos: '+ok+'.':'Aciertos: '+ok+' de '+qs.length+'.'});
 document.getElementById('quiz-otra').addEventListener('click',function(){f.reset();f.querySelectorAll('.q').forEach(function(q){q.classList.remove('bien','mal');q.querySelector('.q-exp').hidden=true});r.textContent=''});})();
 </script>
+<script src="dua.js" defer></script>
 </main>
 
 <div class="greca" aria-hidden="true"></div>

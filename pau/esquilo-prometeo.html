@@ -48,7 +48,7 @@
 <main id="contenido">
 <section class="cab-pag">
   <div class="wrap">
-    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 10</p>
+    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 10 · Drama · Tragedia</p>
     <h1>Todas las artes son regalo de Prometeo</h1>
     <p class="intro">Esquilo, <i>Prometeo encadenado</i>, versos 436-506 (selección: 442-471 y 476-506). Tragedia.</p>
   </div>
@@ -56,6 +56,24 @@
 
 <section class="pau">
   <div class="wrap">
+    <div class="dua-barra" role="group" aria-label="Opciones de lectura">
+      <span>Estudia a tu manera:</span>
+      <button type="button" data-dua="menos" aria-label="Letra más pequeña">A−</button>
+      <button type="button" data-dua="mas" aria-label="Letra más grande">A+</button>
+      <button type="button" data-dua="facil" aria-pressed="false">Letra fácil de leer</button>
+      <button type="button" data-dua="oir">Escuchar el texto</button>
+    </div>
+    <div class="dua-resumen">
+      <h2>En pocas palabras</h2>
+      <p>Prometeo, encadenado por orden de Zeus, cuenta al coro todo lo que dio a los hombres: antes vivían como hormigas en cuevas, sin saber nada; él les enseñó los astros, los números, las letras, a domar animales, a navegar, la medicina y la adivinación.</p>
+      <ul><li>Prometeo habla encadenado en una roca.</li><li>Los hombres antes "veían sin ver".</li><li>Lista de artes que les regaló.</li><li>"Todas las artes de los mortales vienen de Prometeo".</li></ul>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Antes de leer: palabras clave</h2>
+      <dl class="dua-glosario"><dt>Tragedia</dt><dd>Obra de teatro seria, con héroes, coro y final desgraciado.</dd><dt>Titán</dt><dd>Divinidad anterior a los dioses olímpicos.</dd><dt>Hybris</dt><dd>Desmesura: Prometeo desafió a Zeus.</dd></dl>
+    </div>
+
     <div class="pau-bloque">
       <h2>El texto</h2>
       <p class="pau-contexto">Contexto: Prometeo, encadenado a una roca del Cáucaso por orden de Zeus, explica al coro de las Oceánides todo lo que hizo por los seres humanos.</p>
@@ -79,6 +97,15 @@
         <details><summary>3. Explica los rasgos del género con ejemplos del texto</summary><div class="resp"><ul><li><strong>Personaje elevado y sufriente:</strong> Prometeo, un titán castigado por Zeus.</li><li><strong>Parlamento extenso de un actor ante el coro</strong> (las Oceánides).</li><li><strong>Conflicto con los dioses:</strong> su generosidad con los hombres es la causa de su castigo ("no tengo ningún recurso para librarme del sufrimiento").</li><li><strong>Lenguaje elevado y enumeraciones:</strong> los astros, los números, las letras, los animales de carga, las naves, la medicina, la adivinación, los metales.</li><li><strong>Ironía trágica:</strong> el que inventó todos los recursos no tiene ninguno para sí mismo.</li></ul></div></details>
         <details><summary>4. ¿Qué regalos dio Prometeo a los hombres?</summary><div class="resp"><p>Les dio <strong>la razón y todas las artes</strong>: el conocimiento de los astros y las estaciones, los números y la escritura, la domesticación de los animales, la navegación, la medicina, la adivinación y la minería. Antes vivían "como niños", en cuevas, sin entender nada. Por eso el texto termina diciendo que "todas las artes les vienen a los mortales de Prometeo": es el gran benefactor y civilizador de la humanidad, y precisamente por ayudarla sufre el castigo de Zeus.</p></div></details>
       </div>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Escribe tu comentario</h2>
+      <p>Contesta aquí las cuestiones de la guía con tus propias palabras. Lo que escribas se guarda solo en este navegador y puedes descargarlo. Si lo prefieres, hazlo a mano, como en el examen, y usa la lista para revisarlo.</p>
+      <label for="dua-comentario" class="vh">Tu comentario</label>
+      <textarea id="dua-comentario" spellcheck="true"></textarea>
+      <ul class="dua-check"><li><label><input type="checkbox"> He dicho el género y lo he justificado.</label></li><li><label><input type="checkbox"> He identificado el autor y su época.</label></li><li><label><input type="checkbox"> He explicado los rasgos del género con un ejemplo del texto.</label></li><li><label><input type="checkbox"> He respondido a la cuestión sobre el contenido o los personajes.</label></li><li><label><input type="checkbox"> He repasado la ortografía y la presentación.</label></li></ul>
+      <p><button type="button" class="btn btn-ocre" id="dua-descargar">Descargar mi comentario</button></p>
     </div>
 
     <div class="pau-bloque">
@@ -106,6 +133,7 @@ if(s){res++;if(s.value==='1'){ok++;q.classList.add('bien')}else q.classList.add(
 r.textContent=res<qs.length?'Has respondido '+res+' de '+qs.length+'. Aciertos: '+ok+'.':'Aciertos: '+ok+' de '+qs.length+'.'});
 document.getElementById('quiz-otra').addEventListener('click',function(){f.reset();f.querySelectorAll('.q').forEach(function(q){q.classList.remove('bien','mal');q.querySelector('.q-exp').hidden=true});r.textContent=''});})();
 </script>
+<script src="dua.js" defer></script>
 </main>
 
 <div class="greca" aria-hidden="true"></div>

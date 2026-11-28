@@ -48,7 +48,7 @@
 <main id="contenido">
 <section class="cab-pag">
   <div class="wrap">
-    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 20</p>
+    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 20 · Fábula</p>
     <h1>El hombre canoso y sus dos amantes</h1>
     <p class="intro">Esopo, <i>Fábulas</i>, 31. Fábula.</p>
   </div>
@@ -56,6 +56,24 @@
 
 <section class="pau">
   <div class="wrap">
+    <div class="dua-barra" role="group" aria-label="Opciones de lectura">
+      <span>Estudia a tu manera:</span>
+      <button type="button" data-dua="menos" aria-label="Letra más pequeña">A−</button>
+      <button type="button" data-dua="mas" aria-label="Letra más grande">A+</button>
+      <button type="button" data-dua="facil" aria-pressed="false">Letra fácil de leer</button>
+      <button type="button" data-dua="oir">Escuchar el texto</button>
+    </div>
+    <div class="dua-resumen">
+      <h2>En pocas palabras</h2>
+      <p>Un hombre de pelo entrecano tiene dos amantes, una joven y otra mayor. La joven le arranca las canas para que parezca joven; la mayor, el pelo negro para que parezca viejo. Al final se queda calvo.</p>
+      <ul><li>Dos mujeres quieren cambiarlo a su gusto.</li><li>Cada una le quita el pelo que no le gusta.</li><li>Queda calvo: las dos le hacen daño.</li><li>Moraleja: lo desigual siempre perjudica.</li></ul>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Antes de leer: palabras clave</h2>
+      <dl class="dua-glosario"><dt>Fábula</dt><dd>Relato breve que termina con una enseñanza.</dd><dt>Moraleja</dt><dd>Lección final.</dd><dt>Prosa sencilla</dt><dd>Estilo claro y breve de las fábulas esópicas.</dd></dl>
+    </div>
+
     <div class="pau-bloque">
       <h2>El texto</h2>
       <p class="pau-contexto">Contexto: una fábula esópica protagonizada por personas, no por animales.</p>
@@ -75,6 +93,15 @@
         <details><summary>3. Explica los rasgos del género con ejemplos del texto</summary><div class="resp"><ul><li><strong>Brevedad:</strong> unas pocas líneas.</li><li><strong>Personajes tipo,</strong> sin nombre: el hombre canoso, la joven y la vieja.</li><li><strong>Situación cómica</strong> que lleva a una consecuencia exagerada: el hombre se queda calvo.</li><li><strong>Moraleja final:</strong> "La fábula muestra que...".</li><li><strong>Estilo sencillo</strong> y estructura simétrica (una le quita lo negro, la otra lo blanco).</li></ul></div></details>
         <details><summary>4. ¿Cuál es la enseñanza de la fábula?</summary><div class="resp"><p>Que <strong>las relaciones desiguales salen mal</strong>: el hombre, al querer agradar a dos mujeres de edades tan distintas, acaba perdiéndolo todo, igual que pierde todo el pelo. En sentido más amplio, advierte de que lo que no está en armonía termina causando daño.</p></div></details>
       </div>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Escribe tu comentario</h2>
+      <p>Contesta aquí las cuestiones de la guía con tus propias palabras. Lo que escribas se guarda solo en este navegador y puedes descargarlo. Si lo prefieres, hazlo a mano, como en el examen, y usa la lista para revisarlo.</p>
+      <label for="dua-comentario" class="vh">Tu comentario</label>
+      <textarea id="dua-comentario" spellcheck="true"></textarea>
+      <ul class="dua-check"><li><label><input type="checkbox"> He dicho el género y lo he justificado.</label></li><li><label><input type="checkbox"> He identificado el autor y su época.</label></li><li><label><input type="checkbox"> He explicado los rasgos del género con un ejemplo del texto.</label></li><li><label><input type="checkbox"> He respondido a la cuestión sobre el contenido o los personajes.</label></li><li><label><input type="checkbox"> He repasado la ortografía y la presentación.</label></li></ul>
+      <p><button type="button" class="btn btn-ocre" id="dua-descargar">Descargar mi comentario</button></p>
     </div>
 
     <div class="pau-bloque">
@@ -102,6 +129,7 @@ if(s){res++;if(s.value==='1'){ok++;q.classList.add('bien')}else q.classList.add(
 r.textContent=res<qs.length?'Has respondido '+res+' de '+qs.length+'. Aciertos: '+ok+'.':'Aciertos: '+ok+' de '+qs.length+'.'});
 document.getElementById('quiz-otra').addEventListener('click',function(){f.reset();f.querySelectorAll('.q').forEach(function(q){q.classList.remove('bien','mal');q.querySelector('.q-exp').hidden=true});r.textContent=''});})();
 </script>
+<script src="dua.js" defer></script>
 </main>
 
 <div class="greca" aria-hidden="true"></div>

@@ -48,7 +48,7 @@
 <main id="contenido">
 <section class="cab-pag">
   <div class="wrap">
-    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 12</p>
+    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 12 · Drama · Tragedia</p>
     <h1>Compadéceme, madre, no mates a tu hijo</h1>
     <p class="intro">Eurípides, <i>Bacantes</i>, versos 1114-1147. Tragedia.</p>
   </div>
@@ -56,6 +56,24 @@
 
 <section class="pau">
   <div class="wrap">
+    <div class="dua-barra" role="group" aria-label="Opciones de lectura">
+      <span>Estudia a tu manera:</span>
+      <button type="button" data-dua="menos" aria-label="Letra más pequeña">A−</button>
+      <button type="button" data-dua="mas" aria-label="Letra más grande">A+</button>
+      <button type="button" data-dua="facil" aria-pressed="false">Letra fácil de leer</button>
+      <button type="button" data-dua="oir">Escuchar el texto</button>
+    </div>
+    <div class="dua-resumen">
+      <h2>En pocas palabras</h2>
+      <p>Penteo, rey de Tebas, se ha disfrazado para espiar a las bacantes. Su propia madre, Ágave, enloquecida por Dioniso, lo confunde con un león. Él le suplica que lo reconozca, pero ella y las demás mujeres lo despedazan.</p>
+      <ul><li>Penteo se quita la mitra y suplica a su madre.</li><li>Ágave no lo reconoce: está poseída por el dios.</li><li>Las bacantes lo despedazan.</li><li>Castigo de Dioniso a quien negó su culto.</li></ul>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Antes de leer: palabras clave</h2>
+      <dl class="dua-glosario"><dt>Bacantes</dt><dd>Mujeres seguidoras de Dioniso, en éxtasis.</dd><dt>Mensajero</dt><dd>Personaje que cuenta lo que ocurre fuera de escena.</dd><dt>Ágave</dt><dd>Madre de Penteo.</dd></dl>
+    </div>
+
     <div class="pau-bloque">
       <h2>El texto</h2>
       <p class="pau-contexto">Contexto: Penteo, rey de Tebas, se ha negado a reconocer al dios Dioniso y ha ido a espiar a las bacantes en el monte Citerón. Un mensajero cuenta cómo las mujeres, en pleno trance, lo han descubierto. Entre ellas está su madre, Ágave.</p>
@@ -77,6 +95,15 @@
         <details><summary>3. Explica los rasgos del género con ejemplos del texto</summary><div class="resp"><ul><li><strong>Relato de mensajero:</strong> la muerte de Penteo se cuenta, no se ve.</li><li><strong>Personajes de rango elevado</strong> y destino terrible: el rey Penteo y su madre Ágave.</li><li><strong>Intervención divina:</strong> Ágave actúa "poseída por Baco"; el dios "daba facilidad a sus manos".</li><li><strong>Patetismo y detalles violentos</strong> que buscan conmover al público.</li><li><strong>Ironía trágica:</strong> Ágave cree haber cazado un león y lleva la cabeza de su propio hijo.</li></ul></div></details>
         <details><summary>4. ¿Por qué Ágave no reconoce a su hijo?</summary><div class="resp"><p>Porque está <strong>poseída por Dioniso (Baco)</strong>: en su trance báquico ve a Penteo como una fiera y no oye sus súplicas. Es el castigo del dios a Penteo por haberse negado a reconocer su culto, y también a la familia que no lo aceptó. La tragedia muestra el poder terrible de un dios ofendido.</p></div></details>
       </div>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Escribe tu comentario</h2>
+      <p>Contesta aquí las cuestiones de la guía con tus propias palabras. Lo que escribas se guarda solo en este navegador y puedes descargarlo. Si lo prefieres, hazlo a mano, como en el examen, y usa la lista para revisarlo.</p>
+      <label for="dua-comentario" class="vh">Tu comentario</label>
+      <textarea id="dua-comentario" spellcheck="true"></textarea>
+      <ul class="dua-check"><li><label><input type="checkbox"> He dicho el género y lo he justificado.</label></li><li><label><input type="checkbox"> He identificado el autor y su época.</label></li><li><label><input type="checkbox"> He explicado los rasgos del género con un ejemplo del texto.</label></li><li><label><input type="checkbox"> He respondido a la cuestión sobre el contenido o los personajes.</label></li><li><label><input type="checkbox"> He repasado la ortografía y la presentación.</label></li></ul>
+      <p><button type="button" class="btn btn-ocre" id="dua-descargar">Descargar mi comentario</button></p>
     </div>
 
     <div class="pau-bloque">
@@ -104,6 +131,7 @@ if(s){res++;if(s.value==='1'){ok++;q.classList.add('bien')}else q.classList.add(
 r.textContent=res<qs.length?'Has respondido '+res+' de '+qs.length+'. Aciertos: '+ok+'.':'Aciertos: '+ok+' de '+qs.length+'.'});
 document.getElementById('quiz-otra').addEventListener('click',function(){f.reset();f.querySelectorAll('.q').forEach(function(q){q.classList.remove('bien','mal');q.querySelector('.q-exp').hidden=true});r.textContent=''});})();
 </script>
+<script src="dua.js" defer></script>
 </main>
 
 <div class="greca" aria-hidden="true"></div>

@@ -48,7 +48,7 @@
 <main id="contenido">
 <section class="cab-pag">
   <div class="wrap">
-    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 15</p>
+    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 15 · Historiografía</p>
     <h1>Elogio de la democracia ateniense</h1>
     <p class="intro">Tucídides, <i>Historia de la guerra del Peloponeso</i>, libro II, 35-46 (selección: 37.1, 40.1, 41.1 y 41.5). Historiografía.</p>
   </div>
@@ -56,6 +56,24 @@
 
 <section class="pau">
   <div class="wrap">
+    <div class="dua-barra" role="group" aria-label="Opciones de lectura">
+      <span>Estudia a tu manera:</span>
+      <button type="button" data-dua="menos" aria-label="Letra más pequeña">A−</button>
+      <button type="button" data-dua="mas" aria-label="Letra más grande">A+</button>
+      <button type="button" data-dua="facil" aria-pressed="false">Letra fácil de leer</button>
+      <button type="button" data-dua="oir">Escuchar el texto</button>
+    </div>
+    <div class="dua-resumen">
+      <h2>En pocas palabras</h2>
+      <p>En el discurso fúnebre por los primeros muertos de la guerra del Peloponeso, Pericles elogia la democracia de Atenas: gobierno de la mayoría, igualdad ante la ley, cargos por mérito, libertad y respeto a las leyes.</p>
+      <ul><li>Discurso fúnebre (epitafio) del 431 a. C.</li><li>"Nuestra constitución se llama democracia".</li><li>Igualdad ante la ley y cargos por mérito.</li><li>Atenas, "escuela de Grecia".</li></ul>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Antes de leer: palabras clave</h2>
+      <dl class="dua-glosario"><dt>Epitafio</dt><dd>Discurso público en honor de los caídos.</dd><dt>Democracia</dt><dd>Gobierno del pueblo.</dd><dt>Guerra del Peloponeso</dt><dd>Guerra entre Atenas y Esparta (431-404 a. C.).</dd></dl>
+    </div>
+
     <div class="pau-bloque">
       <h2>El texto</h2>
       <p class="pau-contexto">Contexto: en el invierno del 431-430 a. C., al terminar el primer año de la guerra contra Esparta, Pericles pronuncia en Atenas el discurso fúnebre en honor de los caídos. Tucídides lo recoge en su obra.</p>
@@ -77,6 +95,15 @@
         <details><summary>3. Explica los rasgos del género con ejemplos del texto</summary><div class="resp"><ul><li><strong>Prosa histórica</strong> sobre un hecho real: el discurso fúnebre del 431-430 a. C.</li><li><strong>Inclusión de discursos</strong> de los protagonistas, reelaborados por el historiador.</li><li><strong>Reflexión política:</strong> qué es la democracia y por qué Atenas es un modelo.</li><li><strong>Estilo cuidado y antítesis:</strong> "de unos pocos / de la mayoría", "no por su clase social, sino por su mérito", "con sencillez / sin blandura".</li></ul></div></details>
         <details><summary>4. ¿Cómo presenta Pericles la democracia ateniense?</summary><div class="resp"><p>Como un <strong>modelo para los demás griegos</strong>: el gobierno está en manos de la mayoría, todos son iguales ante la ley y los cargos se dan por mérito, no por riqueza ni por linaje. Atenas es "la escuela de Grecia", una ciudad que ama la belleza y el saber y en la que la pobreza no es vergonzosa. Por eso los caídos dieron la vida por ella. Es una visión idealizada: Atenas era también una potencia imperialista y en su democracia no participaban mujeres, esclavos ni extranjeros.</p></div></details>
       </div>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Escribe tu comentario</h2>
+      <p>Contesta aquí las cuestiones de la guía con tus propias palabras. Lo que escribas se guarda solo en este navegador y puedes descargarlo. Si lo prefieres, hazlo a mano, como en el examen, y usa la lista para revisarlo.</p>
+      <label for="dua-comentario" class="vh">Tu comentario</label>
+      <textarea id="dua-comentario" spellcheck="true"></textarea>
+      <ul class="dua-check"><li><label><input type="checkbox"> He dicho el género y lo he justificado.</label></li><li><label><input type="checkbox"> He identificado el autor y su época.</label></li><li><label><input type="checkbox"> He explicado los rasgos del género con un ejemplo del texto.</label></li><li><label><input type="checkbox"> He respondido a la cuestión sobre el contenido o los personajes.</label></li><li><label><input type="checkbox"> He repasado la ortografía y la presentación.</label></li></ul>
+      <p><button type="button" class="btn btn-ocre" id="dua-descargar">Descargar mi comentario</button></p>
     </div>
 
     <div class="pau-bloque">
@@ -104,6 +131,7 @@ if(s){res++;if(s.value==='1'){ok++;q.classList.add('bien')}else q.classList.add(
 r.textContent=res<qs.length?'Has respondido '+res+' de '+qs.length+'. Aciertos: '+ok+'.':'Aciertos: '+ok+' de '+qs.length+'.'});
 document.getElementById('quiz-otra').addEventListener('click',function(){f.reset();f.querySelectorAll('.q').forEach(function(q){q.classList.remove('bien','mal');q.querySelector('.q-exp').hidden=true});r.textContent=''});})();
 </script>
+<script src="dua.js" defer></script>
 </main>
 
 <div class="greca" aria-hidden="true"></div>

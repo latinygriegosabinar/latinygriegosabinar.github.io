@@ -48,7 +48,7 @@
 <main id="contenido">
 <section class="cab-pag">
   <div class="wrap">
-    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 13</p>
+    <p class="eyebrow"><a href="./">Griego II en la PAU</a> · Fragmento 13 · Drama · Comedia</p>
     <h1>Las mujeres contra Eurípides</h1>
     <p class="intro">Aristófanes, <i>Tesmoforias</i>, versos 372-432. Comedia.</p>
   </div>
@@ -56,6 +56,24 @@
 
 <section class="pau">
   <div class="wrap">
+    <div class="dua-barra" role="group" aria-label="Opciones de lectura">
+      <span>Estudia a tu manera:</span>
+      <button type="button" data-dua="menos" aria-label="Letra más pequeña">A−</button>
+      <button type="button" data-dua="mas" aria-label="Letra más grande">A+</button>
+      <button type="button" data-dua="facil" aria-pressed="false">Letra fácil de leer</button>
+      <button type="button" data-dua="oir">Escuchar el texto</button>
+    </div>
+    <div class="dua-resumen">
+      <h2>En pocas palabras</h2>
+      <p>En la fiesta de las Tesmoforias, las mujeres de Atenas se reúnen en asamblea y una de ellas acusa a Eurípides de hablar mal de las mujeres en sus tragedias, hasta el punto de que sus maridos ya sospechan de todo.</p>
+      <ul><li>Parodia de una asamblea política, pero de mujeres.</li><li>Acusación contra Eurípides.</li><li>Lista cómica de "males" que causa a las mujeres.</li><li>Comedia de crítica y humor sobre la vida de Atenas.</li></ul>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Antes de leer: palabras clave</h2>
+      <dl class="dua-glosario"><dt>Comedia antigua</dt><dd>Comedia de Aristófanes, con sátira política y personal.</dd><dt>Tesmoforias</dt><dd>Fiesta de Deméter solo para mujeres.</dd><dt>Parodia</dt><dd>Imitación burlesca de otra cosa.</dd></dl>
+    </div>
+
     <div class="pau-bloque">
       <h2>El texto</h2>
       <p class="pau-contexto">Contexto: durante las Tesmoforias, una fiesta solo de mujeres en honor de Deméter y Perséfone, las atenienses celebran una asamblea para decidir cómo castigar al poeta trágico Eurípides, al que acusan de hablar mal de ellas en sus obras.</p>
@@ -78,6 +96,15 @@
         <details><summary>3. Explica los rasgos del género con ejemplos del texto</summary><div class="resp"><ul><li><strong>Crítica de personajes reales:</strong> el poeta Eurípides, "el hijo de la verdulera".</li><li><strong>Parodia de las instituciones:</strong> la asamblea de las mujeres imita las fórmulas de la asamblea ateniense ("lo ha decidido el consejo...", "¿quién quiere tomar la palabra?").</li><li><strong>Humor, exageración y enumeraciones cómicas:</strong> "adúlteras, locas por los hombres, borrachas, traidoras, charlatanas".</li><li><strong>Situaciones cotidianas:</strong> la olla rota, las llaves, la despensa.</li><li><strong>Lenguaje coloquial</strong> y juramentos ("¡por las dos diosas!").</li></ul></div></details>
         <details><summary>4. ¿De qué acusan las mujeres a Eurípides?</summary><div class="resp"><p>Lo acusan de <strong>difamarlas en sus tragedias</strong>, presentándolas como adúlteras, borrachas y traidoras, y de haber enseñado a sus maridos a desconfiar de ellas: ahora las vigilan, les cierran la despensa con llaves y sellos y sospechan de todo. Por eso proponen castigarlo con la muerte. Aristófanes se burla a la vez de Eurípides, de los maridos y de la propia asamblea femenina.</p></div></details>
       </div>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Escribe tu comentario</h2>
+      <p>Contesta aquí las cuestiones de la guía con tus propias palabras. Lo que escribas se guarda solo en este navegador y puedes descargarlo. Si lo prefieres, hazlo a mano, como en el examen, y usa la lista para revisarlo.</p>
+      <label for="dua-comentario" class="vh">Tu comentario</label>
+      <textarea id="dua-comentario" spellcheck="true"></textarea>
+      <ul class="dua-check"><li><label><input type="checkbox"> He dicho el género y lo he justificado.</label></li><li><label><input type="checkbox"> He identificado el autor y su época.</label></li><li><label><input type="checkbox"> He explicado los rasgos del género con un ejemplo del texto.</label></li><li><label><input type="checkbox"> He respondido a la cuestión sobre el contenido o los personajes.</label></li><li><label><input type="checkbox"> He repasado la ortografía y la presentación.</label></li></ul>
+      <p><button type="button" class="btn btn-ocre" id="dua-descargar">Descargar mi comentario</button></p>
     </div>
 
     <div class="pau-bloque">
@@ -105,6 +132,7 @@ if(s){res++;if(s.value==='1'){ok++;q.classList.add('bien')}else q.classList.add(
 r.textContent=res<qs.length?'Has respondido '+res+' de '+qs.length+'. Aciertos: '+ok+'.':'Aciertos: '+ok+' de '+qs.length+'.'});
 document.getElementById('quiz-otra').addEventListener('click',function(){f.reset();f.querySelectorAll('.q').forEach(function(q){q.classList.remove('bien','mal');q.querySelector('.q-exp').hidden=true});r.textContent=''});})();
 </script>
+<script src="dua.js" defer></script>
 </main>
 
 <div class="greca" aria-hidden="true"></div>
