@@ -152,10 +152,35 @@ empezar();
 })();
 </script>
 
+<section id="alfabeto" class="alfabeto">
+  <div class="wrap">
+    <p class="eyebrow">Empieza por aquí</p>
+    <h2>El alfabeto griego en 4 minutos</h2>
+    <p class="intro">¿Te da respeto el griego por sus letras? Una profesora de instituto te enseña a memorizar el alfabeto en menos de cuatro minutos. Míralo y después escribe tu nombre en griego, justo debajo.</p>
+    <div class="video-caja" id="v-alfabeto">
+      <button type="button" class="video-play" data-id="ElykA_aAGMk" aria-label="Reproducir el vídeo: Memorizarás el alfabeto griego en menos de 4 minutos">
+        <img class="video-portada" src="https://i.ytimg.com/vi/ElykA_aAGMk/maxresdefault.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="">
+        <span class="video-boton" aria-hidden="true"></span>
+        <span class="video-aviso">Ver el vídeo · 4 min · se carga desde YouTube al pulsar</span>
+      </button>
+    </div>
+    <p class="video-cred">Vídeo: "Memorizarás el alfabeto griego en menos de 4 minutos", del canal <a href="https://www.youtube.com/@profesoradeinstituto" target="_blank" rel="noopener">Profesora de Instituto<span class="vh"> (se abre en una pestaña nueva)</span></a>, en <a href="https://www.youtube.com/watch?v=ElykA_aAGMk" target="_blank" rel="noopener">YouTube<span class="vh"> (se abre en una pestaña nueva)</span></a>.</p>
+  </div>
+</section>
+<script>
+(function(){var b=document.querySelector('#v-alfabeto .video-play');if(!b)return;
+b.addEventListener('click',function(){var i=document.createElement('iframe');
+i.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0';
+i.title='Memorizarás el alfabeto griego en menos de 4 minutos (vídeo de YouTube)';
+i.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+i.referrerPolicy='strict-origin-when-cross-origin';i.allowFullscreen=true;
+b.parentNode.replaceChild(i,b);i.focus()});})();
+</script>
+
 <section id="nombre" class="nombre">
   <div class="wrap">
     <div class="caja">
-      <p class="eyebrow">Otro juego</p>
+      <p class="eyebrow">Ahora tú</p>
       <h2>Escribe tu nombre en griego</h2>
       <p class="intro">Teclea tu nombre y míralo con las letras del alfabeto griego, las mismas que usaron Homero y Platón.</p>
       <label for="n-in">Tu nombre</label>
