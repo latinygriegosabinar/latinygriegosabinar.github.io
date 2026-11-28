@@ -56,6 +56,24 @@
 
 <section class="pau">
   <div class="wrap">
+    <div class="dua-barra" role="group" aria-label="Opciones de lectura">
+      <span>Estudia a tu manera:</span>
+      <button type="button" data-dua="menos" aria-label="Letra más pequeña">A−</button>
+      <button type="button" data-dua="mas" aria-label="Letra más grande">A+</button>
+      <button type="button" data-dua="facil" aria-pressed="false">Letra fácil de leer</button>
+      <button type="button" data-dua="oir">Escuchar el texto</button>
+    </div>
+    <div class="dua-resumen">
+      <h2>En pocas palabras</h2>
+      <p>En solo dos versos, Catulo expresa un sentimiento contradictorio: odia y ama a la vez a Lesbia, no sabe por qué, pero lo siente y sufre.</p>
+      <ul><li>"Odio y amo": dos sentimientos opuestos a la vez.</li><li>Pregunta imaginaria de un lector: "¿por qué?".</li><li>El poeta no sabe explicarlo; solo lo siente.</li><li>Es casi todo verbos: el poema es pura acción interior.</li></ul>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Antes de leer: palabras clave</h2>
+      <dl class="dua-glosario"><dt>Antítesis</dt><dd>Oposición de ideas: odi / amo.</dd><dt>Excrucior</dt><dd>"Me atormento", literalmente "me crucifico".</dd><dt>Dístico elegíaco</dt><dd>Un hexámetro y un pentámetro.</dd></dl>
+    </div>
+
     <div class="pau-bloque">
       <h2>El texto traducido</h2>
       <p class="pau-contexto">Contexto: En solo dos versos, Catulo expresa la contradicción de sus sentimientos hacia Lesbia.</p>
@@ -72,6 +90,15 @@
       <h2>Guía para comentarlo</h2>
       <p>Las cuestiones siguen las posibles preguntas que propone la coordinación de Latín II. Intenta contestarlas antes de abrir la respuesta orientativa.</p>
       <div class="faq-pau"><details><summary>1. Identifica la obra y el autor</summary><div class="resp"><p>Es el poema 85 de los <em>Carmina</em> de <strong>Cayo Valerio Catulo</strong> (hacia 84-54 a. C.), poeta nacido en Verona, en una familia acomodada. En Roma formó parte de los <em>poetae novi</em> o "neotéricos", jóvenes poetas que, siguiendo a los alejandrinos griegos, preferían los poemas breves, cultos y muy trabajados a la épica. Su obra, el <em>Liber</em> o <em>Carmina</em>, reúne 116 poemas. Es uno de los poemas más breves y famosos de la literatura latina.</p></div></details><details><summary>2. ¿A qué género pertenece? Explica sus características</summary><div class="resp"><p>Es un <strong>epigrama</strong> amoroso, dentro de la <strong>lírica</strong>: un solo dístico elegíaco. Rasgos:</p><ul><li><strong>Máxima brevedad</strong> y concentración.</li><li><strong>Primera persona</strong> y expresión directa del sentimiento.</li><li><strong>Antítesis</strong> inicial: "Odio y amo" (<em>Odi et amo</em>).</li><li><strong>Diálogo implícito</strong> con un interlocutor ("Quizá me preguntes").</li><li>Predominio de los <strong>verbos</strong> (ocho en dos versos), que muestran un conflicto vivido, no explicado.</li></ul></div></details><details><summary>3. ¿Qué tópicos literarios aparecen? ¿Qué influencia han tenido?</summary><div class="resp"><p>El <strong>amor contradictorio</strong> o paradoja amorosa (odiar y amar a la vez) y el <strong>amor como tortura</strong> (<em>excrucior</em>, "me torturo", de <em>crux</em>, la cruz). La paradoja amorosa será central en Petrarca y en la poesía del Siglo de Oro ("es hielo abrasador, es fuego helado", de Quevedo).</p></div></details><details><summary>4. ¿Cuál es el tema? ¿Qué relación tiene con Lesbia?</summary><div class="resp"><p>El tema es la <strong>contradicción de sentimientos</strong> del enamorado. Aunque no se nombra a Lesbia, el poema pertenece al ciclo de poemas sobre ella: tras sus infidelidades, el poeta la desprecia (odio), pero sigue deseándola (amor). No sabe explicarlo; solo lo siente y sufre.</p></div></details></div>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Escribe tu comentario</h2>
+      <p>Contesta aquí las cuestiones de la guía con tus propias palabras. Lo que escribas se guarda solo en este navegador y puedes descargarlo. Si lo prefieres, hazlo a mano, como en el examen, y usa la lista para revisarlo.</p>
+      <label for="dua-comentario" class="vh">Tu comentario</label>
+      <textarea id="dua-comentario" spellcheck="true"></textarea>
+      <ul class="dua-check"><li><label><input type="checkbox"> He identificado la obra y el autor, con su época.</label></li><li><label><input type="checkbox"> He dicho el género y he explicado dos rasgos con ejemplos del texto.</label></li><li><label><input type="checkbox"> He comentado los tópicos o ideas principales.</label></li><li><label><input type="checkbox"> He respondido a la cuestión sobre el contenido o los personajes.</label></li><li><label><input type="checkbox"> He repasado la ortografía y la presentación.</label></li></ul>
+      <p><button type="button" class="btn btn-ocre" id="dua-descargar">Descargar mi comentario</button></p>
     </div>
 
     <div class="pau-bloque">
@@ -103,6 +130,7 @@ if(res===qs.length&&ok===qs.length)fiesta()});
 f.querySelectorAll('.q-exp').forEach(function(x){x.dataset.e=x.textContent});
 document.getElementById('quiz-otra').addEventListener('click',function(){f.reset();f.querySelectorAll('.q').forEach(function(q){q.classList.remove('bien','mal');q.querySelector('.q-exp').hidden=true});r.textContent=''});})();
 </script>
+<script src="../dua.js" defer></script>
 </main>
 
 <div class="greca" aria-hidden="true"></div>

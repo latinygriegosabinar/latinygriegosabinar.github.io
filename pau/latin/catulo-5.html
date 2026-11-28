@@ -56,6 +56,24 @@
 
 <section class="pau">
   <div class="wrap">
+    <div class="dua-barra" role="group" aria-label="Opciones de lectura">
+      <span>Estudia a tu manera:</span>
+      <button type="button" data-dua="menos" aria-label="Letra más pequeña">A−</button>
+      <button type="button" data-dua="mas" aria-label="Letra más grande">A+</button>
+      <button type="button" data-dua="facil" aria-pressed="false">Letra fácil de leer</button>
+      <button type="button" data-dua="oir">Escuchar el texto</button>
+    </div>
+    <div class="dua-resumen">
+      <h2>En pocas palabras</h2>
+      <p>Catulo invita a Lesbia a vivir y amar sin hacer caso de los viejos gruñones, porque la vida es corta y después llega una noche eterna. Le pide besos sin fin y propone embrollar la cuenta para que nadie les eche mal de ojo.</p>
+      <ul><li>"Vivamos y amemos": el amor frente a las críticas.</li><li>El sol vuelve cada día; la vida humana, no.</li><li>Miles y miles de besos.</li><li>Embrollar la cuenta para evitar el mal de ojo.</li></ul>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Antes de leer: palabras clave</h2>
+      <dl class="dua-glosario"><dt>As</dt><dd>Moneda de muy poco valor: las críticas "no valen un as".</dd><dt>Carpe diem</dt><dd>Tópico: disfrutar del presente porque la vida es breve.</dd><dt>Mal de ojo</dt><dd>Creencia popular: quien conoce el número exacto de algo bueno puede dañarlo con la envidia.</dd></dl>
+    </div>
+
     <div class="pau-bloque">
       <h2>El texto traducido</h2>
       <p class="pau-contexto">Contexto: Catulo invita a Lesbia a disfrutar del amor sin hacer caso de las críticas de los viejos, porque la vida es breve.</p>
@@ -72,6 +90,15 @@
       <h2>Guía para comentarlo</h2>
       <p>Las cuestiones siguen las posibles preguntas que propone la coordinación de Latín II. Intenta contestarlas antes de abrir la respuesta orientativa.</p>
       <div class="faq-pau"><details><summary>1. Identifica la obra y el autor</summary><div class="resp"><p>Es el poema 5 de los <em>Carmina</em> de <strong>Cayo Valerio Catulo</strong> (hacia 84-54 a. C.), poeta nacido en Verona, en una familia acomodada. En Roma formó parte de los <em>poetae novi</em> o "neotéricos", jóvenes poetas que, siguiendo a los alejandrinos griegos, preferían los poemas breves, cultos y muy trabajados a la épica. Su obra, el <em>Liber</em> o <em>Carmina</em>, reúne 116 poemas.</p></div></details><details><summary>2. ¿A qué género pertenece? Explica sus características</summary><div class="resp"><p>La <strong>lírica</strong> es poesía en primera persona que expresa los sentimientos del poeta (amor, amistad, odio, alegría por la vida o miedo a la muerte). En Roma imita a los líricos griegos (Safo, Alceo, Calímaco) y usa metros variados. Sus rasgos principales son:</p><ul><li><strong>Primera persona y segunda persona:</strong> el poeta habla a su amada ("Lesbia mía") con imperativos y exhortativos: "vivamos", "amémonos", "dame".</li><li><strong>Expresión directa del amor y del deseo.</strong></li><li><strong>Contraste</strong> entre la naturaleza, que se renueva ("los soles pueden ponerse y volver"), y la vida humana, que se acaba ("una noche eterna").</li><li><strong>Repetición y enumeración</strong> de los besos (mil, cien, mil, cien), que crea un ritmo casi de juego.</li></ul></div></details><details><summary>3. ¿Qué tópicos literarios aparecen? ¿Qué influencia han tenido?</summary><div class="resp"><p>Es el poema más famoso del <strong><em>carpe diem</em></strong> ("aprovecha el día") antes de Horacio: como la vida es breve (<strong><em>tempus fugit</em></strong>, la muerte como "noche eterna"), hay que disfrutar del amor ahora. Aparece también el tópico de los <strong>besos innumerables</strong>. Lo han imitado poetas de todas las épocas: Marcial, Juan Segundo en sus <em>Besos</em>, Ronsard, Quevedo o Ben Jonson ("Come, my Celia, let us prove...").</p></div></details><details><summary>4. ¿Qué relación tiene Lesbia con el autor? ¿Cuál es el tema?</summary><div class="resp"><p><strong>Lesbia</strong> es el nombre poético de la amada de Catulo, probablemente <strong>Clodia</strong>, una aristócrata casada. Este poema refleja el comienzo feliz de su relación: los dos amantes desafían la moral tradicional de los "viejos severos". El tema es la <strong>invitación a vivir y a amar</strong> porque la vida es breve.</p></div></details></div>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Escribe tu comentario</h2>
+      <p>Contesta aquí las cuestiones de la guía con tus propias palabras. Lo que escribas se guarda solo en este navegador y puedes descargarlo. Si lo prefieres, hazlo a mano, como en el examen, y usa la lista para revisarlo.</p>
+      <label for="dua-comentario" class="vh">Tu comentario</label>
+      <textarea id="dua-comentario" spellcheck="true"></textarea>
+      <ul class="dua-check"><li><label><input type="checkbox"> He identificado la obra y el autor, con su época.</label></li><li><label><input type="checkbox"> He dicho el género y he explicado dos rasgos con ejemplos del texto.</label></li><li><label><input type="checkbox"> He comentado los tópicos o ideas principales.</label></li><li><label><input type="checkbox"> He respondido a la cuestión sobre el contenido o los personajes.</label></li><li><label><input type="checkbox"> He repasado la ortografía y la presentación.</label></li></ul>
+      <p><button type="button" class="btn btn-ocre" id="dua-descargar">Descargar mi comentario</button></p>
     </div>
 
     <div class="pau-bloque">
@@ -103,6 +130,7 @@ if(res===qs.length&&ok===qs.length)fiesta()});
 f.querySelectorAll('.q-exp').forEach(function(x){x.dataset.e=x.textContent});
 document.getElementById('quiz-otra').addEventListener('click',function(){f.reset();f.querySelectorAll('.q').forEach(function(q){q.classList.remove('bien','mal');q.querySelector('.q-exp').hidden=true});r.textContent=''});})();
 </script>
+<script src="../dua.js" defer></script>
 </main>
 
 <div class="greca" aria-hidden="true"></div>

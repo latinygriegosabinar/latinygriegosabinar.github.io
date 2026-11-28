@@ -56,6 +56,24 @@
 
 <section class="pau">
   <div class="wrap">
+    <div class="dua-barra" role="group" aria-label="Opciones de lectura">
+      <span>Estudia a tu manera:</span>
+      <button type="button" data-dua="menos" aria-label="Letra más pequeña">A−</button>
+      <button type="button" data-dua="mas" aria-label="Letra más grande">A+</button>
+      <button type="button" data-dua="facil" aria-pressed="false">Letra fácil de leer</button>
+      <button type="button" data-dua="oir">Escuchar el texto</button>
+    </div>
+    <div class="dua-resumen">
+      <h2>En pocas palabras</h2>
+      <p>El poeta habla al pajarillo de Lesbia: ella juega con él para distraerse de su pasión, y Catulo desearía poder jugar así y calmar sus propias penas de amor.</p>
+      <ul><li>Se dirige a un animal: el pajarillo, "delicia de mi niña".</li><li>Lesbia juega con él para aliviar su ardor.</li><li>El poeta envidia al pájaro: quiere calmar su propia pena.</li><li>Tono tierno, ligero y lleno de diminutivos.</li></ul>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Antes de leer: palabras clave</h2>
+      <dl class="dua-glosario"><dt>Passer</dt><dd>Pajarillo, mascota de Lesbia.</dd><dt>Lesbia</dt><dd>Nombre poético de la amada.</dd><dt>Endecasílabo falecio</dt><dd>Verso de once sílabas, el preferido de Catulo para los poemas ligeros.</dd></dl>
+    </div>
+
     <div class="pau-bloque">
       <h2>El texto traducido</h2>
       <p class="pau-contexto">Contexto: Catulo se dirige al pájaro con el que juega su amada, Lesbia, y le envidia: el gorrión puede consolarla y él no.</p>
@@ -72,6 +90,15 @@
       <h2>Guía para comentarlo</h2>
       <p>Las cuestiones siguen las posibles preguntas que propone la coordinación de Latín II. Intenta contestarlas antes de abrir la respuesta orientativa.</p>
       <div class="faq-pau"><details><summary>1. Identifica la obra y el autor</summary><div class="resp"><p>Es el poema 2 del libro de poemas (<em>Carmina</em>) de <strong>Cayo Valerio Catulo</strong> (hacia 84-54 a. C.), poeta nacido en Verona, en una familia acomodada. En Roma formó parte de los <em>poetae novi</em> o "neotéricos", jóvenes poetas que, siguiendo a los alejandrinos griegos, preferían los poemas breves, cultos y muy trabajados a la épica. Su obra, el <em>Liber</em> o <em>Carmina</em>, reúne 116 poemas.</p></div></details><details><summary>2. ¿A qué género pertenece? Explica sus características</summary><div class="resp"><p>La <strong>lírica</strong> es poesía en primera persona que expresa los sentimientos del poeta (amor, amistad, odio, alegría por la vida o miedo a la muerte). En Roma imita a los líricos griegos (Safo, Alceo, Calímaco) y usa metros variados. Sus rasgos principales son:</p><ul><li><strong>Primera persona y sentimiento:</strong> el poeta habla de su amor y de sus "tristes penas" (v. 10).</li><li><strong>Apóstrofe:</strong> se dirige al gorrión ("Gorrión, delicia de mi niña").</li><li><strong>Brevedad y lenguaje cotidiano y afectivo</strong>, propio de los neotéricos: "mi niña" (<em>meae puellae</em>), "no sé qué juego querido".</li><li><strong>Deseo final</strong> en exclamación: "¡ojalá pudiera yo jugar contigo como ella!".</li></ul></div></details><details><summary>3. ¿Qué tópicos literarios aparecen?</summary><div class="resp"><p>El poema pertenece a la <strong>poesía de amor</strong> (la amada como <em>domina</em> de los deseos del poeta, el amor como fuego: "intenso ardor", el amor como dolor que necesita consuelo). El gorrión de Lesbia, junto con el poema 3 (la muerte del gorrión), se hizo famosísimo: lo imitaron Ovidio, Marcial y, en el Renacimiento, muchos poetas europeos, que escribieron poemas a los animales de sus damas.</p></div></details><details><summary>4. ¿Qué relación tiene Lesbia con el autor?</summary><div class="resp"><p><strong>Lesbia</strong> es el nombre poético de la mujer amada por Catulo. Según Apuleyo, se trataba de <strong>Clodia</strong>, aristócrata casada, hermana del tribuno Clodio. El nombre recuerda a Safo de Lesbos, la poeta griega que Catulo admiraba. Su historia de amor, con momentos de felicidad, celos, rupturas y reproches, recorre todo el libro y es el primer gran relato amoroso de la poesía latina. Aquí Lesbia está triste y el poeta quisiera ocupar el lugar del pájaro para consolarse él también.</p></div></details></div>
+    </div>
+
+    <div class="pau-bloque">
+      <h2>Escribe tu comentario</h2>
+      <p>Contesta aquí las cuestiones de la guía con tus propias palabras. Lo que escribas se guarda solo en este navegador y puedes descargarlo. Si lo prefieres, hazlo a mano, como en el examen, y usa la lista para revisarlo.</p>
+      <label for="dua-comentario" class="vh">Tu comentario</label>
+      <textarea id="dua-comentario" spellcheck="true"></textarea>
+      <ul class="dua-check"><li><label><input type="checkbox"> He identificado la obra y el autor, con su época.</label></li><li><label><input type="checkbox"> He dicho el género y he explicado dos rasgos con ejemplos del texto.</label></li><li><label><input type="checkbox"> He comentado los tópicos o ideas principales.</label></li><li><label><input type="checkbox"> He respondido a la cuestión sobre el contenido o los personajes.</label></li><li><label><input type="checkbox"> He repasado la ortografía y la presentación.</label></li></ul>
+      <p><button type="button" class="btn btn-ocre" id="dua-descargar">Descargar mi comentario</button></p>
     </div>
 
     <div class="pau-bloque">
@@ -103,6 +130,7 @@ if(res===qs.length&&ok===qs.length)fiesta()});
 f.querySelectorAll('.q-exp').forEach(function(x){x.dataset.e=x.textContent});
 document.getElementById('quiz-otra').addEventListener('click',function(){f.reset();f.querySelectorAll('.q').forEach(function(q){q.classList.remove('bien','mal');q.querySelector('.q-exp').hidden=true});r.textContent=''});})();
 </script>
+<script src="../dua.js" defer></script>
 </main>
 
 <div class="greca" aria-hidden="true"></div>
