@@ -598,3 +598,6 @@ body.dua-facil .pau-texto{font-size:19px;text-align:left}
 .video-play .video-aviso{position:absolute;left:0;right:0;bottom:0;padding:10px 14px;background:rgba(27,23,20,.82);text-align:center}
 .video-play .video-boton{position:absolute;right:22px;bottom:58px;margin:0;width:72px;height:72px}
 .video-play .video-boton::after{left:27px;top:19px;border-left-width:22px;border-top-width:15px;border-bottom-width:15px}
+.prog-sub{font-size:14px;font-weight:400;color:#5A4A35}
+.prog-todo{margin:10px 0 0;font-weight:600}
+.prog-todo a{color:var(--rojo)}
