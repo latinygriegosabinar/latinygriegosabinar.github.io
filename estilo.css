@@ -617,3 +617,12 @@ header.top .wrap{gap:10px 20px}
 .marca-logo{width:60px;height:60px;border-width:2.5px}.marca-logo img{height:48px}
 .marca .marca-txt span{letter-spacing:.1em}
 @media (min-width:621px){header.top nav{gap:4px 12px}}
+/* Etimología griega */
+.eti-gr{font-family:Georgia,'Times New Roman',serif;font-size:1.12em}
+.eti-quiz{max-width:900px}
+.eti-busca{width:100%;max-width:520px;font-size:18px;padding:10px 12px;border:2px solid var(--ocre);background:#fff;font-family:var(--sans)}
+.eti-cuenta{font-size:15px;min-height:1.2em;margin:6px 0}
+.eti-tabla td:first-child{white-space:nowrap}
+.pau-nov{background:#FBF6EE;border:1px solid var(--ocre);border-left:5px solid var(--rojo);padding:14px 20px;margin:0 0 16px}
+.pau-nov h3{font-size:24px;margin:0 0 10px;color:var(--rojo-osc)}
+.pau-nov .pau-fuente{margin:6px 0 0}
