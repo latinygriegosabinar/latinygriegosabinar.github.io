@@ -306,6 +306,8 @@ footer a[href^="tel"],.adultos a[href^="tel"],.adultos .matricula a{color:#F0C98
 .undia .linea h3{font-size:25px;color:var(--rojo)}
 .undia .linea p{font-size:16.5px;margin:0}
 .undia .orient{margin:18px 0 0;font-size:16px;font-style:italic;color:#5A4A36}
+.undia-gr{background:var(--marfil-2)}
+.frase-gr button{font-size:26px}
 .frase{margin-top:30px;background:var(--negro);color:#F6E7D2;border:1.5px solid var(--ocre);padding:30px 28px}
 .frase h3{font-size:28px;color:#FFF8EC}
 .frase .ayuda{font-size:16.5px;margin:6px 0 20px;color:#EAD9BC}
