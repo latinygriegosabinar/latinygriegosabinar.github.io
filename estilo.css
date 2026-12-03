@@ -754,23 +754,32 @@ header.top nav .nv-sep{width:1px;height:22px;background:rgba(201,146,58,.45);fle
   header.top nav a.nv-pill{order:0}
   header.top nav{gap:6px 18px}
 }
-/* Galería "Grecia y Roma, en imágenes" (3 dic 2026) */
-.galeria-arte{background:var(--negro);color:var(--marfil);padding:70px 0 74px}
-.galeria-arte .eyebrow{color:#F0C98A}
-.galeria-arte h2{color:#FFF8EC}
-.ga-intro{font-size:18px;color:#E3D6C1;margin-top:10px;max-width:700px}
-.obras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:34px}
-.obra{margin:0;background:#2A231E;border:1px solid rgba(201,146,58,.5);padding:8px;display:flex;flex-direction:column}
-.obra-img{overflow:hidden;aspect-ratio:4/3;background:#111}
-.obra-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-.obra:hover .obra-img img{transform:scale(1.06)}
-.obra figcaption{padding:12px 6px 4px;display:flex;flex-direction:column;gap:3px}
-.obra figcaption b{font-family:var(--serif);font-size:23px;line-height:1.15;color:#F0C98A;font-weight:600}
-.obra figcaption span{font-size:15px;color:#E3D6C1;line-height:1.45}
-.obra figcaption small{font-size:12.5px;margin-top:4px}
-.obra figcaption small a{color:#B9AC97}
-@media (max-width:960px){.obras{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.galeria-arte{padding:52px 0 56px}.obras{grid-template-columns:1fr;gap:16px}}
-@media (prefers-reduced-motion:reduce){.obra-img img{transition:none}.obra:hover .obra-img img{transform:none}}
+/* Imágenes de adorno repartidas por la portada (3 dic 2026) */
+.friso{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--negro);border-top:3px solid var(--ocre);border-bottom:3px solid var(--ocre)}
+.fr,.fa{margin:0;position:relative;overflow:hidden;background:#111;line-height:0}
+.fr img{width:100%;height:clamp(220px,24vw,340px);object-fit:cover;transition:transform .8s}
+.fr:hover img{transform:scale(1.05)}
+.fr.arriba img{object-position:50% 12%}
+.fr figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 10px;background:linear-gradient(transparent,rgba(20,16,13,.88));color:#E3D6C1;font-size:13px;line-height:1.4}
+.fr figcaption b,.fa figcaption b{font-family:var(--serif);font-size:19px;color:#F0C98A;font-weight:600}
+.fr figcaption>span{display:none}
+.fr figcaption small{font-size:11.5px;opacity:.85}
+.fr:hover figcaption>span{display:inline}
+.fr figcaption a{color:#CDBFA8}
+.faq-cols{display:grid;grid-template-columns:minmax(0,860px) minmax(0,1fr);gap:34px;align-items:start;margin-top:28px}
+.faq-cols .lista{margin-top:0}
+.faq-arte{position:sticky;top:120px;display:flex;flex-direction:column;gap:18px}
+.fa{border:6px solid #FBF6EE;outline:1px solid var(--ocre);box-shadow:0 6px 18px rgba(0,0,0,.18);background:#FBF6EE}
+.fa img{width:100%;height:auto}
+.fa figcaption{line-height:1.35;padding:8px 2px 2px;font-size:13px;color:#4A3F35}
+.fa figcaption b{display:block;font-size:18px;color:var(--rojo-osc)}
+.fa figcaption small{display:block;margin-top:2px}.fa figcaption small a{color:#6B5D4F}
+@media (max-width:960px){.faq-cols{grid-template-columns:1fr}.faq-arte{position:static;flex-direction:row;order:-1}.fa{flex:1}.fa img{height:180px;object-fit:cover}}
+@media (max-width:620px){
+  .friso{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:4px}
+  .fr{flex:0 0 82%;scroll-snap-align:start}.fr img{height:230px}
+  .fa img{height:130px}.fa figcaption small{display:none}.fa figcaption b{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){.fr img{transition:none}.fr:hover img{transform:none}}
 .ab-buho{width:120px;height:120px}.ab-buho img{height:96px}
 @media (max-width:620px){.ab-buho{width:88px;height:88px}.ab-buho img{height:76px}}
