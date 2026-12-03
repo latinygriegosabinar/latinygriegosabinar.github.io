@@ -69,6 +69,23 @@
       <ul><li>Eutropio escribe frases cortas, con un vocabulario limitado y muy repetido.</li><li>Si conoces sus fórmulas y construcciones, sus textos se vuelven previsibles.</li><li>Practica con frases que crecen, un texto resuelto paso a paso y seis textos típicos.</li></ul>
     </div>
 
+    <div class="j-dua">
+      <h2>Una página pensada para todos</h2>
+      <p>Esta página sigue el Diseño Universal para el Aprendizaje (DUA): ofrece varias formas de entender, de trabajar y de motivarse, para que cada estudiante encuentre la suya.</p>
+      <div class="j-dua-cols">
+        <div><h3>Para entender</h3><ul><li>Resúmenes y tablas.</li><li>Frases que crecen, palabra a palabra.</li><li>Escuchar el latín.</li><li>Letra grande o fácil de leer.</li></ul></div>
+        <div><h3>Para practicar</h3><ul><li>Elige tu camino: paso a paso, con ayudas o por tu cuenta.</li><li>Primero lo intentas, después abres la solución.</li><li>Escribe tu traducción y descárgala.</li><li>Lista para revisar tu trabajo.</li></ul></div>
+        <div><h3>Para motivarte</h3><ul><li>Seis tipos de texto, de reyes a grandes enemigos.</li><li>Un juego de vocabulario.</li><li>Historias de héroes y villanos de Roma.</li></ul></div>
+      </div>
+      <div class="j-camino" role="group" aria-label="Elige tu camino">
+        <span>Elige tu camino:</span>
+        <button type="button" data-camino="guiado" aria-pressed="false">Paso a paso</button>
+        <button type="button" data-camino="ayudas" aria-pressed="true">Con ayudas</button>
+        <button type="button" data-camino="solo" aria-pressed="false">Por mi cuenta</button>
+      </div>
+      <p class="j-camino-txt" id="camino-txt" aria-live="polite"></p>
+    </div>
+
     <div class="pau-bloque">
       <h2>Eutropio y su <i>Breviario</i></h2>
       <p>De la vida de <strong>Eutropio</strong> sabemos poco. Vivió en el siglo IV d. C., fue un alto funcionario de la corte imperial y acompañó al emperador Juliano en su campaña contra los persas (363 d. C.). Hacia el año 369 o 370 escribió, y dedicó al emperador <strong>Valente</strong>, una historia de Roma breve y fácil de leer.</p>
@@ -304,9 +321,12 @@
     <div class="pau-bloque">
       <h2>Un texto como el del examen, resuelto paso a paso</h2>
       <p class="pau-contexto">Contexto: tras la muerte de Rómulo, los romanos eligen un nuevo rey, muy distinto del fundador.</p>
-      <div class="pau-texto" lang="la"><p><i>Postea Numa Pompilius rex creatus est, qui bellum quidem nullum gessit, sed non minus civitati quam Romulus profuit. Nam et leges Romanis moresque constituit et infinita Romae sacra ac templa constituit.</i></p></div>
+      <div class="j-herr"><button type="button" class="j-oir" data-t="res-la">Escuchar el latín</button></div>
+      <div class="pau-texto" id="res-la" lang="la"><p><i>Postea Numa Pompilius rex creatus est, qui bellum quidem nullum gessit, sed non minus civitati quam Romulus profuit. Nam et leges Romanis moresque constituit et infinita Romae sacra ac templa constituit.</i></p></div>
       <p class="pau-fuente">Eutropio, <i>Breviario</i> I 3 (31 palabras, como en el examen).</p>
-      <p>Tradúcelo tú primero. Después, abre los pasos uno a uno.</p>
+      <label class="j-mia-l" for="res-mia">Tradúcelo tú primero</label>
+      <textarea class="j-mia" id="res-mia" data-tit="Numa Pompilio (Eutropio, Breviario I 3)" rows="5"></textarea>
+      <p>Después, abre los pasos uno a uno.</p>
       <div class="faq-pau">
         <details><summary>Paso 1. Los verbos y las oraciones</summary><div class="j-resp"><p>Hay cinco verbos en forma personal: <i>creatus est</i>, <i>gessit</i>, <i>profuit</i> y <i>constituit</i> (dos veces).</p><ul><li><i>Numa Pompilius rex creatus est</i>: oración principal.</li><li><i>qui bellum quidem nullum gessit, sed … profuit</i>: dos oraciones de relativo coordinadas por <i>sed</i> (adversativa). El relativo <i>qui</i> es el sujeto de las dos.</li><li><i>Nam et … constituit et … constituit</i>: dos oraciones coordinadas copulativas (et… et…, "no solo… sino también"); <i>nam</i>, "pues", explica lo anterior.</li></ul></div></details>
         <details><summary>Paso 2. Las palabras que hay que buscar</summary><div class="j-resp"><ul>
@@ -341,76 +361,105 @@
           <p><strong>En buen castellano:</strong> "Después fue elegido rey Numa Pompilio, que no hizo ninguna guerra, pero no fue menos útil a la ciudad que Rómulo: dio a los romanos leyes y costumbres, y fundó en Roma innumerables cultos y templos."</p>
         </div></details>
       </div>
+      <div class="j-auto">
+        <h3>Revisa tu traducción</h3>
+        <ul class="dua-check">
+        <li><input type="checkbox" id="auto0"> <label for="auto0">He encontrado todos los verbos en forma personal y sé cuál es el principal.</label></li>
+        <li><input type="checkbox" id="auto1"> <label for="auto1">He reconocido los participios y los ablativos absolutos.</label></li>
+        <li><input type="checkbox" id="auto2"> <label for="auto2">He buscado en el diccionario el enunciado de cada palabra, no la forma del texto.</label></li>
+        <li><input type="checkbox" id="auto3"> <label for="auto3">Mi traducción se entiende en castellano y no me he dejado ninguna palabra.</label></li>
+        <li><input type="checkbox" id="auto4"> <label for="auto4">He respetado los tiempos verbales y el singular o plural.</label></li>
+        </ul>
+      </div>
     </div>
 
     <div class="pau-bloque" id="textos">
       <h2>Textos para practicar</h2>
-      <p>Seis textos, uno de cada tipo, de longitud parecida a la del examen. Tradúcelos con el diccionario; si te atascas, abre la ayuda de vocabulario y lo que conviene fijarse. La traducción, al final.</p>
+      <p>Seis textos, uno de cada tipo, de longitud parecida a la del examen. Tradúcelos con el diccionario; si te atascas, abre la ayuda de vocabulario y lo que conviene fijarse. Tu traducción se guarda en este navegador; al final puedes descargarlas todas.</p>
       <div class="j-texto" id="t1">
         <h3>1. Un rey: Servio Tulio</h3>
-        <div class="pau-texto" lang="la"><p><i>Post hunc Servius Tullius suscepit imperium, genitus ex nobili femina, captiva tamen et ancilla. Hic quoque Sabinos subegit, montes tres, Quirinalem, Viminalem, Esquilinum, urbi adiunxit, fossas circum murum duxit.</i></p></div>
+        <div class="j-herr"><button type="button" class="j-oir" data-t="t1-la">Escuchar el latín</button></div>
+        <div class="pau-texto" id="t1-la" lang="la"><p><i>Post hunc Servius Tullius suscepit imperium, genitus ex nobili femina, captiva tamen et ancilla. Hic quoque Sabinos subegit, montes tres, Quirinalem, Viminalem, Esquilinum, urbi adiunxit, fossas circum murum duxit.</i></p></div>
         <p class="pau-fuente">Adaptado de <i>Breviario</i> I 7 (29 palabras).</p>
         <div class="faq-pau">
-          <details><summary>Ayuda de vocabulario</summary><div class="j-resp"><ul><li>suscipio, -is, -ere, suscepi, susceptum: asumir.</li><li>gigno, -is, -ere, genui, genitum: engendrar; genitus ex, "hijo de".</li><li>captiva, -ae: prisionera. ancilla, -ae: esclava.</li><li>subigo, -is, -ere, subegi, subactum: someter.</li><li>adiungo, -is, -ere, adiunxi, adiunctum: unir [a, + dativo].</li><li>fossa, -ae: foso. murus, -i: muralla. duco: aquí, "trazar".</li></ul></div></details>
-          <details><summary>Fíjate en…</summary><div class="j-resp"><ul><li>post hunc: hunc es el rey anterior, Tarquinio Prisco.</li><li>genitus: participio concertado con Servius Tullius.</li><li>tamen: "sin embargo"; aquí, "aunque".</li><li>Quirinalem, Viminalem, Esquilinum: aposiciones de montes tres.</li><li>urbi: dativo, complemento de adiunxit.</li></ul></div></details>
-          <details><summary>Traducción</summary><div class="j-resp"><p>"Después de este asumió el poder Servio Tulio, hijo de una mujer noble, aunque prisionera y esclava. También él sometió a los sabinos, unió a la ciudad tres colinas, el Quirinal, el Viminal y el Esquilino, y trazó fosos alrededor de la muralla."</p></div></details>
+          <details class="nivel-a"><summary>Ayuda de vocabulario</summary><div class="j-resp"><ul><li>suscipio, -is, -ere, suscepi, susceptum: asumir.</li><li>gigno, -is, -ere, genui, genitum: engendrar; genitus ex, "hijo de".</li><li>captiva, -ae: prisionera. ancilla, -ae: esclava.</li><li>subigo, -is, -ere, subegi, subactum: someter.</li><li>adiungo, -is, -ere, adiunxi, adiunctum: unir [a, + dativo].</li><li>fossa, -ae: foso. murus, -i: muralla. duco: aquí, "trazar".</li></ul></div></details>
+          <details class="nivel-a"><summary>Fíjate en…</summary><div class="j-resp"><ul><li>post hunc: hunc es el rey anterior, Tarquinio Prisco.</li><li>genitus: participio concertado con Servius Tullius.</li><li>tamen: "sin embargo"; aquí, "aunque".</li><li>Quirinalem, Viminalem, Esquilinum: aposiciones de montes tres.</li><li>urbi: dativo, complemento de adiunxit.</li></ul></div></details>
         </div>
+        <label class="j-mia-l" for="t1-mia">Tu traducción</label>
+        <textarea class="j-mia" id="t1-mia" data-tit="1. Un rey: Servio Tulio (Adaptado de Breviario I 7.)" rows="4"></textarea>
+        <div class="faq-pau"><details><summary>Traducción</summary><div class="j-resp"><p>"Después de este asumió el poder Servio Tulio, hijo de una mujer noble, aunque prisionera y esclava. También él sometió a los sabinos, unió a la ciudad tres colinas, el Quirinal, el Viminal y el Esquilino, y trazó fosos alrededor de la muralla."</p></div></details></div>
       </div>
       <div class="j-texto" id="t2">
         <h3>2. Las instituciones: los primeros cónsules</h3>
-        <div class="pau-texto" lang="la"><p><i>Hinc consules coepere, pro uno rege duo, hac causa creati, ut, si unus malus esse voluisset, alter eum habens potestatem similem coerceret. Et placuit, ne imperium longius quam annuum haberent.</i></p></div>
+        <div class="j-herr"><button type="button" class="j-oir" data-t="t2-la">Escuchar el latín</button></div>
+        <div class="pau-texto" id="t2-la" lang="la"><p><i>Hinc consules coepere, pro uno rege duo, hac causa creati, ut, si unus malus esse voluisset, alter eum habens potestatem similem coerceret. Et placuit, ne imperium longius quam annuum haberent.</i></p></div>
         <p class="pau-fuente"><i>Breviario</i> I 9 (30 palabras).</p>
         <div class="faq-pau">
-          <details><summary>Ayuda de vocabulario</summary><div class="j-resp"><ul><li>hinc: desde entonces.</li><li>coepi, coepisse: empezar; coepere = coeperunt.</li><li>causa, -ae: motivo.</li><li>coerceo, -es, -ere, -ui, -itum: contener, reprimir.</li><li>placet, placuit (impersonal): parece bien, se decide.</li><li>annuus, -a, -um: de un año.</li></ul></div></details>
-          <details><summary>Fíjate en…</summary><div class="j-resp"><ul><li>coepere: terminación -ere de la 3.ª persona del plural del perfecto (= coeperunt).</li><li>hac causa … ut: oración final, "por este motivo: para que…".</li><li>habens: participio concertado con alter.</li><li>ne … haberent: completiva negativa de placuit: "que no tuvieran".</li><li>longius quam annuum: comparativo, "más que de un año".</li></ul></div></details>
-          <details><summary>Traducción</summary><div class="j-resp"><p>"Desde entonces empezó a haber cónsules: dos en lugar de un rey, nombrados por este motivo: que, si uno quería ser malo, el otro, que tenía un poder semejante, lo contuviera. Y se decidió que no tuvieran el mando más de un año."</p></div></details>
+          <details class="nivel-a"><summary>Ayuda de vocabulario</summary><div class="j-resp"><ul><li>hinc: desde entonces.</li><li>coepi, coepisse: empezar; coepere = coeperunt.</li><li>causa, -ae: motivo.</li><li>coerceo, -es, -ere, -ui, -itum: contener, reprimir.</li><li>placet, placuit (impersonal): parece bien, se decide.</li><li>annuus, -a, -um: de un año.</li></ul></div></details>
+          <details class="nivel-a"><summary>Fíjate en…</summary><div class="j-resp"><ul><li>coepere: terminación -ere de la 3.ª persona del plural del perfecto (= coeperunt).</li><li>hac causa … ut: oración final, "por este motivo: para que…".</li><li>habens: participio concertado con alter.</li><li>ne … haberent: completiva negativa de placuit: "que no tuvieran".</li><li>longius quam annuum: comparativo, "más que de un año".</li></ul></div></details>
         </div>
+        <label class="j-mia-l" for="t2-mia">Tu traducción</label>
+        <textarea class="j-mia" id="t2-mia" data-tit="2. Las instituciones: los primeros cónsules (Breviario I 9.)" rows="4"></textarea>
+        <div class="faq-pau"><details><summary>Traducción</summary><div class="j-resp"><p>"Desde entonces empezó a haber cónsules: dos en lugar de un rey, nombrados por este motivo: que, si uno quería ser malo, el otro, que tenía un poder semejante, lo contuviera. Y se decidió que no tuvieran el mando más de un año."</p></div></details></div>
       </div>
       <div class="j-texto" id="t3">
         <h3>3. Las fechas: los decenviros</h3>
-        <div class="pau-texto" lang="la"><p><i>Anno trecentesimo et altero ab urbe condita imperium consulare cessavit et pro duobus consulibus decem facti sunt, qui summam potestatem haberent, decemviri nominati.</i></p></div>
+        <div class="j-herr"><button type="button" class="j-oir" data-t="t3-la">Escuchar el latín</button></div>
+        <div class="pau-texto" id="t3-la" lang="la"><p><i>Anno trecentesimo et altero ab urbe condita imperium consulare cessavit et pro duobus consulibus decem facti sunt, qui summam potestatem haberent, decemviri nominati.</i></p></div>
         <p class="pau-fuente"><i>Breviario</i> I 18 (23 palabras).</p>
         <div class="faq-pau">
-          <details><summary>Ayuda de vocabulario</summary><div class="j-resp"><ul><li>trecentesimus et alter: tricentésimo segundo (año 302 de Roma, 451 a. C.).</li><li>condo, -is, -ere, condidi, conditum: fundar.</li><li>cesso, -as, -are, -avi, -atum: cesar, terminar.</li><li>summus, -a, -um: supremo.</li><li>nomino, -as, -are: llamar, nombrar.</li></ul></div></details>
-          <details><summary>Fíjate en…</summary><div class="j-resp"><ul><li>anno …: ablativo de tiempo, "en el año…".</li><li>ab urbe condita: lit. "desde la ciudad fundada", es decir, "desde la fundación de la ciudad".</li><li>pro + ablativo: "en lugar de".</li><li>qui … haberent: relativo con subjuntivo de valor final, "para que tuvieran".</li><li>decemviri nominati: predicativo, "llamados decenviros".</li></ul></div></details>
-          <details><summary>Traducción</summary><div class="j-resp"><p>"En el año trescientos dos desde la fundación de la ciudad cesó el poder consular y, en lugar de dos cónsules, se nombraron diez magistrados, llamados decenviros, para que tuvieran el poder supremo."</p></div></details>
+          <details class="nivel-a"><summary>Ayuda de vocabulario</summary><div class="j-resp"><ul><li>trecentesimus et alter: tricentésimo segundo (año 302 de Roma, 451 a. C.).</li><li>condo, -is, -ere, condidi, conditum: fundar.</li><li>cesso, -as, -are, -avi, -atum: cesar, terminar.</li><li>summus, -a, -um: supremo.</li><li>nomino, -as, -are: llamar, nombrar.</li></ul></div></details>
+          <details class="nivel-a"><summary>Fíjate en…</summary><div class="j-resp"><ul><li>anno …: ablativo de tiempo, "en el año…".</li><li>ab urbe condita: lit. "desde la ciudad fundada", es decir, "desde la fundación de la ciudad".</li><li>pro + ablativo: "en lugar de".</li><li>qui … haberent: relativo con subjuntivo de valor final, "para que tuvieran".</li><li>decemviri nominati: predicativo, "llamados decenviros".</li></ul></div></details>
         </div>
+        <label class="j-mia-l" for="t3-mia">Tu traducción</label>
+        <textarea class="j-mia" id="t3-mia" data-tit="3. Las fechas: los decenviros (Breviario I 18.)" rows="4"></textarea>
+        <div class="faq-pau"><details><summary>Traducción</summary><div class="j-resp"><p>"En el año trescientos dos desde la fundación de la ciudad cesó el poder consular y, en lugar de dos cónsules, se nombraron diez magistrados, llamados decenviros, para que tuvieran el poder supremo."</p></div></details></div>
       </div>
       <div class="j-texto" id="t4">
         <h3>4. Una guerra: los galos en Roma</h3>
-        <div class="pau-texto" lang="la"><p><i>Galli Senones ad urbem venerunt et victos Romanos apud flumen Alliam secuti etiam urbem occupaverunt. Neque defendi quicquam nisi Capitolium potuit.</i></p></div>
+        <div class="j-herr"><button type="button" class="j-oir" data-t="t4-la">Escuchar el latín</button></div>
+        <div class="pau-texto" id="t4-la" lang="la"><p><i>Galli Senones ad urbem venerunt et victos Romanos apud flumen Alliam secuti etiam urbem occupaverunt. Neque defendi quicquam nisi Capitolium potuit.</i></p></div>
         <p class="pau-fuente">Adaptado de <i>Breviario</i> I 20 (21 palabras).</p>
         <div class="faq-pau">
-          <details><summary>Ayuda de vocabulario</summary><div class="j-resp"><ul><li>Senones, -um: senones, pueblo galo.</li><li>sequor, -eris, sequi, secutus sum: seguir, perseguir (deponente).</li><li>Allia, -ae: el Alia, río cercano a Roma.</li><li>quisquam, quicquam: alguien, algo; con negación, "nadie", "nada".</li><li>nisi: excepto, salvo.</li></ul></div></details>
-          <details><summary>Fíjate en…</summary><div class="j-resp"><ul><li>victos: participio de perfecto concertado con Romanos, "a los romanos vencidos".</li><li>secuti: participio de un verbo deponente, con valor activo: "tras perseguir".</li><li>etiam: "incluso".</li><li>defendi: infinitivo pasivo que depende de potuit: "no pudo ser defendido nada".</li></ul></div></details>
-          <details><summary>Traducción</summary><div class="j-resp"><p>"Los galos senones llegaron a la ciudad y, tras perseguir a los romanos vencidos junto al río Alia, ocuparon incluso la ciudad. No se pudo defender nada salvo el Capitolio."</p></div></details>
+          <details class="nivel-a"><summary>Ayuda de vocabulario</summary><div class="j-resp"><ul><li>Senones, -um: senones, pueblo galo.</li><li>sequor, -eris, sequi, secutus sum: seguir, perseguir (deponente).</li><li>Allia, -ae: el Alia, río cercano a Roma.</li><li>quisquam, quicquam: alguien, algo; con negación, "nadie", "nada".</li><li>nisi: excepto, salvo.</li></ul></div></details>
+          <details class="nivel-a"><summary>Fíjate en…</summary><div class="j-resp"><ul><li>victos: participio de perfecto concertado con Romanos, "a los romanos vencidos".</li><li>secuti: participio de un verbo deponente, con valor activo: "tras perseguir".</li><li>etiam: "incluso".</li><li>defendi: infinitivo pasivo que depende de potuit: "no pudo ser defendido nada".</li></ul></div></details>
         </div>
+        <label class="j-mia-l" for="t4-mia">Tu traducción</label>
+        <textarea class="j-mia" id="t4-mia" data-tit="4. Una guerra: los galos en Roma (Adaptado de Breviario I 20.)" rows="4"></textarea>
+        <div class="faq-pau"><details><summary>Traducción</summary><div class="j-resp"><p>"Los galos senones llegaron a la ciudad y, tras perseguir a los romanos vencidos junto al río Alia, ocuparon incluso la ciudad. No se pudo defender nada salvo el Capitolio."</p></div></details></div>
       </div>
       <div class="j-texto" id="t5">
         <h3>5. Un ejemplo de virtud: Fabricio y Pirro</h3>
-        <div class="pau-texto" lang="la"><p><i>Pyrrhus Fabricium, legatum Romanorum, quarta parte regni promissa ad se transire voluit, sed contemptus est a Fabricio. Tum rex dixit: &quot;Ille est Fabricius, qui difficilius ab honestate quam sol a cursu suo averti potest.&quot;</i></p></div>
+        <div class="j-herr"><button type="button" class="j-oir" data-t="t5-la">Escuchar el latín</button></div>
+        <div class="pau-texto" id="t5-la" lang="la"><p><i>Pyrrhus Fabricium, legatum Romanorum, quarta parte regni promissa ad se transire voluit, sed contemptus est a Fabricio. Tum rex dixit: &quot;Ille est Fabricius, qui difficilius ab honestate quam sol a cursu suo averti potest.&quot;</i></p></div>
         <p class="pau-fuente">Adaptado de <i>Breviario</i> II 12-14 (34 palabras).</p>
         <div class="faq-pau">
-          <details><summary>Ayuda de vocabulario</summary><div class="j-resp"><ul><li>legatus, -i: embajador.</li><li>promitto, -is, -ere, promisi, promissum: prometer.</li><li>transeo, -is, -ire, -ii, -itum: pasar(se).</li><li>contemno, -is, -ere, contempsi, contemptum: despreciar.</li><li>honestas, -atis (f.): honradez. cursus, -us (m.): curso.</li><li>averto, -is, -ere, averti, aversum: apartar.</li></ul></div></details>
-          <details><summary>Fíjate en…</summary><div class="j-resp"><ul><li>legatum Romanorum: aposición de Fabricium.</li><li>quarta parte regni promissa: ablativo absoluto, "prometiéndole la cuarta parte del reino".</li><li>Fabricium … ad se transire voluit: infinitivo con sujeto en acusativo: "quiso que Fabricio se pasara a su bando".</li><li>a Fabricio: complemento agente de la pasiva contemptus est.</li><li>difficilius … quam: comparación; averti es infinitivo pasivo.</li></ul></div></details>
-          <details><summary>Traducción</summary><div class="j-resp"><p>"Pirro quiso que Fabricio, embajador de los romanos, se pasara a su bando prometiéndole la cuarta parte de su reino, pero Fabricio lo rechazó con desprecio. Entonces el rey dijo: «Ese es Fabricio, al que es más difícil apartar de la honradez que al sol de su curso»."</p></div></details>
+          <details class="nivel-a"><summary>Ayuda de vocabulario</summary><div class="j-resp"><ul><li>legatus, -i: embajador.</li><li>promitto, -is, -ere, promisi, promissum: prometer.</li><li>transeo, -is, -ire, -ii, -itum: pasar(se).</li><li>contemno, -is, -ere, contempsi, contemptum: despreciar.</li><li>honestas, -atis (f.): honradez. cursus, -us (m.): curso.</li><li>averto, -is, -ere, averti, aversum: apartar.</li></ul></div></details>
+          <details class="nivel-a"><summary>Fíjate en…</summary><div class="j-resp"><ul><li>legatum Romanorum: aposición de Fabricium.</li><li>quarta parte regni promissa: ablativo absoluto, "prometiéndole la cuarta parte del reino".</li><li>Fabricium … ad se transire voluit: infinitivo con sujeto en acusativo: "quiso que Fabricio se pasara a su bando".</li><li>a Fabricio: complemento agente de la pasiva contemptus est.</li><li>difficilius … quam: comparación; averti es infinitivo pasivo.</li></ul></div></details>
         </div>
+        <label class="j-mia-l" for="t5-mia">Tu traducción</label>
+        <textarea class="j-mia" id="t5-mia" data-tit="5. Un ejemplo de virtud: Fabricio y Pirro (Adaptado de Breviario II 12-14.)" rows="4"></textarea>
+        <div class="faq-pau"><details><summary>Traducción</summary><div class="j-resp"><p>"Pirro quiso que Fabricio, embajador de los romanos, se pasara a su bando prometiéndole la cuarta parte de su reino, pero Fabricio lo rechazó con desprecio. Entonces el rey dijo: «Ese es Fabricio, al que es más difícil apartar de la honradez que al sol de su curso»."</p></div></details></div>
       </div>
       <div class="j-texto" id="t6">
         <h3>6. Un gran enemigo: Aníbal</h3>
-        <div class="pau-texto" lang="la"><p><i>Hannibal, dux Carthaginiensium, Saguntum, Hispaniae civitatem Romanis amicam, oppugnare adgressus est annum agens vicesimum aetatis, copiis congregatis CL milibus. Huic Romani per legatos denuntiaverunt, ut bello abstineret.</i></p></div>
+        <div class="j-herr"><button type="button" class="j-oir" data-t="t6-la">Escuchar el latín</button></div>
+        <div class="pau-texto" id="t6-la" lang="la"><p><i>Hannibal, dux Carthaginiensium, Saguntum, Hispaniae civitatem Romanis amicam, oppugnare adgressus est annum agens vicesimum aetatis, copiis congregatis CL milibus. Huic Romani per legatos denuntiaverunt, ut bello abstineret.</i></p></div>
         <p class="pau-fuente">Adaptado de <i>Breviario</i> III 7 (27 palabras).</p>
         <div class="faq-pau">
-          <details><summary>Ayuda de vocabulario</summary><div class="j-resp"><ul><li>Carthaginienses, -ium: cartagineses.</li><li>adgredior, -eris, -gredi, -gressus sum: emprender, disponerse a (deponente).</li><li>ago annum vicesimum aetatis: tener veinte años (lit. "pasar el año vigésimo de la edad").</li><li>congrego, -as, -are: reunir.</li><li>denuntio, -as, -are: advertir, ordenar.</li><li>abstineo, -es, -ere: apartarse [de, + ablativo].</li></ul></div></details>
-          <details><summary>Fíjate en…</summary><div class="j-resp"><ul><li>dux Carthaginiensium y civitatem … amicam: aposiciones.</li><li>Romanis: dativo con amicam, "amiga de los romanos".</li><li>adgressus est: deponente; lleva el infinitivo oppugnare.</li><li>copiis congregatis CL milibus: ablativo absoluto, "tras reunir ciento cincuenta mil soldados".</li><li>ut … abstineret: completiva de denuntiaverunt: "que se abstuviera".</li></ul></div></details>
-          <details><summary>Traducción</summary><div class="j-resp"><p>"Aníbal, general de los cartagineses, se dispuso a atacar Sagunto, ciudad de Hispania aliada de los romanos, cuando tenía veinte años, tras reunir un ejército de ciento cincuenta mil hombres. Los romanos le ordenaron por medio de embajadores que se abstuviera de la guerra."</p></div></details>
+          <details class="nivel-a"><summary>Ayuda de vocabulario</summary><div class="j-resp"><ul><li>Carthaginienses, -ium: cartagineses.</li><li>adgredior, -eris, -gredi, -gressus sum: emprender, disponerse a (deponente).</li><li>ago annum vicesimum aetatis: tener veinte años (lit. "pasar el año vigésimo de la edad").</li><li>congrego, -as, -are: reunir.</li><li>denuntio, -as, -are: advertir, ordenar.</li><li>abstineo, -es, -ere: apartarse [de, + ablativo].</li></ul></div></details>
+          <details class="nivel-a"><summary>Fíjate en…</summary><div class="j-resp"><ul><li>dux Carthaginiensium y civitatem … amicam: aposiciones.</li><li>Romanis: dativo con amicam, "amiga de los romanos".</li><li>adgressus est: deponente; lleva el infinitivo oppugnare.</li><li>copiis congregatis CL milibus: ablativo absoluto, "tras reunir ciento cincuenta mil soldados".</li><li>ut … abstineret: completiva de denuntiaverunt: "que se abstuviera".</li></ul></div></details>
         </div>
+        <label class="j-mia-l" for="t6-mia">Tu traducción</label>
+        <textarea class="j-mia" id="t6-mia" data-tit="6. Un gran enemigo: Aníbal (Adaptado de Breviario III 7.)" rows="4"></textarea>
+        <div class="faq-pau"><details><summary>Traducción</summary><div class="j-resp"><p>"Aníbal, general de los cartagineses, se dispuso a atacar Sagunto, ciudad de Hispania aliada de los romanos, cuando tenía veinte años, tras reunir un ejército de ciento cincuenta mil hombres. Los romanos le ordenaron por medio de embajadores que se abstuviera de la guerra."</p></div></details></div>
       </div>
+      <p><button type="button" class="btn btn-ocre" id="j-descargar">Descargar mis traducciones</button></p>
     </div>
 
     <div class="pau-bloque">
       <h2>Para seguir practicando</h2>
-      <p>Lo que manda es siempre lo oficial: consulta las <a href="https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/examanes_anios_anteriores/selectividad/sel_2026-2027-Orientaciones_latin.pdf" target="_blank" rel="noopener">directrices y orientaciones de Latín II 2026-2027<span class="vh"> (se abre en una pestaña nueva)</span></a> y la <a href="https://sites.google.com/view/latin-pevau-andalucia" target="_blank" rel="noopener">web de la coordinación de Latín II<span class="vh"> (se abre en una pestaña nueva)</span></a>, con la antología de textos. Y si estudias con nosotros, en el aula virtual tienes muchos más textos de Eutropio para practicar con tu profesor.</p>
+      <p>Lo que manda es siempre lo oficial: consulta las <a href="https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/examanes_anios_anteriores/selectividad/sel_2026-2027-Orientaciones_latin.pdf" target="_blank" rel="noopener">directrices y orientaciones de Latín II 2026-2027<span class="vh"> (se abre en una pestaña nueva)</span></a> y la <a href="https://sites.google.com/view/latin-pevau-andalucia" target="_blank" rel="noopener">web de la coordinación de Latín II<span class="vh"> (se abre en una pestaña nueva)</span></a>. Si te atrae más la poesía, tienes también la página para <a href="antologia.html">traducir la antología poética</a>. Y si estudias con nosotros, en el aula virtual tienes muchos más textos de Eutropio para practicar con tu profesor.</p>
     </div>
 
     <p class="pau-volver"><a href="./">← Volver a Latín II en la PAU</a></p>
@@ -428,6 +477,23 @@
 .j-texto .pau-fuente{margin:6px 0 10px}
 .j-ej{background:#fff;border:1px solid var(--ocre);padding:10px 14px}
 .j-fuente{font-size:15px;color:#4A3F35}
+.j-dua{background:#FBF6EE;border:1px solid var(--ocre);border-left:5px solid var(--rojo);padding:16px 20px;margin:0 0 32px;max-width:900px}
+.j-dua h2{margin:0 0 6px;font-size:26px}
+.j-dua-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:10px 0 14px}
+.j-dua-cols h3{margin:0 0 4px;font-size:19px;color:var(--rojo-osc)}
+.j-dua-cols ul{margin:0;padding-left:18px;font-size:16px}
+.j-camino{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.j-camino span{font-weight:600;margin-right:4px}
+.j-camino button,.j-herr button{font-family:var(--sans);font-size:15px;padding:8px 12px;min-height:44px;border:1.5px solid var(--rojo);background:#fff;color:var(--rojo);cursor:pointer}
+.j-camino button[aria-pressed="true"]{background:var(--rojo);color:#fff}
+.j-camino-txt{font-size:15px;margin:8px 0 0;color:#4A3F35}
+.j-herr{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+body[data-camino="solo"] .nivel-a{display:none}
+.j-mia-l{display:block;font-weight:600;margin:12px 0 4px}
+.j-mia{width:100%;box-sizing:border-box;font-family:var(--sans);font-size:17px;padding:10px;border:1.5px solid var(--ocre);background:#fff;margin:0 0 10px}
+.j-auto{background:#FBF6EE;border:1px solid var(--ocre);padding:12px 18px;margin-top:20px;max-width:760px}
+.j-auto h3{margin:0 0 6px}
+@media print{.j-camino,.j-herr,#j-descargar,#voc-jugar{display:none}}
 .j-juego{background:#FBF6EE;border:1px solid var(--ocre);border-left:5px solid var(--ocre-osc);padding:16px 20px;margin:0 0 20px;max-width:640px}
 .j-preg{font-family:var(--serif);font-style:italic;font-size:30px;margin:6px 0 12px}
 .j-ops{display:grid;gap:8px}
@@ -463,6 +529,7 @@ sig.addEventListener('click',function(){if(i<4){i++;pinta()}else{res.textContent
 document.getElementById('voc-jugar').addEventListener('click',function(){J.hidden=false;nueva();});
 })();
 </script>
+<script src="traducir.js" defer></script>
 <script src="../dua.js" defer></script>
 </main>
 
