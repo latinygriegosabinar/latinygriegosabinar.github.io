@@ -37,15 +37,17 @@
   <div class="wrap">
     <a class="marca" href="#inicio"><span class="marca-logo"><picture><source type="image/webp" srcset="mochuelo-romano-240.webp"><img src="mochuelo-romano-240.png" width="186" height="240" alt=""></picture></span><span class="marca-txt"><b>Latín y Griego</b><span>IES Sabinar · Roquetas de Mar</span></span></a>
     <nav aria-label="Secciones">
-      <a href="#eso">4.º de ESO</a>
+      <a href="familias/" class="nv-pill nv-fam"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.5" cy="6.5" r="3"/><circle cx="16.5" cy="7.5" r="2.5"/><path d="M2.5 20c0-4 2.7-7 6-7s6 3 6 7z"/><path d="M13.5 20c.3-3 1.5-5.5 3-5.5s4.2 2 4.7 5.5z"/></svg>Información para familias</a>
+      <a href="#alumnos" class="nv-pill nv-alu">Información para alumnos</a>
+      <span class="nv-sep" aria-hidden="true"></span>
       <a href="#itinerario">Bachillerato</a>
       <a href="#apuntarte">Apúntate</a>
       <a href="adultos/">Adultos</a>
       <a href="aprende/">Aprende y juega</a>
-      <a href="pau/">PAU</a>
       <a href="noticias/">Noticias</a>
       <a href="programaciones/">Programaciones</a>
-      <a href="#contacto">Contacto</a>
+      <a href="pau/" class="nv-pill nv-pau">PAU</a>
+      <a href="#contacto" class="nv-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zm2 2v.5l7 4.5 7-4.5V7zm14 2.9-7 4.5-7-4.5V17h14z"/></svg>Contacto</a>
     </nav>
   </div>
 </header>
@@ -60,7 +62,9 @@
         <p class="sub">Ven a descubrirla con nosotros: en la ESO, en el Bachillerato de Humanidades y en la enseñanza de personas adultas.</p>
         <p class="lema"><span lang="la">Sapere aude</span>: "atrévete a saber".</p>
         <div class="botones">
-          <a class="btn btn-ocre" href="#itinerario">Bachillerato de Humanidades</a>
+          <a class="btn btn-ocre" href="#alumnos">Información para alumnos: ¿qué puedo elegir?</a>
+          <a class="btn btn-linea" href="familias/">Información para las familias</a>
+          <a class="btn btn-linea" href="#itinerario">Bachillerato de Humanidades</a>
           <a class="btn btn-linea" href="#eso">Latín en 4.º de ESO</a>
           <a class="btn btn-linea" href="adultos/">Bachillerato para personas adultas (semipresencial)</a>
         </div>
@@ -82,29 +86,123 @@
   <div class="greca zocalo" aria-hidden="true"></div>
 </section>
 
-<section class="puertas">
+<section id="elige" class="elige">
   <div class="wrap">
     <p class="eyebrow">Empieza por aquí</p>
-    <h2>¿Quién eres?</h2>
-    <div class="grid">
-      <a class="puerta p-rojo" href="#eso"><div class="puerta-in">
-        <span class="num" aria-hidden="true">I</span>
-        <h3>Estoy en 3.º o 4.º de ESO</h3>
-        <p>Descubre Latín en 4.º: palabras, mitos y la vida en Roma.</p>
-        <span class="ir">Ver Latín en 4.º →</span>
-      </div></a>
-      <a class="puerta p-negro" href="#itinerario"><div class="puerta-in">
-        <span class="num" aria-hidden="true">II</span>
-        <h3>Voy a hacer Bachillerato</h3>
-        <p>El itinerario de Humanidades, con Latín y Griego en los dos cursos.</p>
-        <span class="ir">Ver el itinerario →</span>
-      </div></a>
-      <a class="puerta p-ocre" href="adultos/"><div class="puerta-in">
-        <span class="num" aria-hidden="true">III</span>
-        <h3>Soy adulto y quiero estudiar</h3>
-        <p>Bachillerato por la tarde-noche y semipresencial, compatible con tu vida.</p>
-        <span class="ir">Ver personas adultas →</span>
-      </div></a>
+    <h2>¿Qué puedes elegir con nosotros?</h2>
+    <p class="elige-intro">Información clara para las familias y para los alumnos, en un minuto.</p>
+
+    <a class="familia-banda" href="familias/">
+      <span class="fb-icono" aria-hidden="true"><svg viewBox="0 0 48 48" width="48" height="48"><circle cx="17" cy="13" r="6"/><circle cx="33" cy="15" r="5"/><path d="M5 40c0-8 5.5-14 12-14s12 6 12 14z"/><path d="M27 40c.5-6 3-11 6-11s8.5 4 9.5 11z"/></svg></span>
+      <span class="fb-txt"><span class="fb-eti">Madres, padres y familias</span><b>Información para las familias: qué puede elegir su hijo o hija, cuándo y por qué le conviene</b><span class="fb-sub">Optativas de la ESO, Bachillerato de Humanidades, matrícula y PAU, explicado sin tecnicismos.</span></span>
+      <span class="fb-ir" aria-hidden="true">Ver la información →</span>
+    </a>
+
+    <div class="alumnos-banda" id="alumnos">
+      <span class="ab-buho"><picture><source type="image/webp" srcset="mochuelo-romano-240.webp"><img src="mochuelo-romano-240.png" width="186" height="240" alt="El mochuelo del instituto vestido de romano"></picture></span>
+      <div class="ab-txt"><span class="fb-eti">Alumnos y alumnas</span><h3 class="elige-preg" id="elige-titulo">Información para alumnos: ¿en qué curso estás?</h3><p>Pulsa tu curso y te contamos qué puedes elegir el año que viene y por qué te conviene.</p></div>
+    </div>
+    <div class="cursos" role="tablist" aria-labelledby="elige-titulo">
+      <a class="curso-tab" role="tab" id="t-2eso" href="#estoy-2eso" aria-controls="estoy-2eso"><span class="ct-n">2.º</span><span class="ct-t">Estoy en<br>2.º de ESO</span></a>
+      <a class="curso-tab" role="tab" id="t-3eso" href="#estoy-3eso" aria-controls="estoy-3eso"><span class="ct-n">3.º</span><span class="ct-t">Estoy en<br>3.º de ESO</span></a>
+      <a class="curso-tab" role="tab" id="t-4eso" href="#estoy-4eso" aria-controls="estoy-4eso"><span class="ct-n">4.º</span><span class="ct-t">Estoy en<br>4.º de ESO</span></a>
+      <a class="curso-tab" role="tab" id="t-1bach" href="#estoy-1bach" aria-controls="estoy-1bach"><span class="ct-n">1.º</span><span class="ct-t">Estoy en<br>1.º de Bachillerato</span></a>
+      <a class="curso-tab" role="tab" id="t-adulto" href="#estoy-adulto" aria-controls="estoy-adulto"><span class="ct-n ct-adulto" aria-hidden="true">+18</span><span class="ct-t">Soy adulto y quiero estudiar</span></a>
+    </div>
+
+    <div class="paneles">
+      <article class="panel-curso" id="estoy-2eso" role="tabpanel" aria-labelledby="t-2eso">
+        <figure class="pc-img"><img src="enl-escuchar.jpg" width="450" height="300" loading="lazy" decoding="async" alt="Mosaico romano con dos máscaras de teatro: la de la tragedia y la de la comedia"><figcaption>Máscaras de teatro, mosaico romano (Museos Capitolinos). <a href="https://commons.wikimedia.org/wiki/File:Mosaic_of_the_theatrical_masks_-_Google_Art_Project.jpg" target="_blank" rel="noopener">Dominio público<span class="vh"> (se abre en una pestaña nueva)</span></a></figcaption></figure>
+        <div class="pc-cab"><span class="pc-de">Estoy en 2.º de ESO</span><span class="pc-flecha" aria-hidden="true">→</span><span class="pc-a">En 3.º, elige <b>Cultura Clásica</b></span></div>
+        <div class="pc-cuerpo">
+          <div><h4>Qué es</h4><p>Un viaje por Grecia y Roma: dioses y héroes, la vida de un niño romano, el teatro, los Juegos Olímpicos, la Roquetas romana (Turaniana) y el origen de las palabras que usas cada día. No hace falta saber nada antes: solo curiosidad.</p></div>
+          <div><h4>Por qué te conviene</h4><ul><li>Entenderás de dónde vienen series, películas, videojuegos y marcas: Nike, Pandora, Marvel…</li><li>Mejorarás tu vocabulario y tu ortografía sin darte cuenta.</li><li>Es la mejor preparación para Latín de 4.º.</li></ul></div>
+          <div class="pc-hacer"><h4>Qué tienes que hacer</h4><p>Es la optativa que proponemos para el curso 2027-2028. Cuando el instituto te pregunte qué materias quieres el año que viene, <b>márcala</b>: las optativas se imparten cuando hay alumnado que las pide. ¡Tu elección cuenta!</p></div>
+        </div>
+        <p class="pc-despues"><span>Y después:</span> Latín en 4.º de ESO → Bachillerato de Humanidades</p>
+        <div class="pc-botones"><a class="btn btn-rojo" href="aprende/">Pruébalo: aprende y juega</a><a class="btn btn-borde" href="https://www.ies-sabinar.com/uploads/102037-alumnado1heacabado2eso.pdf" target="_blank" rel="noopener">Ficha para descargar (PDF)<span class="vh"> (se abre en una pestaña nueva)</span></a></div>
+      </article>
+
+      <article class="panel-curso" id="estoy-3eso" role="tabpanel" aria-labelledby="t-3eso">
+        <figure class="pc-img"><img src="enl-lengua.jpg" width="450" height="300" loading="lazy" decoding="async" alt="Letras romanas de bronce en el friso del Panteón de Roma: AGRIPPA"><figcaption>El Panteón de Roma. Foto: <a href="https://commons.wikimedia.org/wiki/File:Agrippa_inscription_on_the_frieze_of_the_Pantheon,_Rome.jpg" target="_blank" rel="noopener">Wilfredor, CC0<span class="vh"> (se abre en una pestaña nueva)</span></a></figcaption></figure>
+        <div class="pc-cab"><span class="pc-de">Estoy en 3.º de ESO</span><span class="pc-flecha" aria-hidden="true">→</span><span class="pc-a">En 4.º, elige <b>Latín</b></span></div>
+        <div class="pc-cuerpo">
+          <div><h4>Qué es</h4><p>Descubrirás que el castellano es, en gran parte, latín que ha evolucionado. Traducirás tus primeras frases y conocerás la mitología y la vida en Roma. Se empieza desde cero.</p></div>
+          <div><h4>Por qué te conviene</h4><ul><li>Te ayuda en Lengua, en inglés y en cualquier materia: entenderás mejor las palabras difíciles.</li><li>Es compatible con cualquier Bachillerato, también con el de Ciencias.</li><li>Si después eliges Humanidades, llegarás a 1.º con ventaja.</li></ul></div>
+          <div class="pc-hacer"><h4>Qué tienes que hacer</h4><p><b>Márcalo</b> cuando el instituto te pregunte, antes de acabar 3.º, qué materias quieres cursar en 4.º. Si tienes dudas, pregunta a tu tutor o tutora, a Orientación o a nosotros.</p></div>
+        </div>
+        <p class="pc-despues"><span>Y después:</span> Bachillerato de Humanidades, con Latín I y Griego I</p>
+        <div class="pc-botones"><a class="btn btn-rojo" href="#eso">Todo sobre Latín en 4.º</a><a class="btn btn-borde" href="aprende/#undia">Un día en clase de Latín</a><a class="btn btn-borde" href="https://www.ies-sabinar.com/uploads/32984-alumnado2heacabado3eso.pdf" target="_blank" rel="noopener">Ficha (PDF)<span class="vh"> (se abre en una pestaña nueva)</span></a></div>
+      </article>
+
+      <article class="panel-curso" id="estoy-4eso" role="tabpanel" aria-labelledby="t-4eso">
+        <figure class="pc-img"><img src="arte-alejandro-800.jpg" width="800" height="320" loading="lazy" decoding="async" alt="Alejandro Magno a caballo, con coraza, en un mosaico romano"><figcaption>Alejandro Magno, mosaico de Pompeya. Dominio público.</figcaption></figure>
+        <div class="pc-cab"><span class="pc-de">Estoy en 4.º de ESO</span><span class="pc-flecha" aria-hidden="true">→</span><span class="pc-a">Elige el <b>Bachillerato de Humanidades</b></span></div>
+        <div class="pc-cuerpo">
+          <div><h4>Qué es</h4><p>El itinerario de Humanidades, con <b>Latín I y Griego I</b> en 1.º. Las dos empiezan desde cero: no hace falta haber cursado Latín en 4.º. Leerás a los autores que inventaron la historia, la filosofía, el teatro y la democracia.</p></div>
+          <div><h4>Por qué te conviene</h4><ul><li>No te cierra ninguna puerta: con el Bachillerato y la PAU puedes estudiar cualquier grado.</li><li>Latín II y Griego II suben la nota de admisión en más de 120 grados de Andalucía: Derecho, Educación, Periodismo, Historia, ADE, Turismo…</li><li>En la PAU de 2026 nuestro alumnado sacó de media un <b>8,58 en Griego II</b> y un <b>8,14 en Latín II</b>.</li></ul></div>
+          <div class="pc-hacer"><h4>Qué tienes que hacer</h4><p>Antes de acabar 4.º, <b>marca el itinerario de Humanidades</b>. Si estudias en otro centro y quieres venir al IES Sabinar, pide plaza del 1 al 31 de marzo. La matrícula es del 1 al 10 de julio.</p></div>
+        </div>
+        <p class="pc-despues"><span>Y después:</span> Latín II y Griego II en 2.º, la PAU y la universidad</p>
+        <div class="pc-botones"><a class="btn btn-rojo" href="#itinerario">El camino de Humanidades</a><a class="btn btn-borde" href="#salidas">Qué puedo estudiar después</a><a class="btn btn-borde" href="https://www.ies-sabinar.com/uploads/45294-alumnado3heacabado4eso.pdf" target="_blank" rel="noopener">Ficha (PDF)<span class="vh"> (se abre en una pestaña nueva)</span></a></div>
+      </article>
+
+      <article class="panel-curso" id="estoy-1bach" role="tabpanel" aria-labelledby="t-1bach">
+        <figure class="pc-img"><img src="galeria-papiros-traducciones-700.jpg" width="700" height="525" loading="lazy" decoding="async" alt="Papiros en la pared con versos griegos y latinos y su traducción al castellano"><figcaption>Traducciones de nuestro alumnado, en papiros hechos en clase.</figcaption></figure>
+        <div class="pc-cab"><span class="pc-de">Estoy en 1.º de Bachillerato</span><span class="pc-flecha" aria-hidden="true">→</span><span class="pc-a">Sigue con <b>Latín II y Griego II</b></span></div>
+        <div class="pc-cuerpo">
+          <div><h4>Qué es</h4><p>Traducirás a grandes autores (Virgilio, Ovidio, Horacio, Esquilo, Aristófanes…) y estudiarás su literatura y su cultura. Todo el curso está orientado a la PAU, con materiales propios.</p></div>
+          <div><h4>Por qué te conviene</h4><ul><li>Están entre las materias con mejor nota media de la PAU en Andalucía.</li><li>Ponderan hasta 0,2 en Artes y Humanidades y en Ciencias Sociales y Jurídicas: entre las dos, <b>hasta 4 puntos más</b> en tu nota de admisión.</li><li>Si las apruebas en la PAU, te ponderan ese curso y los dos siguientes.</li></ul></div>
+          <div class="pc-hacer"><h4>Qué tienes que hacer</h4><p><b>Continúa con las dos</b> en la matrícula de 2.º (del 1 al 10 de julio). Y durante el curso, entrena con nuestra sección de la PAU.</p></div>
+        </div>
+        <p class="pc-despues"><span>Y después:</span> la universidad, con la nota más alta posible</p>
+        <div class="pc-botones"><a class="btn btn-rojo" href="pau/">Preparar la PAU</a><a class="btn btn-borde" href="#calculadora">Calcula tu nota de admisión</a><a class="btn btn-borde" href="https://www.ies-sabinar.com/uploads/87363-alumnado4heacabado1bachillerato.pdf" target="_blank" rel="noopener">Ficha (PDF)<span class="vh"> (se abre en una pestaña nueva)</span></a></div>
+      </article>
+
+      <article class="panel-curso" id="estoy-adulto" role="tabpanel" aria-labelledby="t-adulto">
+        <figure class="pc-img"><img src="aula-latin-griego-800.jpg" width="800" height="600" loading="lazy" decoding="async" alt="Nuestra aula de Latín y Griego: el alfabeto griego en la pared, sobre la pizarra"><figcaption>Nuestra aula de Latín y Griego.</figcaption></figure>
+        <div class="pc-cab"><span class="pc-de">Soy adulto</span><span class="pc-flecha" aria-hidden="true">→</span><span class="pc-a"><b>Bachillerato de Humanidades semipresencial</b></span></div>
+        <div class="pc-cuerpo">
+          <div><h4>Qué es</h4><p>Solo vienes al instituto tres tardes a la semana, de 17:00 a 21:00. El resto lo trabajas desde casa, a tu ritmo, con el profesorado siempre disponible. Obtienes el mismo título de Bachiller que en el diurno.</p></div>
+          <div><h4>Por qué te conviene</h4><ul><li>Compatible con el trabajo y con la familia.</li><li>Te abre la PAU, la universidad y los ciclos de grado superior.</li><li>"Gracias al Latín y al Griego pude entrar en Derecho, la carrera que quería." (Paolo Godoy Lvova)</li></ul></div>
+          <div class="pc-hacer"><h4>Qué tienes que hacer</h4><p>Tener 18 años o cumplirlos en el año en que empieza el curso (o 16 con contrato de trabajo o si eres deportista de alto rendimiento) y el título de ESO o de Técnico de FP. Matrícula del 1 al 10 de julio; plazo extraordinario desde el 1 de septiembre y, si quedan plazas, hasta marzo.</p></div>
+        </div>
+        <p class="pc-despues"><span>Y después:</span> la PAU, la universidad o un ciclo de grado superior</p>
+        <div class="pc-botones"><a class="btn btn-rojo" href="adultos/">Todo sobre el Bachillerato para adultos</a><a class="btn btn-borde" href="https://www.ies-sabinar.com/uploads/97336-alumnado5soyadulto.pdf" target="_blank" rel="noopener">Ficha (PDF)<span class="vh"> (se abre en una pestaña nueva)</span></a></div>
+      </article>
+    </div>
+    <p class="elige-dudas">¿Dudas? Escríbenos a <a href="mailto:marcelolorente@correo.ies-sabinar.com">marcelolorente@correo.ies-sabinar.com</a>, llama al <a href="tel:+34950156783">950 156 783</a> o pregunta a tu tutor o tutora y al Departamento de Orientación.</p>
+  </div>
+</section>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.curso-tab'));if(!tabs.length)return;
+  var cont=document.querySelector('.elige');cont.classList.add('js');
+  function abrir(id,foco){tabs.forEach(function(t){var on=t.getAttribute('aria-controls')===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!on;if(on&&foco)t.focus();});}
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(e){e.preventDefault();var id=t.getAttribute('aria-controls');abrir(id);if(history.replaceState)history.replaceState(null,'','#'+id);});
+    t.addEventListener('keydown',function(e){var k=e.key,j=-1;if(k==='ArrowRight'||k==='ArrowDown')j=(i+1)%tabs.length;if(k==='ArrowLeft'||k==='ArrowUp')j=(i-1+tabs.length)%tabs.length;if(j>-1){e.preventDefault();abrir(tabs[j].getAttribute('aria-controls'),true);}});
+  });
+  var h=location.hash.slice(1);
+  if(h.indexOf('estoy-')===0&&document.getElementById(h)){abrir(h);document.getElementById('elige').scrollIntoView();}
+  else abrir('estoy-4eso');
+})();
+</script>
+<section class="galeria-arte" aria-labelledby="galeria-titulo">
+  <div class="wrap">
+    <p class="eyebrow">Lo que vas a descubrir</p>
+    <h2 id="galeria-titulo">Grecia y Roma, en imágenes</h2>
+    <p class="ga-intro">Héroes, dioses, filósofos y la vida de cada día, en mosaicos y vasijas de hace más de dos mil años: todo esto lo descubrirás en nuestras clases.</p>
+    <div class="obras">
+      <figure class="obra"><div class="obra-img"><img src="arte-peces-pompeya.jpg" width="1000" height="941" loading="lazy" decoding="async" alt="Mosaico con un pulpo, una langosta, una morena y muchos peces sobre fondo negro"></div><figcaption><b>Peces, pulpo y langosta</b><span>Mosaico de Pompeya (Museo Arqueológico Nacional de Nápoles).</span><small><a href="https://commons.wikimedia.org/wiki/File:Fish_Catalogue_MAN_Napoli_Inv120177_n01.jpg" target="_blank" rel="noopener">Dominio público<span class="vh"> (se abre en una pestaña nueva)</span></a></small></figcaption></figure>
+      <figure class="obra"><div class="obra-img"><img src="arte-aquiles-ayax.jpg" width="1000" height="666" loading="lazy" decoding="async" alt="Aquiles y Áyax, con sus armaduras, inclinados sobre un tablero de juego, pintados en negro sobre una vasija griega"></div><figcaption><b>Aquiles y Áyax juegan a los dados</b><span>Ánfora de Exequias, hacia 540-530 a. C. (Museos Vaticanos).</span><small><a href="https://commons.wikimedia.org/wiki/File:Achilles_and_Ajax_playing_dice,_detail,_Attic_black-figured_amphora,_signed_by_Exekias_as_both_painter_and_potter,_540-530_BC,_inv._16757_-_Museo_Gregoriano_Etrusco_-_Vatican_Museums_-_DSC01051_(cropped).jpg" target="_blank" rel="noopener">Foto: Daderot, dominio público<span class="vh"> (se abre en una pestaña nueva)</span></a></small></figcaption></figure>
+      <figure class="obra"><div class="obra-img"><img src="arte-palomas.jpg" width="1000" height="806" loading="lazy" decoding="async" alt="Cuatro palomas posadas en el borde de una copa dorada, una de ellas bebiendo"></div><figcaption><b>Las palomas que beben</b><span>Mosaico de la villa de Adriano en Tívoli, siglo II (Museos Capitolinos, Roma).</span><small><a href="https://commons.wikimedia.org/wiki/File:Drinking_Doves_Mosaic,_2nd_c_AD,_Capitoline_Museum,_Rome,_from_Villa_Of_Hadrian.png" target="_blank" rel="noopener">Dominio público<span class="vh"> (se abre en una pestaña nueva)</span></a></small></figcaption></figure>
+      <figure class="obra"><div class="obra-img"><img src="arte-ulises-sirenas.jpg" width="1000" height="700" loading="lazy" decoding="async" alt="Ulises atado al mástil de su barco mientras las sirenas, con cuerpo de pájaro, revolotean a su alrededor"></div><figcaption><b>Ulises y las sirenas</b><span>Vasija del Pintor de las Sirenas, hacia 480-470 a. C. (Museo Británico).</span><small><a href="https://commons.wikimedia.org/wiki/File:Odysseus_Sirens_BM_E440_n2.jpg" target="_blank" rel="noopener">Foto: Jastrow, dominio público<span class="vh"> (se abre en una pestaña nueva)</span></a></small></figcaption></figure>
+      <figure class="obra"><div class="obra-img"><img src="arte-gato-patos.jpg" width="1000" height="978" loading="lazy" decoding="async" alt="Mosaico en dos franjas: arriba, un gato atrapa un pájaro; abajo, dos patos, pájaros, peces y conchas"></div><figcaption><b>El gato y los patos</b><span>Mosaico de Pompeya (Museo Arqueológico Nacional de Nápoles).</span><small><a href="https://commons.wikimedia.org/wiki/File:Cat_birds_MAN_Napoli_Inv9993.jpg" target="_blank" rel="noopener">Dominio público<span class="vh"> (se abre en una pestaña nueva)</span></a></small></figcaption></figure>
+      <figure class="obra"><div class="obra-img"><img src="arte-dioniso-barco.jpg" width="1000" height="945" loading="lazy" decoding="async" alt="El dios Dioniso recostado en un barco con una vid cargada de uvas, rodeado de delfines, sobre fondo naranja"></div><figcaption><b>Dioniso navega entre delfines</b><span>Copa de Exequias, hacia 530 a. C. (Antikensammlungen, Múnich).</span><small><a href="https://commons.wikimedia.org/wiki/File:Exekias_Dionysos_Staatliche_Antikensammlungen_2044_n2.jpg" target="_blank" rel="noopener">Foto: Bibi Saint-Pol, dominio público<span class="vh"> (se abre en una pestaña nueva)</span></a></small></figcaption></figure>
+      <figure class="obra"><div class="obra-img"><img src="arte-academia-platon.jpg" width="1000" height="1020" loading="lazy" decoding="async" alt="Mosaico con siete filósofos griegos conversando bajo un árbol, con una ciudad al fondo"></div><figcaption><b>La Academia de Platón</b><span>Mosaico de Pompeya, siglo I a. C. (Museo Arqueológico Nacional de Nápoles).</span><small><a href="https://commons.wikimedia.org/wiki/File:MANNapoli_124545_plato%27s_academy_mosaic_enh_crop.jpg" target="_blank" rel="noopener">Foto: Jebulon, dominio público<span class="vh"> (se abre en una pestaña nueva)</span></a></small></figcaption></figure>
+      <figure class="obra"><div class="obra-img"><img src="arte-buceador.jpg" width="1000" height="559" loading="lazy" decoding="async" alt="Un joven se lanza de cabeza al agua desde un trampolín, pintado sobre la losa de una tumba griega"></div><figcaption><b>El buceador de Paestum</b><span>Pintura de una tumba griega, hacia 470 a. C. (Paestum, Italia).</span><small><a href="https://commons.wikimedia.org/wiki/File:Tomb_of_the_diver_in_Paestum_-_Cover.jpg" target="_blank" rel="noopener">Foto: Paestum, CC BY-SA 4.0<span class="vh"> (se abre en una pestaña nueva)</span></a></small></figcaption></figure>
+      <figure class="obra"><div class="obra-img"><img src="arte-medusa.jpg" width="1000" height="679" loading="lazy" decoding="async" alt="Rostro de Medusa con serpientes en el pelo, en un mosaico antiguo de colores"></div><figcaption><b>Medusa</b><span>Mosaico antiguo (Palacio del Gran Maestre, Rodas).</span><small><a href="https://commons.wikimedia.org/wiki/File:Medusa_mosa%C3%AFc_Rhodes.jpg" target="_blank" rel="noopener">Foto: Jebulon, CC0<span class="vh"> (se abre en una pestaña nueva)</span></a></small></figcaption></figure>
     </div>
   </div>
 </section>
