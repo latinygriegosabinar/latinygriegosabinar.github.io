@@ -783,3 +783,9 @@ header.top nav .nv-sep{width:1px;height:22px;background:rgba(201,146,58,.45);fle
 @media (prefers-reduced-motion:reduce){.fr img{transition:none}.fr:hover img{transform:none}}
 .ab-buho{width:120px;height:120px}.ab-buho img{height:96px}
 @media (max-width:620px){.ab-buho{width:88px;height:88px}.ab-buho img{height:76px}}
+/* Imágenes de los paneles laterales de la portada */
+.lat-img{margin:6px 0 0;width:100%;max-width:230px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.lat-img img{display:block;width:100%;height:auto;border:1.5px solid var(--ocre);padding:4px;background:#1b1612}
+.escuela .lat-img img{aspect-ratio:1/1;object-fit:cover;object-position:center top}
+.lateral .lat-img figcaption{font-size:11.5px;line-height:1.35;color:#BFAF97}
+@media (max-width:860px){.lateral.escuela .lat-img{flex:0 0 100%;max-width:200px}.lateral.juan .lat-img{flex:0 0 auto;max-width:240px}}
