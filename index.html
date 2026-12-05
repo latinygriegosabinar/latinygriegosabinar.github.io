@@ -25,7 +25,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HighSchool","name":"IES Sabinar","url":"https://www.ies-sabinar.com/","telephone":"+34950156783","address":{"@type":"PostalAddress","streetAddress":"C/ Pío Baroja, 1","postalCode":"04740","addressLocality":"Roquetas de Mar","addressRegion":"Almería","addressCountry":"ES"},"department":{"@type":"EducationalOrganization","name":"Departamento de Latín y Griego del IES Sabinar","url":"https://latinygriegosabinar.github.io/","description":"Latín en 4.º de ESO, Bachillerato de Humanidades (Latín y Griego) y Bachillerato semipresencial para personas adultas."}}</script>
 <link rel="preload" href="fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilo.css?v=20261203">
+<link rel="stylesheet" href="estilo.css?v=20261205">
 </head>
 <body>
 <script>
@@ -64,8 +64,6 @@
         <div class="botones">
           <a class="btn btn-ocre" href="#alumnos">Información para alumnos: ¿qué puedo elegir?</a>
           <a class="btn btn-linea" href="familias/">Información para las familias</a>
-          <a class="btn btn-linea" href="#itinerario">Bachillerato de Humanidades</a>
-          <a class="btn btn-linea" href="#eso">Latín en 4.º de ESO</a>
           <a class="btn btn-linea" href="adultos/">Bachillerato para personas adultas (semipresencial)</a>
         </div>
       </div>
@@ -180,6 +178,31 @@
     <p class="elige-dudas">¿Dudas? Escríbenos a <a href="mailto:marcelolorente@correo.ies-sabinar.com">marcelolorente@correo.ies-sabinar.com</a> o a <a href="mailto:almudenarodriguez@correo.ies-sabinar.com">almudenarodriguez@correo.ies-sabinar.com</a>, llama al <a href="tel:+34950156783">950 156 783</a> o pregunta a tu tutor o tutora y al Departamento de Orientación.</p>
   </div>
 </section>
+
+<!-- Copia de los dos paneles laterales de la portada: solo se ve en el móvil (debajo de "¿Qué puedes elegir?"). Si se cambia un panel, cambiar también el otro. -->
+<section class="pared pared-movil" aria-label="Las palabras tienen historia">
+  <div class="wrap">
+    <div class="lateral juan">
+      <span class="palabra" lang="grc">Ἐν ἀρχῇ ἦν ὁ λόγος</span>
+      <span class="palabra latina" lang="la">In principio erat Verbum</span>
+      <hr>
+      <small class="trad">"En el principio era la Palabra"</small>
+      <small>(Jn 1, 1)</small>
+      <figure class="lat-img"><img src="arte-pez-lucina.jpg" width="900" height="565" loading="lazy" alt="Un pez que lleva sobre el lomo una cesta de panes, pintura de la cripta de Lucina en las catacumbas de San Calixto">
+        <figcaption>El pez y los panes: cripta de Lucina, catacumbas de San Calixto (Roma), s. II. <span lang="grc">ΙΧΘΥΣ</span>, "pez": Jesucristo, Hijo de Dios, Salvador. Copia de J. Wilpert, dominio público.</figcaption>
+      </figure>
+    </div>
+    <div class="lateral escuela">
+      <span class="palabra">historia</span><small><span lang="grc">ἱστορία</span>, investigación</small>
+      <hr>
+      <span class="palabra" lang="la">schola</span><small><span lang="grc">σχολή</span>, tiempo libre</small>
+      <figure class="lat-img"><img src="arte-escuela-duris.jpg" width="446" height="460" loading="lazy" alt="Un maestro corrige una tablilla de cera ante su alumno: copa de Duris, hacia 480 a. C.">
+        <figcaption>En la escuela: copa de Duris, h. 480 a. C. (Berlín). Foto: Pottery Fan, CC BY-SA 3.0.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <script>
 (function(){
   var tabs=[].slice.call(document.querySelectorAll('.curso-tab'));if(!tabs.length)return;
@@ -459,12 +482,13 @@ m.textContent=t.length?t.join(' y ')+(t.length>1?' no suman':' no suma')+': solo
 <footer>
   <div class="wrap">
     <div><b>IES Sabinar</b><p>C/ Pío Baroja, 1 · 04740 Roquetas de Mar (Almería) · <a href="https://www.google.com/maps/search/?api=1&amp;query=IES+Sabinar+Roquetas+de+Mar" target="_blank" rel="noopener">Ver en el mapa<span class="vh"> (se abre en una pestaña nueva)</span></a><br><a href="https://www.ies-sabinar.com/" target="_blank" rel="noopener">www.ies-sabinar.com<span class="vh"> (se abre en una pestaña nueva)</span></a></p></div>
+    <div class="pie-nav"><b>En esta web</b><ul><li><a href="familias/">Información para familias</a></li><li><a href="#alumnos">Información para alumnos</a></li><li><a href="adultos/">Bachillerato para personas adultas</a></li><li><a href="pau/">Preparar la PAU</a></li><li><a href="aprende/">Aprende y juega</a></li><li><a href="noticias/">Noticias</a></li><li><a href="programaciones/">Programaciones</a></li><li><a href="https://www.ies-sabinar.com/recursos/10/latin-y-griego" target="_blank" rel="noopener">Biblioteca de recursos del centro<span class="vh"> (se abre en una pestaña nueva)</span></a></li></ul></div>
     <div><b>Contacto</b><p>Teléfono: <a href="tel:+34950156783">950 156 783</a><br><a href="mailto:tic@correo.ies-sabinar.com">tic@correo.ies-sabinar.com</a></p></div>
     <p class="legal">Web del Departamento de Latín y Griego del IES Sabinar. No usa cookies: solo recoge estadísticas de visitas anónimas (GoatCounter). Imágenes del mundo clásico: Wikimedia Commons (autor y licencia en el pie de cada foto). Fotos del aula: Departamento de Latín y Griego. Actualizada en diciembre de 2026.</p>
   </div>
 </footer>
 
-<script src="anim.js" defer></script>
+<script src="anim.js?v=20261205" defer></script>
 <script data-goatcounter="https://latinygriegosabinar.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
