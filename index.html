@@ -27,6 +27,16 @@
 <link rel="preload" href="fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="estilo.css?v=20261205">
 <style>
+/* Aviso con la próxima fecha importante */
+.aviso-f{background:var(--ocre);color:#1B1714;padding:16px 0}
+.aviso-f .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
+.aviso-f .af-et{font-family:var(--serif);font-weight:600;font-size:24px;line-height:1.15;white-space:nowrap}
+.aviso-f .af-txt{flex:1 1 420px;margin:0;font-size:17px;line-height:1.45}
+.aviso-f .af-mas{display:block;font-size:14.5px;margin-top:3px}
+.aviso-f a{color:#1B1714;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.aviso-f a:focus-visible{outline:3px solid #1B1714;outline-offset:2px}
+.aviso-f .af-btn{display:inline-block;background:#1B1714;color:#FFF8EC;text-decoration:none;padding:10px 18px;border-radius:999px;font-size:15.5px;white-space:nowrap}
+@media (max-width:620px){.aviso-f .af-et{white-space:normal;font-size:22px}.aviso-f .af-txt{font-size:16px;flex-basis:100%}}
 /* Fichas por curso: estas dos imágenes van más altas, para que se vea bien el motivo */
 .pc-img.entera img{height:clamp(220px,32vw,400px)}
 </style>
@@ -93,6 +103,25 @@
   </div>
   <div class="greca zocalo" aria-hidden="true"></div>
 </section>
+
+<aside class="aviso-f" id="fechas" aria-label="Próxima fecha importante">
+  <div class="wrap">
+    <span class="af-et" id="af-et">Fechas para apuntarte</span>
+    <p class="af-txt"><span id="af-txt"><b>En marzo</b> se pide plaza si vienes de otro centro, <b>antes de acabar el curso</b> eliges materias en tu instituto y <b>del 1 al 10 de julio</b> es la matrícula.</span><span class="af-mas">Son las fechas habituales de cada curso. <a href="familias/#cuando">Ver todas las fechas</a></span></p>
+    <a class="af-btn" id="af-btn" href="bachillerato/#elegir">Cómo apuntarte</a>
+  </div>
+</aside>
+<script>
+(function(){var h=new Date(),f=(h.getMonth()+1)*100+h.getDate(),q=/[?&]fecha=(\d{3,4})/.exec(location.search);if(q)f=+q[1];
+var a;
+if(f>=901&&f<=1031)a=['Ahora: matrícula de personas adultas','Sigue abierto el <b>plazo extraordinario de matrícula</b> del Bachillerato semipresencial para personas adultas, mientras queden plazas.','adultos/','Bachillerato para adultos'];
+else if(f>=1101||f<=229)a=['Próxima fecha: marzo','<b>Del 1 al 31 de marzo</b> se pide plaza para hacer el Bachillerato de Humanidades en el IES Sabinar si vienes de otro centro. Si ya estudias aquí, elegirás tus materias antes de acabar el curso.','bachillerato/#elegir','Cómo apuntarte'];
+else if(f<=331)a=['Este mes: pide tu plaza','<b>Hasta el 31 de marzo</b> se pide plaza para hacer el Bachillerato de Humanidades en el IES Sabinar si vienes de otro centro. Si ya estudias aquí, elegirás tus materias antes de acabar el curso.','bachillerato/#elegir','Cómo apuntarte'];
+else if(f<=630)a=['Ahora: elige tus materias','Antes de acabar el curso te preguntarán qué quieres estudiar el año que viene: marca <b>Latín</b> en 4.º de ESO o el <b>itinerario de Humanidades</b> en Bachillerato. La matrícula es del 1 al 10 de julio.','#alumnos','¿Qué puedo elegir?'];
+else if(f<=710)a=['Ahora: matrícula abierta','<b>Del 1 al 10 de julio</b> es la matrícula, también la del Bachillerato para personas adultas. Marca Latín en 4.º de ESO o el itinerario de Humanidades en Bachillerato.','bachillerato/#elegir','Cómo apuntarte'];
+else a=['Próxima fecha: 1 de septiembre','El <b>1 de septiembre</b> se abre el plazo extraordinario de matrícula del Bachillerato semipresencial para personas adultas.','adultos/','Bachillerato para adultos'];
+document.getElementById('af-et').textContent=a[0];document.getElementById('af-txt').innerHTML=a[1];var b=document.getElementById('af-btn');b.href=a[2];b.textContent=a[3];})();
+</script>
 
 <section id="elige" class="elige">
   <div class="wrap">
