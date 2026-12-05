@@ -25,6 +25,19 @@
 <link rel="preload" href="../fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../estilo.css?v=20261205">
+<style>
+/* Adultos con imágenes */
+.adultos .ad-cab{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:44px;align-items:center}
+.adultos .ad-foto{margin:0;text-align:center}
+.adultos .ad-foto img{width:100%;max-width:360px;height:auto;border-radius:50%;border:4px solid var(--ocre);box-shadow:0 0 0 8px rgba(201,146,58,.18)}
+.adultos .ad-foto figcaption{font-size:12.5px;line-height:1.4;color:#CDBFA8;margin-top:14px}
+.adultos .caja{padding:0;background:rgba(255,248,236,.04);display:flex;flex-direction:column}
+.adultos .caja>img{width:100%;height:170px;object-fit:cover;display:block;border-bottom:3px solid var(--ocre)}
+.adultos .caja .caja-in{padding:22px 26px 26px}
+.adultos .ad-cred{font-size:12.5px;line-height:1.5;color:#B9AC96;margin-top:12px}
+.adultos .ad-cred a{color:inherit}
+@media (max-width:860px){.adultos .ad-cab{grid-template-columns:1fr;gap:26px}.adultos .ad-foto img{max-width:240px}}
+</style>
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -51,16 +64,22 @@
 <main id="contenido">
 <section id="adultos" class="adultos">
   <div class="wrap">
+    <div class="ad-cab">
+    <div>
     <p class="eyebrow">Bachillerato de Humanidades para personas adultas · Semipresencial</p>
     <h1 style="font-family:var(--serif);font-weight:600;line-height:1.08;margin:0;font-size:clamp(34px,5vw,56px);color:#FFF8EC">Nunca es tarde para volver a estudiar.<br><span class="tupuedes">Tú puedes.</span></h1>
     <p class="intro">¿Dejaste los estudios, trabajas o tienes familia a tu cargo? El Bachillerato de Humanidades semipresencial del IES Sabinar está pensado para ti: obtienes el mismo título de Bachiller que en el diurno, con Latín y Griego, sin renunciar a tu vida.</p>
+    </div>
+    <figure class="ad-foto"><img src="../arte-safo.jpg" width="468" height="503" decoding="async" alt="Pintura romana: una joven pensativa se lleva el estilo a los labios y sostiene unas tablillas de cera para escribir"><figcaption>Joven con estilo y tablillas de cera, la llamada "Safo": fresco de Pompeya, siglo I (Museo Arqueológico Nacional de Nápoles). Dominio público.</figcaption></figure>
+    </div>
     <h2 class="vh">Cómo funciona el Bachillerato semipresencial</h2>
     <div class="grid">
-      <div class="caja"><span class="num" aria-hidden="true">I</span><h3>Clases presenciales: tres tardes</h3><p>Solo vienes al instituto tres tardes a la semana, de 17:00 a 21:00 (en 1.º, lunes, martes y jueves; en 2.º, lunes, miércoles y jueves). En estas clases el profesorado explica la materia y resuelve tus dudas.</p></div>
-      <div class="caja"><span class="num" aria-hidden="true">II</span><h3>Clases telemáticas: desde casa</h3><p>El resto de las horas no tienes que venir: son telemáticas. En la plataforma Moodle de la Junta de Andalucía haces las tareas, los ejercicios y los cuestionarios, con los materiales de cada tema y a tu ritmo.</p></div>
-      <div class="caja"><span class="num" aria-hidden="true">III</span><h3>Te atendemos a distancia</h3><p>Tu profesorado te acompaña por la plataforma y por correo: resuelve tus dudas y sigue tu progreso, con horarios flexibles dentro del calendario de entregas.</p></div>
-      <div class="caja"><span class="num" aria-hidden="true">IV</span><h3>Mismo título, mismas puertas</h3><p>El título de Bachiller tiene la misma validez que en el diurno y te abre la PAU, la universidad y los ciclos de grado superior.</p></div>
+      <div class="caja"><img src="../aula-latin-griego-800.jpg" width="800" height="600" loading="lazy" decoding="async" alt="Nuestra aula de Latín y Griego, con el alfabeto griego de colores sobre la pizarra"><div class="caja-in"><span class="num" aria-hidden="true">I</span><h3>Clases presenciales: tres tardes</h3><p>Solo vienes al instituto tres tardes a la semana, de 17:00 a 21:00 (en 1.º, lunes, martes y jueves; en 2.º, lunes, miércoles y jueves). En estas clases el profesorado explica la materia y resuelve tus dudas.</p></div></div>
+      <div class="caja"><img src="../rea-loba-capitolina.jpg" width="900" height="600" loading="lazy" decoding="async" alt="La Loba Capitolina, que amamanta a Rómulo y Remo: una de las imágenes de nuestros materiales de Latín I"><div class="caja-in"><span class="num" aria-hidden="true">II</span><h3>Clases telemáticas: desde casa</h3><p>El resto de las horas no tienes que venir: son telemáticas. En la plataforma Moodle de la Junta de Andalucía haces las tareas, los ejercicios y los cuestionarios, con los materiales de cada tema y a tu ritmo.</p></div></div>
+      <div class="caja"><img src="../arte-escuela-duris.jpg" width="446" height="460" loading="lazy" decoding="async" alt="Un maestro atiende a su alumno: copa griega de Duris"><div class="caja-in"><span class="num" aria-hidden="true">III</span><h3>Te atendemos a distancia</h3><p>Tu profesorado te acompaña por la plataforma y por correo: resuelve tus dudas y sigue tu progreso, con horarios flexibles dentro del calendario de entregas.</p></div></div>
+      <div class="caja"><img src="../arte-baelo-claudia-800.jpg" width="800" height="320" loading="lazy" decoding="async" alt="Columnas de la ciudad romana de Baelo Claudia bajo un cielo azul"><div class="caja-in"><span class="num" aria-hidden="true">IV</span><h3>Mismo título, mismas puertas</h3><p>El título de Bachiller tiene la misma validez que en el diurno y te abre la PAU, la universidad y los ciclos de grado superior.</p></div></div>
     </div>
+    <p class="ad-cred">Imágenes: nuestra aula de Latín y Griego; la Loba Capitolina (foto: <a href="https://commons.wikimedia.org/wiki/File:Capitoline_she-wolf_Musei_Capitolini_MC1181.jpg" target="_blank" rel="noopener">Jastrow<span class="vh"> (se abre en una pestaña nueva)</span></a>, dominio público); copa de Duris, h. 480 a. C. (foto: Pottery Fan, CC BY-SA 3.0); Baelo Claudia, Tarifa (foto: <a href="https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Baelo_Claudia,_Bolonia_(Tarifa).jpg" target="_blank" rel="noopener">Jl FilpoC<span class="vh"> (se abre en una pestaña nueva)</span></a>, CC BY-SA 4.0).</p>
     <div class="matricula"><h3>Matrícula</h3><p>Del 1 al 10 de julio. Plazo extraordinario desde el 1 de septiembre y, si quedan plazas, hasta marzo. Requisitos: tener 18 años o cumplirlos en el año en que empieza el curso (también desde los 16 si tienes un contrato de trabajo que te impide asistir al régimen ordinario o eres deportista de alto rendimiento) y el título de ESO o de Técnico de FP. Información: <a href="tel:+34950156783">950 156 783</a> · <a href="mailto:tic@correo.ies-sabinar.com">tic@correo.ies-sabinar.com</a>.</p></div>
     <p class="cita-adultos"><span class="lat" lang="la">Possunt, quia posse videntur.</span><span class="es">"Pueden, porque creen que pueden." (Virgilio, <span style="font-style:normal">Eneida</span> V, 231)</span></p>
     <div class="botones"><a class="btn btn-ocre" href="https://www.ies-sabinar.com/uploads/49961-bachillerato-para-personas-adultas-ies-sabinar-2026-27-2.pdf" target="_blank" rel="noopener">Descarga la hoja informativa (PDF)<span class="vh"> (se abre en una pestaña nueva)</span></a><a class="btn btn-ocre" href="https://www.ies-sabinar.com/uploads/16439-triptico-bachillerato-humanidades-adultos-ies-sabinar-digital.pdf" target="_blank" rel="noopener">Descarga el tríptico (PDF)<span class="vh"> (se abre en una pestaña nueva)</span></a><a class="btn btn-linea" href="mailto:marcelolorente@correo.ies-sabinar.com">Escríbenos</a></div>
