@@ -26,11 +26,8 @@
 <link rel="preload" href="../fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../estilo.css?v=20261205">
 <style>
-/* Páginas de curso: las imágenes de las fichas se ven enteras, sobre fondo oscuro (no recortadas en franja) */
-.pag-curso .pc-img{text-align:center;padding:14px 14px 0}
-.pag-curso .pc-img img{width:auto;max-width:100%;height:300px;object-fit:contain;display:block;margin:0 auto}
-.pag-curso .pc-img figcaption{position:static;max-width:none;background:none;padding:8px 6px 9px;text-align:center}
-@media (max-width:620px){.pag-curso .pc-img{padding:10px 10px 0}.pag-curso .pc-img img{width:100%;height:auto}}
+/* Páginas de curso: las imágenes de las fichas ocupan todo el ancho, más altas que en la portada */
+.pag-curso .pc-img img{height:clamp(230px,36vw,430px)}
 </style>
 </head>
 <body>
@@ -79,7 +76,7 @@
     <p class="elige-intro">En la matrícula lo encontrarás dentro de la modalidad de <b>Humanidades y Ciencias Sociales</b>: elige el <b>itinerario de Humanidades</b>, el que incluye Latín y Griego en 1.º y en 2.º.</p>
     <div class="paneles">
       <article class="panel-curso" id="primero">
-        <figure class="pc-img"><img src="../arte-aquiles-ayax.jpg" width="1000" height="666" loading="lazy" decoding="async" alt="Aquiles y Áyax, con sus armaduras, inclinados sobre un tablero de juego, pintados en negro sobre una vasija griega"><figcaption>Aquiles y Áyax juegan a los dados: ánfora de Exequias (Museos Vaticanos). Foto: Daderot, dominio público.</figcaption></figure>
+        <figure class="pc-img"><img style="object-position:center 42%" src="../arte-aquiles-ayax.jpg" width="1000" height="666" loading="lazy" decoding="async" alt="Aquiles y Áyax, con sus armaduras, inclinados sobre un tablero de juego, pintados en negro sobre una vasija griega"><figcaption>Aquiles y Áyax juegan a los dados: ánfora de Exequias (Museos Vaticanos). Foto: Daderot, dominio público.</figcaption></figure>
         <div class="pc-cab"><span class="pc-de">1.º de Bachillerato</span><span class="pc-flecha" aria-hidden="true">→</span><span class="pc-a"><b>Latín I y Griego I</b></span></div>
         <div class="pc-cuerpo">
           <div><h4>Qué es</h4><p>El itinerario de Humanidades, con <b>Latín I y Griego I</b> en 1.º. Las dos empiezan desde cero: no hace falta haber cursado Latín en 4.º. Leerás a los autores que inventaron la historia, la filosofía, el teatro y la democracia.</p></div>
@@ -90,7 +87,7 @@
         <div class="pc-botones"><a class="btn btn-rojo" href="#salidas">Qué puedo estudiar después</a><a class="btn btn-borde" href="../aprende/#undia-griego">Un día en clase de Griego</a><a class="btn btn-borde" href="https://www.ies-sabinar.com/uploads/45294-alumnado3heacabado4eso.pdf" target="_blank" rel="noopener">Ficha (PDF)<span class="vh"> (se abre en una pestaña nueva)</span></a></div>
       </article>
       <article class="panel-curso" id="segundo">
-        <figure class="pc-img"><img src="../galeria-papiros-traducciones-700.jpg" width="700" height="525" loading="lazy" decoding="async" alt="Papiros en la pared con versos griegos y latinos y su traducción al castellano"><figcaption>Traducciones de nuestro alumnado, en papiros hechos en clase.</figcaption></figure>
+        <figure class="pc-img"><img style="object-position:center 55%" src="../galeria-papiros-traducciones-700.jpg" width="700" height="525" loading="lazy" decoding="async" alt="Papiros en la pared con versos griegos y latinos y su traducción al castellano"><figcaption>Traducciones de nuestro alumnado, en papiros hechos en clase.</figcaption></figure>
         <div class="pc-cab"><span class="pc-de">2.º de Bachillerato</span><span class="pc-flecha" aria-hidden="true">→</span><span class="pc-a"><b>Latín II y Griego II</b></span></div>
         <div class="pc-cuerpo">
           <div><h4>Qué es</h4><p>Traducirás a grandes autores (Virgilio, Ovidio, Horacio, Esquilo, Aristófanes…) y estudiarás su literatura y su cultura. Todo el curso está orientado a la PAU, con materiales propios.</p></div>
