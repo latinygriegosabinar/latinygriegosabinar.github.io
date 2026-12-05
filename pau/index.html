@@ -25,6 +25,15 @@
 <link rel="preload" href="../fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../estilo.css?v=20261205">
+<style>
+/* Portada de la PAU: una imagen romana y otra griega en las dos tarjetas */
+.pau-elige a.con-img{padding:0;gap:0;overflow:hidden}
+.pau-elige a.con-img img{width:100%;height:230px;object-fit:cover;display:block;border-bottom:3px solid var(--ocre)}
+.pau-elige a.con-img .pau-elige-in{display:flex;flex-direction:column;gap:8px;padding:24px 26px 28px}
+.pau-cred{font-size:12.5px;line-height:1.5;color:#5A4A35;margin-top:12px;max-width:900px}
+.pau-cred a{color:inherit}
+@media (max-width:620px){.pau-elige a.con-img img{height:190px}}
+</style>
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -62,9 +71,10 @@
     <div class="pau-bloque">
       <h2>Elige la materia</h2>
       <div class="pau-elige">
-        <a href="latin/"><span class="pau-elige-t">Latín II</span><span class="pau-elige-d">25 lecturas recomendadas, de César a Plauto, y el juego de ordenar la tabla.</span></a>
-        <a href="griego.html"><span class="pau-elige-t">Griego II</span><span class="pau-elige-d">20 fragmentos por géneros, de Homero a Esopo, y el juego de los referentes griegos.</span></a>
+        <a class="con-img" href="latin/"><img style="object-position:center 30%" src="../arte-panteon.jpg" width="1000" height="750" decoding="async" alt="Fachada del Panteón de Roma, con la inscripción latina M·AGRIPPA·L·F·COS·TERTIVM·FECIT"><span class="pau-elige-in"><span class="pau-elige-t">Latín II</span><span class="pau-elige-d">Cómo es el examen, guías para traducir, léxico y las 25 lecturas recomendadas, de César a Plauto. Y un juego para repasar la historia y la cultura de Roma.</span></span></a>
+        <a class="con-img" href="griego.html"><img style="object-position:center 42%" src="../arte-aquiles-ayax.jpg" width="1000" height="666" decoding="async" alt="Aquiles y Áyax, con sus armaduras, inclinados sobre un tablero de juego, pintados en negro sobre una vasija griega"><span class="pau-elige-in"><span class="pau-elige-t">Griego II</span><span class="pau-elige-d">Cómo es el examen, guía para traducir a Jenofonte, léxico y los 20 fragmentos por géneros, de Homero a Esopo. Y un juego para repasar los personajes y las obras de Grecia.</span></span></a>
       </div>
+      <p class="pau-cred">Imágenes: el Panteón de Roma, con la inscripción de Agripa (foto: <a href="https://commons.wikimedia.org/wiki/File:Pantheon_Portico_(14646863829).jpg" target="_blank" rel="noopener">daryl_mitchell<span class="vh"> (se abre en una pestaña nueva)</span></a>, CC BY-SA 2.0), y Aquiles y Áyax jugando a los dados, ánfora de Exequias (Museos Vaticanos; foto: Daderot, dominio público).</p>
     </div>
 
     <div class="pau-bloque">
@@ -77,7 +87,7 @@
             <li><a href="latin/eutropio.html">Traducir a Eutropio</a></li>
             <li><a href="latin/antologia.html">Traducir la antología poética</a></li>
             <li><a href="latin/etimologia.html">Léxico y evolución fonética</a></li>
-            <li><a href="latin/tablas.html">Juego de la tabla (C.2)</a></li>
+            <li><a href="latin/tablas.html">Juego de historia y cultura de Roma: relaciona personajes, obras y conceptos</a></li>
             <li><a href="latin/#textos">Los 25 textos literarios, con descargas en PDF y Word</a></li>
           </ul>
         </div>
@@ -87,7 +97,7 @@
             <li><a href="griego.html#examen">Cómo es el examen</a></li>
             <li><a href="jenofonte.html">Traducir a Jenofonte</a></li>
             <li><a href="etimologia.html">Léxico y etimología: los 69 étimos</a></li>
-            <li><a href="referentes.html">Juego de los referentes griegos</a></li>
+            <li><a href="referentes.html">Juego de cultura griega: relaciona personajes, obras y conceptos</a></li>
             <li><a href="griego.html#textos">Los 20 fragmentos literarios, con descargas en PDF y Word</a></li>
           </ul>
         </div>
@@ -102,7 +112,7 @@
         <li><strong>Aprender a traducir:</strong> guías paso a paso para Eutropio y la antología poética (Latín II) y para Jenofonte (Griego II), con textos de práctica.</li>
         <li><strong>Léxico y etimología:</strong> las palabras de las orientaciones oficiales, con sus derivados y un juego para practicarlas.</li>
         <li><strong>Los textos literarios:</strong> todos los fragmentos que pueden salir en la pregunta de literatura, traducidos por nosotros, con una guía para comentarlos y un cuestionario que se corrige solo. Cada texto se puede descargar en PDF y en Word.</li>
-        <li><strong>Historia, legado y patrimonio:</strong> un juego para practicar la tabla de relacionar personajes y conceptos.</li>
+        <li><strong>Historia, cultura y legado:</strong> en el examen hay una pregunta que consiste en relacionar personajes, obras y conceptos de Roma o de Grecia. Aquí tienes un juego para practicarla en cada materia.</li>
         <li><strong>Estudia a tu manera:</strong> cada texto tiene un resumen, palabras clave, letra más grande o más fácil de leer, lectura en voz alta, pistas y un espacio para escribir tu comentario.</li>
       </ul>
     </div>
