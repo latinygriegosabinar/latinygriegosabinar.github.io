@@ -36,3 +36,28 @@
     el.classList.add('rv'); io.observe(el);
   });
 })();
+
+/* Estadísticas de clics (GoatCounter, anónimas y sin cookies): descargas, correo, teléfono, Biblioteca del centro y calculadora. */
+(function(){
+  function contar(ruta,titulo){
+    if(window.goatcounter && window.goatcounter.count){
+      window.goatcounter.count({path:ruta,title:titulo,event:true});
+    }
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest && e.target.closest('a[href]'); if(!a) return;
+    var h=a.getAttribute('href')||'', ruta='';
+    var nombre=h.split('#')[0].split('?')[0].split('/').pop();
+    if(/^mailto:/i.test(h)) ruta='clic-correo';
+    else if(/^tel:/i.test(h)) ruta='clic-telefono';
+    else if(/\.pdf$/i.test(nombre)) ruta='clic-pdf/'+nombre;
+    else if(/\.docx?$/i.test(nombre)) ruta='clic-word/'+nombre;
+    else if(/ies-sabinar\.com\/(recursos|carpetas|uploads)/i.test(h)) ruta='clic-biblioteca';
+    if(ruta) contar(ruta,(a.textContent||'').replace(/\s+/g,' ').trim().slice(0,80));
+  },true);
+  var calc=document.getElementById('calculadora');
+  if(calc){
+    var usada=false;
+    calc.addEventListener('input',function(){ if(!usada){ usada=true; contar('uso-calculadora','Calculadora de nota de admisión'); } });
+  }
+})();
