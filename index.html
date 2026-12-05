@@ -27,11 +27,8 @@
 <link rel="preload" href="fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="estilo.css?v=20261205">
 <style>
-/* Fichas por curso: estas imágenes se ven enteras, sobre fondo oscuro (no recortadas en franja) */
-.pc-img.entera{text-align:center;padding:14px 14px 0}
-.pc-img.entera img{width:auto;max-width:100%;height:300px;object-fit:contain;display:block;margin:0 auto}
-.pc-img.entera figcaption{position:static;max-width:none;background:none;padding:8px 6px 9px;text-align:center}
-@media (max-width:620px){.pc-img.entera{padding:10px 10px 0}.pc-img.entera img{width:100%;height:auto}}
+/* Fichas por curso: estas dos imágenes van más altas, para que se vea bien el motivo */
+.pc-img.entera img{height:clamp(220px,32vw,400px)}
 </style>
 </head>
 <body>
@@ -123,7 +120,7 @@
 
     <div class="paneles">
       <article class="panel-curso" id="estoy-2eso" role="tabpanel" aria-labelledby="t-2eso">
-        <figure class="pc-img entera"><img src="enl-escuchar.jpg" width="450" height="300" loading="lazy" decoding="async" alt="Mosaico romano con dos máscaras de teatro: la de la tragedia y la de la comedia"><figcaption>Máscaras de teatro, mosaico romano (Museos Capitolinos). <a href="https://commons.wikimedia.org/wiki/File:Mosaic_of_the_theatrical_masks_-_Google_Art_Project.jpg" target="_blank" rel="noopener">Dominio público<span class="vh"> (se abre en una pestaña nueva)</span></a></figcaption></figure>
+        <figure class="pc-img entera"><img style="object-position:center 52%" src="arte-mascaras.jpg" width="1100" height="892" loading="lazy" decoding="async" alt="Mosaico romano con dos máscaras de teatro: la de la tragedia y la de la comedia"><figcaption>Máscaras de teatro, mosaico romano (Museos Capitolinos). <a href="https://commons.wikimedia.org/wiki/File:Mosaic_of_the_theatrical_masks_-_Google_Art_Project.jpg" target="_blank" rel="noopener">Dominio público<span class="vh"> (se abre en una pestaña nueva)</span></a></figcaption></figure>
         <div class="pc-cab"><span class="pc-de">Estoy en 2.º de ESO</span><span class="pc-flecha" aria-hidden="true">→</span><span class="pc-a">En 3.º, elige <b>Cultura Clásica</b></span></div>
         <div class="pc-cuerpo">
           <div><h4>Qué es</h4><p>Un viaje por Grecia y Roma: dioses y héroes, la vida de un niño romano, el teatro, los Juegos Olímpicos, la Roquetas romana (Turaniana) y el origen de las palabras que usas cada día. No hace falta saber nada antes: solo curiosidad.</p></div>
@@ -135,7 +132,7 @@
       </article>
 
       <article class="panel-curso" id="estoy-3eso" role="tabpanel" aria-labelledby="t-3eso">
-        <figure class="pc-img entera"><img src="arte-panteon.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Fachada del Panteón de Roma, con sus columnas y la inscripción latina M·AGRIPPA·L·F·COS·TERTIVM·FECIT"><figcaption>El Panteón de Roma: <span lang="la">M·AGRIPPA·L·F·COS·TERTIVM·FECIT</span>, "Lo hizo Marco Agripa, hijo de Lucio, cónsul por tercera vez". Foto: <a href="https://commons.wikimedia.org/wiki/File:Pantheon_Portico_(14646863829).jpg" target="_blank" rel="noopener">daryl_mitchell<span class="vh"> (se abre en una pestaña nueva)</span></a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.es" target="_blank" rel="noopener">CC BY-SA 2.0<span class="vh"> (se abre en una pestaña nueva)</span></a>.</figcaption></figure>
+        <figure class="pc-img entera"><img style="object-position:center 30%" src="arte-panteon.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Fachada del Panteón de Roma, con sus columnas y la inscripción latina M·AGRIPPA·L·F·COS·TERTIVM·FECIT"><figcaption>El Panteón de Roma: <span lang="la">M·AGRIPPA·L·F·COS·TERTIVM·FECIT</span>, "Lo hizo Marco Agripa, hijo de Lucio, cónsul por tercera vez". Foto: <a href="https://commons.wikimedia.org/wiki/File:Pantheon_Portico_(14646863829).jpg" target="_blank" rel="noopener">daryl_mitchell<span class="vh"> (se abre en una pestaña nueva)</span></a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.es" target="_blank" rel="noopener">CC BY-SA 2.0<span class="vh"> (se abre en una pestaña nueva)</span></a>.</figcaption></figure>
         <div class="pc-cab"><span class="pc-de">Estoy en 3.º de ESO</span><span class="pc-flecha" aria-hidden="true">→</span><span class="pc-a">En 4.º, elige <b>Latín</b></span></div>
         <div class="pc-cuerpo">
           <div><h4>Qué es</h4><p>Descubrirás que el castellano es, en gran parte, latín que ha evolucionado. Traducirás tus primeras frases y conocerás la mitología y la vida en Roma. Se empieza desde cero.</p></div>
