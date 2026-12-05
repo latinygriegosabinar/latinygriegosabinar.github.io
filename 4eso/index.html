@@ -25,6 +25,13 @@
 <link rel="preload" href="../fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../estilo.css?v=20261205">
+<style>
+/* Páginas de curso: las imágenes de las fichas se ven enteras, sobre fondo oscuro (no recortadas en franja) */
+.pag-curso .pc-img{text-align:center;padding:14px 14px 0}
+.pag-curso .pc-img img{width:auto;max-width:100%;height:300px;object-fit:contain;display:block;margin:0 auto}
+.pag-curso .pc-img figcaption{position:static;max-width:none;background:none;padding:8px 6px 9px;text-align:center}
+@media (max-width:620px){.pag-curso .pc-img{padding:10px 10px 0}.pag-curso .pc-img img{width:100%;height:auto}}
+</style>
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
