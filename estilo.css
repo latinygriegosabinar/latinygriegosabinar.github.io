@@ -16,6 +16,25 @@
 @font-face{font-family:'Work Sans';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/work-sans-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:'Work Sans';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/work-sans-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:'Work Sans';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/work-sans-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/* Griego (también politónico): Noto Serif y Noto Sans, licencia SIL OFL */
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/noto-serif-greek-ext-500-normal.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/noto-serif-greek-500-normal.woff2) format('woff2');unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/noto-serif-greek-ext-600-normal.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/noto-serif-greek-600-normal.woff2) format('woff2');unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/noto-serif-greek-ext-700-normal.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/noto-serif-greek-700-normal.woff2) format('woff2');unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:swap;src:url(fonts/noto-serif-greek-ext-500-italic.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:swap;src:url(fonts/noto-serif-greek-500-italic.woff2) format('woff2');unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Cormorant SC';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/noto-serif-greek-ext-500-normal.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Cormorant SC';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/noto-serif-greek-500-normal.woff2) format('woff2');unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Cormorant SC';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/noto-serif-greek-ext-600-normal.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Cormorant SC';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/noto-serif-greek-600-normal.woff2) format('woff2');unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Work Sans';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/noto-sans-greek-ext-400-normal.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Work Sans';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/noto-sans-greek-400-normal.woff2) format('woff2');unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Work Sans';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/noto-sans-greek-ext-500-normal.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Work Sans';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/noto-sans-greek-500-normal.woff2) format('woff2');unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Work Sans';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/noto-sans-greek-ext-600-normal.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Work Sans';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/noto-sans-greek-600-normal.woff2) format('woff2');unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
 :root{
   --rojo:#8E2A22; --rojo-osc:#6A1D17; --ocre:#C9923A; --ocre-osc:#7A510F;
   --marfil:#F4EBDC; --marfil-2:#EADCC4; --negro:#1B1714; --tinta:#1F2933;
@@ -285,6 +304,8 @@ a[href^="tel"]{white-space:nowrap}
 .g-item span{display:block;padding:10px 14px 12px;font-size:14.5px;line-height:1.4}
 .g-item:hover span{color:var(--rojo-osc)}
 footer .legal{flex-basis:100%;font-size:14px;color:#B9AC97;border-top:1px solid rgba(201,146,58,.35);padding-top:16px}
+footer .hecho{flex-basis:100%;margin:0;text-align:right;font-family:var(--serif);font-size:19px;color:var(--ocre)}
+footer .hecho i{font-style:italic}
 footer a[href^="tel"],.adultos a[href^="tel"],.adultos .matricula a{color:#F0C98A}
 @media (max-width:860px){
   header.top .wrap{padding-top:10px;padding-bottom:6px;gap:4px 28px}
