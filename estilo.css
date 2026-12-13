@@ -389,7 +389,7 @@ footer a[href^="tel"],.adultos a[href^="tel"],.adultos .matricula a{color:#F0C98
 .nombre label{display:block;font-size:15.5px;font-weight:500;color:#F0C98A;margin-bottom:6px}
 .nombre input{font-family:var(--sans);font-size:22px;padding:11px 14px;background:#FBF6EE;color:var(--negro);border:1.5px solid var(--ocre);border-radius:0;width:100%;max-width:420px}
 .nombre input:focus-visible{outline:3px solid #FFF8EC;outline-offset:2px}
-.nombre .gr{font-family:Georgia,'Times New Roman',serif;font-size:clamp(44px,9vw,76px);line-height:1.15;color:#F0C98A;margin:22px 0 4px;min-height:1.2em;word-break:break-word}
+.nombre .gr{font-family:var(--serif);font-size:clamp(44px,9vw,76px);line-height:1.15;color:#F0C98A;margin:22px 0 4px;min-height:1.2em;word-break:break-word}
 .nombre .letras{font-size:16px;color:#EAD9BC;margin:0;min-height:1.6em}
 .nombre .propio{margin:16px 0 0;padding:14px 16px;border-left:4px solid var(--ocre);background:rgba(201,146,58,.12);font-size:17px}
 .nombre .propio b{font-family:Georgia,serif;font-size:24px;color:#FFF8EC;font-weight:400}
@@ -641,7 +641,7 @@ header.top .wrap{gap:10px 20px}
 .marca .marca-txt span{letter-spacing:.1em}
 @media (min-width:621px){header.top nav{gap:4px 12px}}
 /* Etimología griega */
-.eti-gr{font-family:Georgia,'Times New Roman',serif;font-size:1.12em}
+.eti-gr{font-family:var(--serif);font-weight:500;font-size:1.12em}
 .eti-quiz{max-width:900px}
 .eti-busca{width:100%;max-width:520px;font-size:18px;padding:10px 12px;border:2px solid var(--ocre);background:#fff;font-family:var(--sans)}
 .eti-cuenta{font-size:15px;min-height:1.2em;margin:6px 0}
