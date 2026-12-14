@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mosaicos · Arte de Grecia y Roma · Latín y Griego · IES Sabinar</title>
+<meta name="description" content="Los romanos decoraban los suelos de sus casas, termas y villas con miles de teselas, pequeños cubos de piedra y vidrio de colores. Hispania, y sobre todo la Bética, conserva algunos de los…">
+<link rel="canonical" href="https://latinygriegosabinar.github.io/galeria/mosaicos/">
+<meta name="theme-color" content="#1B1714">
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Latín y Griego · IES Sabinar">
+<meta property="og:title" content="Mosaicos · Arte de Grecia y Roma · Latín y Griego · IES Sabinar">
+<meta property="og:description" content="Los romanos decoraban los suelos de sus casas, termas y villas con miles de teselas, pequeños cubos de piedra y vidrio de colores. Hispania, y sobre todo la Bética, conserva algunos de los…">
+<meta property="og:url" content="https://latinygriegosabinar.github.io/galeria/mosaicos/">
+<meta property="og:image" content="https://latinygriegosabinar.github.io/tarjeta.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Latín y Griego, IES Sabinar: Noticias. El departamento en marcha.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://latinygriegosabinar.github.io/tarjeta.jpg">
+<link rel="preload" href="../../fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../estilo.css?v=20261205">
+<style>
+/* Banco de imágenes */
+.ga-menu{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.ga-menu a,.ga-menu span{display:inline-block;padding:7px 14px;border:1px solid var(--ocre);font-size:16px;text-decoration:none}
+.ga-menu a{background:var(--rojo);border-color:var(--rojo);color:#fff;font-weight:600}
+.ga-menu span{color:#7A6A55;background:#FBF6EE}
+.ga-menu span small{font-size:12.5px;letter-spacing:.04em}
+.ga-intro{max-width:860px;font-size:18.5px;line-height:1.65}
+.ga-cita{max-width:860px;margin:18px 0 6px;padding:14px 20px;background:#FBF4E6;border-left:5px solid var(--rojo);font-family:var(--serif);font-size:23px;line-height:1.35;color:var(--rojo-osc)}
+.ga-sub{font-family:var(--sc);font-size:22px;letter-spacing:.12em;color:var(--ocre-osc);margin:34px 0 14px;font-weight:600}
+.ga-rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px;align-items:start}
+.ga-obra{background:#FBF6EE;border:1px solid rgba(201,146,58,.7);display:flex;flex-direction:column}
+.ga-ver{display:block;padding:0;border:0;background:#fff;cursor:zoom-in;width:100%}
+.ga-foto{display:block;width:100%;height:auto}
+.ga-foto.ga-alta{height:330px;object-fit:cover}
+#escultura .ga-foto.ga-alta{height:440px}
+.ga-ficha{padding:14px 16px 16px;font-size:16px;line-height:1.55}
+.ga-ficha h3{font-size:25px;color:var(--rojo-osc);margin:2px 0 6px}
+.ga-ficha p{margin:0 0 8px}
+.ga-dato{color:#5A4A35;font-size:15px}
+.ga-cred{font-size:12.5px;color:#7A6A55;margin:6px 0 0!important}
+.ga-cred a{color:inherit}
+.ga-hisp{display:inline-block;background:var(--rojo);color:#fff;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;margin-bottom:4px}
+.ga-pronto{max-width:860px;margin-top:30px;background:#FBF4E6;border:1px solid var(--ocre);padding:16px 22px;font-size:17px;line-height:1.6}
+.ga-pronto a{color:var(--rojo);font-weight:600}
+dialog.ga-dlg{max-width:min(1000px,94vw);max-height:94vh;padding:0;border:0;background:#1B1714;color:#F4EADB}
+dialog.ga-dlg::backdrop{background:rgba(0,0,0,.82)}
+.ga-dlg img{display:block;max-width:100%;max-height:78vh;margin:0 auto;width:auto;height:auto}
+.ga-dlg .pie{padding:12px 18px 16px;font-size:16px;line-height:1.5}
+.ga-dlg .pie b{font-family:var(--serif);font-size:22px;color:#F0C98A}
+.ga-dlg .cerrar{position:absolute;top:8px;right:8px;background:var(--rojo);color:#fff;border:0;font-size:18px;padding:6px 12px;cursor:pointer}
+.ga-indice{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px;margin:0;padding:0;list-style:none}
+.ga-indice a{display:flex;flex-direction:column;height:100%;background:#FBF6EE;border:1px solid rgba(201,146,58,.7);text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+.ga-indice a:hover,.ga-indice a:focus-visible{transform:translateY(-3px);box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.ga-indice img{display:block;width:100%;height:210px;object-fit:cover}
+.ga-indice .t{padding:14px 16px 16px}
+.ga-indice h2{font-size:27px;color:var(--rojo-osc);margin:0 0 6px}
+.ga-indice p{margin:0 0 8px;font-size:16px;line-height:1.5}
+.ga-indice .n{font-size:14px;color:#7A6A55;letter-spacing:.03em}
+.ga-indice .n b{color:var(--rojo)}
+.ga-menu a[aria-current]{background:#FBF6EE;color:var(--rojo-osc);border-color:var(--rojo)}
+.ga-miga{font-size:15.5px;margin:0 0 6px}
+.ga-miga{color:#D9C7A8}
+.ga-miga a{color:#F0C98A;font-weight:600}
+.ga-pasa{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin:40px 0 0}
+.ga-pasa a{display:inline-block;padding:10px 18px;background:var(--rojo);color:#fff;font-weight:600;text-decoration:none;font-size:17px}
+.ga-pasa a.ix{background:#FBF6EE;color:var(--rojo-osc);border:1px solid var(--rojo)}
+</style>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="marca" href="../../"><span class="marca-logo"><picture><source type="image/webp" srcset="../../mochuelo-romano-240.webp"><img src="../../mochuelo-romano-240.png" width="186" height="240" alt=""></picture></span><span class="marca-txt"><b>Latín y Griego</b><span>IES Sabinar · Roquetas de Mar</span></span></a>
+    <nav aria-label="Secciones">
+      <a href="../../familias/" class="nv-pill nv-fam"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.5" cy="6.5" r="3"/><circle cx="16.5" cy="7.5" r="2.5"/><path d="M2.5 20c0-4 2.7-7 6-7s6 3 6 7z"/><path d="M13.5 20c.3-3 1.5-5.5 3-5.5s4.2 2 4.7 5.5z"/></svg>Información para familias</a>
+      <a href="../../#alumnos" class="nv-pill nv-alu">Información para alumnos</a>
+      <span class="nv-sep" aria-hidden="true"></span>
+      <a href="../../4eso/">Latín 4.º ESO</a>
+      <a href="../../bachillerato/">Bachillerato</a>
+      <a href="../../adultos/">Adultos</a>
+      <a href="../../aprende/">Aprende y juega</a>
+      <a href="../../galeria/" aria-current="page">Arte antiguo</a>
+      <a href="../../noticias/">Noticias</a>
+      <a href="../../programaciones/">Programaciones</a>
+      <a href="../../pau/" class="nv-pill nv-pau">PAU</a>
+      <a href="../../#contacto" class="nv-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zm2 2v.5l7 4.5 7-4.5V7zm14 2.9-7 4.5-7-4.5V17h14z"/></svg>Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="cab-pag">
+  <div class="wrap">
+    <p class="ga-miga"><a href="../">Arte de Grecia y Roma</a> · banco de imágenes</p>
+        <p class="eyebrow">Pintar con piedras</p>
+    <h1>Mosaicos</h1>
+    <ul class="ga-menu" aria-label="Apartados del banco de imágenes">
+      <li><a href="../retratos/">Retratos romanos</a></li>
+      <li><a href="../escultura/">Escultura</a></li>
+      <li><a href="../arquitectura/">Arquitectura</a></li>
+      <li><a href="../pintura/">Pintura y frescos</a></li>
+      <li><a href="../mosaicos/" aria-current="page">Mosaicos</a></li>
+      <li><a href="../ceramica/">Cerámica griega</a></li>
+      <li><a href="../monedas/">Monedas y orfebrería</a></li>
+      <li><a href="../ingenieria/">Ingeniería</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="recursos" id="mosaicos">
+  <div class="wrap">
+    <p class="ga-intro">Los romanos decoraban los suelos de sus casas, termas y villas con miles de teselas, pequeños cubos de piedra y vidrio de colores. Hispania, y sobre todo la Bética, conserva algunos de los mosaicos más bellos del Imperio: dioses, mitos, el mar, los pájaros, las carreras de carros. Pulsa en cualquiera para verlo en grande.</p>
+    <h3 class="ga-sub">En Hispania</h3>
+    <div class="ga-rejilla">
+      <article class="ga-obra" id="mos-italica-neptuno">
+        <button type="button" class="ga-ver" aria-label="Ver en grande: Mosaico de Neptuno"><img class="ga-foto" src="../img/mos-italica-neptuno.jpg" width="900" height="556" loading="lazy" decoding="async" alt="Gran mosaico en el suelo, en blanco y negro, lleno de animales marinos"></button>
+        <div class="ga-ficha">
+          <span class="ga-hisp">Hispania</span><h3>Mosaico de Neptuno</h3>
+          <p class="ga-dato"><b>Siglo II d. C</b>. Itálica (Santiponce, Sevilla), en su lugar original.</p>
+          <p>Uno de los mosaicos más grandes de Hispania: el dios del mar rodeado de criaturas marinas, en blanco y negro. En los bordes hay escenas del Nilo, con pigmeos y cocodrilos.</p>
+          <p class="ga-cred">Foto: Diego Delso, <a href="https://commons.wikimedia.org/wiki/File:Mosaico_de_Neptuno,_ruinas_romanas_de_Itálica,_Santiponce,_Sevilla,_España,_2015-12-06,_DD_17.jpg" target="_blank" rel="noopener">CC BY-SA 4.0<span class="vh"> (se abre en una pestaña nueva)</span></a>, Wikimedia Commons.</p>
+        </div>
+      </article>
+      <article class="ga-obra" id="mos-italica-pajaros">
+        <button type="button" class="ga-ver" aria-label="Ver en grande: Casa de los Pájaros"><img class="ga-foto" src="../img/mos-italica-pajaros.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Mosaico con recuadros, cada uno con un pájaro distinto"></button>
+        <div class="ga-ficha">
+          <span class="ga-hisp">Hispania</span><h3>Casa de los Pájaros</h3>
+          <p class="ga-dato"><b>Siglo II d. C</b>. Itálica (Santiponce, Sevilla).</p>
+          <p>La casa tomó su nombre de este mosaico: decenas de aves, cada una en su recuadro, como un catálogo de la naturaleza. Se reconocen patos, perdices y palomas.</p>
+          <p class="ga-cred">Foto: Emilio J. Rodríguez Posada, <a href="https://commons.wikimedia.org/wiki/File:Casa_de_los_Pájaros_en_Itálica_(32958077015).jpg" target="_blank" rel="noopener">CC BY-SA 2.0<span class="vh"> (se abre en una pestaña nueva)</span></a>, Wikimedia Commons.</p>
+        </div>
+      </article>
+      <article class="ga-obra" id="mos-italica-planetario">
+        <button type="button" class="ga-ver" aria-label="Ver en grande: Mosaico del Planetario"><img class="ga-foto" src="../img/mos-italica-planetario.jpg" width="900" height="804" loading="lazy" decoding="async" alt="Mosaico con hexágonos; en el centro, el busto de una divinidad con corona"></button>
+        <div class="ga-ficha">
+          <span class="ga-hisp">Hispania</span><h3>Mosaico del Planetario</h3>
+          <p class="ga-dato"><b>Siglo II d. C</b>. Itálica (Santiponce, Sevilla).</p>
+          <p>Los dioses de los días de la semana. De ellos vienen nuestros lunes (Luna), martes (Marte), miércoles (Mercurio), jueves (Júpiter) y viernes (Venus).</p>
+          <p class="ga-cred">Foto: Diego Delso, <a href="https://commons.wikimedia.org/wiki/File:Mosaico_del_Planetario,_ruinas_romanas_de_Itálica,_Santiponce,_Sevilla,_España,_2015-12-06,_DD_23.JPG" target="_blank" rel="noopener">CC BY-SA 4.0<span class="vh"> (se abre en una pestaña nueva)</span></a>, Wikimedia Commons.</p>
+        </div>
+      </article>
+      <article class="ga-obra" id="mos-ecija-nereidas">
+        <button type="button" class="ga-ver" aria-label="Ver en grande: Mosaico de las Nereidas"><img class="ga-foto" src="../img/mos-ecija-nereidas.jpg" width="900" height="891" loading="lazy" decoding="async" alt="Mosaico con una ninfa sobre un monstruo marino y peces"></button>
+        <div class="ga-ficha">
+          <span class="ga-hisp">Hispania</span><h3>Mosaico de las Nereidas</h3>
+          <p class="ga-dato"><b>Siglos II-III d. C</b>. Museo Histórico Municipal de Écija (Sevilla).</p>
+          <p>Las nereidas, ninfas del mar, cabalgan sobre monstruos marinos entre peces. El mar entraba en las casas de la Bética aunque estuvieran tierra adentro.</p>
+          <p class="ga-cred">Foto: CarlosVdeHabsburgo, <a href="https://commons.wikimedia.org/wiki/File:Mosaico_de_las_Nereidas.jpg" target="_blank" rel="noopener">CC BY-SA 4.0<span class="vh"> (se abre en una pestaña nueva)</span></a>, Wikimedia Commons.</p>
+        </div>
+      </article>
+      <article class="ga-obra" id="mos-ecija-baco">
+        <button type="button" class="ga-ver" aria-label="Ver en grande: El triunfo de Baco"><img class="ga-foto" src="../img/mos-ecija-baco.jpg" width="900" height="675" loading="lazy" decoding="async" alt="Mosaico con Baco en un carro tirado por felinos"></button>
+        <div class="ga-ficha">
+          <span class="ga-hisp">Hispania</span><h3>El triunfo de Baco</h3>
+          <p class="ga-dato"><b>Siglo III d. C</b>. Écija (Sevilla).</p>
+          <p>Baco, dios del vino, llega victorioso en un carro tirado por fieras. Astigi, la actual Écija, fue una de las ciudades más ricas de la Bética.</p>
+          <p class="ga-cred">Foto: Benjamín Núñez González, <a href="https://commons.wikimedia.org/wiki/File:Mosaico_de_Baco,_Écija,_España,_2016_03.jpg" target="_blank" rel="noopener">CC BY-SA 4.0<span class="vh"> (se abre en una pestaña nueva)</span></a>, Wikimedia Commons.</p>
+        </div>
+      </article>
+      <article class="ga-obra" id="mos-cordoba-polifemo">
+        <button type="button" class="ga-ver" aria-label="Ver en grande: Polifemo y Galatea"><img class="ga-foto" src="../img/mos-cordoba-polifemo.jpg" width="900" height="778" loading="lazy" decoding="async" alt="Mosaico con el cíclope Polifemo sentado junto a la ninfa Galatea"></button>
+        <div class="ga-ficha">
+          <span class="ga-hisp">Hispania</span><h3>Polifemo y Galatea</h3>
+          <p class="ga-dato"><b>Siglo II d. C</b>. Hallado en 1959 en la plaza de la Corredera (Córdoba). Alcázar de los Reyes Cristianos.</p>
+          <p>El cíclope Polifemo, enamorado sin esperanza de la ninfa Galatea. Lo contaron Teócrito y Ovidio, y siglos después lo cantó otro cordobés, Góngora.</p>
+          <p class="ga-cred">Foto: Ángel M. Felicísimo, <a href="https://commons.wikimedia.org/wiki/File:Polifemo_y_Galatea_(46812494501).jpg" target="_blank" rel="noopener">CC BY 2.0<span class="vh"> (se abre en una pestaña nueva)</span></a>, Wikimedia Commons.</p>
+        </div>
+      </article>
+      <article class="ga-obra" id="mos-medusa-man">
+        <button type="button" class="ga-ver" aria-label="Ver en grande: Medusa y las estaciones"><img class="ga-foto" src="../img/mos-medusa-man.jpg" width="900" height="900" loading="lazy" decoding="async" alt="Mosaico con la cabeza de Medusa en un octógono"></button>
+        <div class="ga-ficha">
+          <span class="ga-hisp">Hispania</span><h3>Medusa y las estaciones</h3>
+          <p class="ga-dato"><b>Época imperial</b>. Hallado en Palencia. Museo Arqueológico Nacional (Madrid).</p>
+          <p>La cabeza de Medusa, con serpientes por pelo, protegía la casa del mal de ojo: quien la miraba se quedaba de piedra.</p>
+          <p class="ga-cred">Foto: Javier Pérez Montes, <a href="https://commons.wikimedia.org/wiki/File:Mosaico_Medusa_-_Museo_Arqueologico_Nacional_-_Madrid.jpg" target="_blank" rel="noopener">CC BY-SA 4.0<span class="vh"> (se abre en una pestaña nueva)</span></a>, Wikimedia Commons.</p>
+        </div>
+      </article>
+      <article class="ga-obra" id="mos-merida-aurigas">
+        <button type="button" class="ga-ver" aria-label="Ver en grande: Mosaico de los aurigas"><img class="ga-foto" src="../img/mos-merida-aurigas.jpg" width="900" height="775" loading="lazy" decoding="async" alt="Mosaico con un auriga en su carro de cuatro caballos y una inscripción encima"></button>
+        <div class="ga-ficha">
+          <span class="ga-hisp">Hispania</span><h3>Mosaico de los aurigas</h3>
+          <p class="ga-dato"><b>Siglo IV d. C</b>. Mérida. Museo Nacional de Arte Romano.</p>
+          <p>El auriga Marciano con su cuadriga y el grito MARCIANUS NICA, "¡Marciano, vence!", en griego con letras latinas. Los aurigas eran las estrellas del deporte, como hoy los futbolistas.</p>
+          <p class="ga-cred">Foto: Javi Guerra Hernando, <a href="https://commons.wikimedia.org/wiki/File:Mérida-Mosaico_de_los_aurigas_(cropped).jpg" target="_blank" rel="noopener">CC BY-SA 4.0<span class="vh"> (se abre en una pestaña nueva)</span></a>, Wikimedia Commons.</p>
+        </div>
+      </article>
+      <article class="ga-obra" id="mos-merida-jabali">
+        <button type="button" class="ga-ver" aria-label="Ver en grande: Cacería del jabalí"><img class="ga-foto" src="../img/mos-merida-jabali.jpg" width="900" height="675" loading="lazy" decoding="async" alt="Mosaico con un cazador que ataca con una lanza a un jabalí"></button>
+        <div class="ga-ficha">
+          <span class="ga-hisp">Hispania</span><h3>Cacería del jabalí</h3>
+          <p class="ga-dato"><b>Época imperial</b>. Museo Nacional de Arte Romano (Mérida).</p>
+          <p>Un cazador a pie se enfrenta con su lanza a un jabalí. La caza era el gran deporte de los dueños de las villas de Lusitania.</p>
+          <p class="ga-cred">Foto: <a href="https://commons.wikimedia.org/wiki/File:Mosaico_de_Las_Tiendas_(MNAR_Mérida)_02.jpg" target="_blank" rel="noopener">CC BY 2.0<span class="vh"> (se abre en una pestaña nueva)</span></a>, Wikimedia Commons.</p>
+        </div>
+      </article>
+    </div>
+    <h3 class="ga-sub">En Grecia</h3>
+    <div class="ga-rejilla">
+      <article class="ga-obra" id="mos-pella-ciervo">
+        <button type="button" class="ga-ver" aria-label="Ver en grande: La caza del ciervo"><img class="ga-foto" src="../img/mos-pella-ciervo.jpg" width="900" height="566" loading="lazy" decoding="async" alt="Mosaico de guijarros con dos cazadores y un perro que atacan a un ciervo, dentro de una cenefa de flores"></button>
+        <div class="ga-ficha">
+          <h3>La caza del ciervo</h3>
+          <p class="ga-dato"><b>Hacia el 300 a. C</b>. Pella (Grecia), capital de Macedonia. Museo Arqueológico de Pella.</p>
+          <p>Mosaico griego de guijarros, anterior a las teselas, y firmado: "Gnosis lo hizo". Dos cazadores atacan a un ciervo con su perro; algunos han querido ver en ellos a Alejandro Magno y a su amigo Crátero.</p>
+          <p class="ga-cred">Foto: <a href="https://commons.wikimedia.org/wiki/File:Stag_hunt_mosaic,_Pella.jpg" target="_blank" rel="noopener">Dominio público<span class="vh"> (se abre en una pestaña nueva)</span></a>, Wikimedia Commons.</p>
+        </div>
+      </article>
+    </div>
+    <h3 class="ga-sub">En el resto del Imperio</h3>
+    <div class="ga-rejilla">
+      <article class="ga-obra" id="mos-neptuno-anfitrite">
+        <button type="button" class="ga-ver" aria-label="Ver en grande: Neptuno y Anfitrite"><img class="ga-foto" src="../img/mos-neptuno-anfitrite.jpg" width="900" height="761" loading="lazy" decoding="async" alt="Mosaico de pared de colores con Neptuno y Anfitrite de pie bajo una concha"></button>
+        <div class="ga-ficha">
+          <h3>Neptuno y Anfitrite</h3>
+          <p class="ga-dato"><b>Siglo I d. C., antes del 79</b>. Casa de Neptuno y Anfitrite, Herculano (Italia), en su lugar original.</p>
+          <p>Mosaico de pared hecho con teselas de vidrio de colores: el dios del mar y su esposa bajo una gran concha. La erupción del Vesubio lo conservó con sus colores casi intactos.</p>
+          <p class="ga-cred">Foto: Jebulon, <a href="https://commons.wikimedia.org/wiki/File:Neptune_Amphitrite_mosaic_Herculaneum_cropped.jpg" target="_blank" rel="noopener">CC0 (dominio público)<span class="vh"> (se abre en una pestaña nueva)</span></a>, Wikimedia Commons.</p>
+        </div>
+      </article>
+      <article class="ga-obra" id="mos-cave-canem">
+        <button type="button" class="ga-ver" aria-label="Ver en grande: Cave canem"><img class="ga-foto" src="../img/mos-cave-canem.jpg" width="900" height="715" loading="lazy" decoding="async" alt="Mosaico con un perro negro atado y la inscripción CAVE CANEM"></button>
+        <div class="ga-ficha">
+          <h3>Cave canem</h3>
+          <p class="ga-dato"><b>Antes del 79 d. C</b>. Casa del Poeta Trágico, Pompeya.</p>
+          <p>"¡Cuidado con el perro!", en la entrada de una casa: el primer cartel de perro peligroso de la historia, y un latín que todo el mundo entiende.</p>
+          <p class="ga-cred">Foto: Greg Willis, <a href="https://commons.wikimedia.org/wiki/File:Pompeii_-_Cave_Canem_(4786638740).jpg" target="_blank" rel="noopener">CC BY-SA 2.0<span class="vh"> (se abre en una pestaña nueva)</span></a>, Wikimedia Commons.</p>
+        </div>
+      </article>
+      <article class="ga-obra" id="mos-memento-mori">
+        <button type="button" class="ga-ver" aria-label="Ver en grande: Memento mori"><img class="ga-foto" src="../img/mos-memento-mori.jpg" width="738" height="900" loading="lazy" decoding="async" alt="Mosaico con una calavera bajo un nivel de albañil, una rueda y objetos a los lados"></button>
+        <div class="ga-ficha">
+          <h3>Memento mori</h3>
+          <p class="ga-dato"><b>Antes del 79 d. C</b>. Pompeya. Museo Arqueológico Nacional de Nápoles.</p>
+          <p>Una calavera, una mariposa y la rueda de la fortuna: la muerte iguala al rico (a un lado, el cetro y la púrpura) y al pobre (al otro, el zurrón y el bastón). Un consejo: disfruta de la vida.</p>
+          <p class="ga-cred">Foto: MatthiasKabel, <a href="https://commons.wikimedia.org/wiki/File:Skull_mosaic_MAN_Naples_Inv_109982.jpg" target="_blank" rel="noopener">Dominio público<span class="vh"> (se abre en una pestaña nueva)</span></a>, Wikimedia Commons.</p>
+        </div>
+      </article>
+      <article class="ga-obra" id="mos-suelo-sin-barrer">
+        <button type="button" class="ga-ver" aria-label="Ver en grande: El suelo sin barrer"><img class="ga-foto" src="../img/mos-suelo-sin-barrer.jpg" width="900" height="452" loading="lazy" decoding="async" alt="Mosaico de fondo blanco con restos de comida esparcidos"></button>
+        <div class="ga-ficha">
+          <h3>El suelo sin barrer</h3>
+          <p class="ga-dato"><b>Siglo II d. C</b>. Museos Vaticanos.</p>
+          <p>Restos de comida tirados por el suelo: espinas, cáscaras, patas de pollo. Copia romana de una idea del griego Soso de Pérgamo. Una broma para el suelo de un comedor.</p>
+          <p class="ga-cred">Foto: Alf van Beem, <a href="https://commons.wikimedia.org/wiki/File:Messy_floor_mosaic.jpg" target="_blank" rel="noopener">CC0 (dominio público)<span class="vh"> (se abre en una pestaña nueva)</span></a>, Wikimedia Commons.</p>
+        </div>
+      </article>
+      <article class="ga-obra" id="mos-nilo-palestrina">
+        <button type="button" class="ga-ver" aria-label="Ver en grande: Mosaico del Nilo"><img class="ga-foto" src="../img/mos-nilo-palestrina.jpg" width="900" height="716" loading="lazy" decoding="async" alt="Gran mosaico con un paisaje del Nilo lleno de animales, edificios y barcas"></button>
+        <div class="ga-ficha">
+          <h3>Mosaico del Nilo</h3>
+          <p class="ga-dato"><b>Finales del siglo II a. C</b>. Museo Arqueológico Nacional de Palestrina (Italia).</p>
+          <p>El Nilo crecido, desde las montañas hasta el delta: cazadores, animales exóticos, templos y barcos. Un mapa ilustrado de Egipto para los romanos.</p>
+          <p class="ga-cred">Foto: <a href="https://commons.wikimedia.org/wiki/File:Mosaïque_nilotique,_Praeneste,_Italie.jpg" target="_blank" rel="noopener">Dominio público<span class="vh"> (se abre en una pestaña nueva)</span></a>, Wikimedia Commons.</p>
+        </div>
+      </article>
+      <article class="ga-obra" id="mos-ostia-neptuno">
+        <button type="button" class="ga-ver" aria-label="Ver en grande: Termas de Neptuno"><img class="ga-foto" src="../img/mos-ostia-neptuno.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Mosaico en blanco y negro con criaturas marinas"></button>
+        <div class="ga-ficha">
+          <h3>Termas de Neptuno</h3>
+          <p class="ga-dato"><b>Siglo II d. C</b>. Ostia (el puerto de Roma), en su lugar original.</p>
+          <p>Neptuno con caballos marinos, tritones y delfines, en blanco y negro, en el suelo de unas termas: bañarse allí era como bañarse en el mar.</p>
+          <p class="ga-cred">Foto: SRP1998, <a href="https://commons.wikimedia.org/wiki/File:Ostia_Antica_-_Baths_of_Neptune,_mosaic_(black_and_white).jpg" target="_blank" rel="noopener">CC BY 4.0<span class="vh"> (se abre en una pestaña nueva)</span></a>, Wikimedia Commons.</p>
+        </div>
+      </article>
+      <article class="ga-obra" id="mos-gran-caceria">
+        <button type="button" class="ga-ver" aria-label="Ver en grande: La gran cacería"><img class="ga-foto" src="../img/mos-gran-caceria.jpg" width="900" height="601" loading="lazy" decoding="async" alt="Mosaico con hombres que suben animales a un barco por una pasarela"></button>
+        <div class="ga-ficha">
+          <h3>La gran cacería</h3>
+          <p class="ga-dato"><b>Comienzos del siglo IV d. C</b>. Villa romana del Casale, Piazza Armerina (Sicilia).</p>
+          <p>Un pasillo de unos 60 metros con la captura de fieras en África y Asia para los anfiteatros de Roma. Aquí suben un avestruz a un barco.</p>
+          <p class="ga-cred">Foto: Carole Raddato, <a href="https://commons.wikimedia.org/wiki/File:The_Great_Hunt_Mosaic_showing_the_hunting,_capture,_and_loading_onto_ships_of_wild_animals_for_the_venationes,_dated_to_the_4th_century_AD,_Villa_Romana_del_Casale,_Sicily_-_54391706827.jpg" target="_blank" rel="noopener">CC BY-SA 2.0<span class="vh"> (se abre en una pestaña nueva)</span></a>, Wikimedia Commons.</p>
+        </div>
+      </article>
+    </div>
+
+    <nav class="ga-pasa" aria-label="Otros apartados">
+      <a href="../pintura/">← Pintura y frescos</a>
+      <a class="ix" href="../">Todos los apartados</a>
+      <a href="../ceramica/">Cerámica griega →</a>
+    </nav>
+
+    <div class="ga-pronto">Si te gusta el arte antiguo, en el <a href="../../bachillerato/">Bachillerato de Humanidades</a> lo verás de cerca, y en <a href="../../turaniana/">Turaniana</a> descubrirás la Roquetas romana.</div>
+  </div>
+</section>
+
+<dialog class="ga-dlg" id="ga-dlg" aria-label="Imagen ampliada">
+  <button type="button" class="cerrar" aria-label="Cerrar">✕</button>
+  <img src="" alt="">
+  <div class="pie"></div>
+</dialog>
+</main>
+<script>
+(function(){var d=document.getElementById('ga-dlg');if(!d||!d.showModal)return;
+var im=d.querySelector('img'),pie=d.querySelector('.pie');
+document.querySelectorAll('.ga-ver').forEach(function(b){b.addEventListener('click',function(){
+var o=b.closest('.ga-obra'),i=b.querySelector('img');im.src=i.src;im.alt=i.alt;
+pie.innerHTML='<b>'+o.querySelector('h3').innerHTML+'</b><br>'+o.querySelector('.ga-dato').innerHTML;d.showModal();});});
+d.querySelector('.cerrar').addEventListener('click',function(){d.close()});
+d.addEventListener('click',function(e){if(e.target===d)d.close()});})();
+</script>
+
+<div class="greca" aria-hidden="true"></div>
+<div class="greca" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <div><b>IES Sabinar</b><p>C/ Pío Baroja, 1 · 04740 Roquetas de Mar (Almería) · <a href="https://www.google.com/maps/search/?api=1&amp;query=IES+Sabinar+Roquetas+de+Mar" target="_blank" rel="noopener">Ver en el mapa<span class="vh"> (se abre en una pestaña nueva)</span></a><br><a href="https://www.ies-sabinar.com/" target="_blank" rel="noopener">www.ies-sabinar.com<span class="vh"> (se abre en una pestaña nueva)</span></a></p></div>
+    <div class="pie-nav"><b>En esta web</b><ul><li><a href="../../familias/">Información para familias</a></li><li><a href="../../#alumnos">Información para alumnos</a></li><li><a href="../../4eso/">Latín en 4.º de ESO</a></li><li><a href="../../bachillerato/">Bachillerato de Humanidades</a></li><li><a href="../../adultos/">Bachillerato para personas adultas</a></li><li><a href="../../pau/">Preparar la PAU</a></li><li><a href="../../aprende/">Aprende y juega</a></li><li><a href="../../galeria/">Arte de Grecia y Roma</a></li><li><a href="../../etimologia/">Etimología latina</a></li><li><a href="../../noticias/">Noticias</a></li><li><a href="../../programaciones/">Programaciones</a></li><li><a href="../../profesorado/">Para el profesorado</a></li><li><a href="https://www.ies-sabinar.com/recursos/10/latin-y-griego" target="_blank" rel="noopener">Biblioteca de recursos del centro<span class="vh"> (se abre en una pestaña nueva)</span></a></li></ul></div>
+    <div><b>Contacto</b><p>Teléfono: <a href="tel:+34950156783">950 156 783</a><br><a href="mailto:tic@correo.ies-sabinar.com">tic@correo.ies-sabinar.com</a></p></div>
+    <p class="legal">Web del Departamento de Latín y Griego del IES Sabinar. No usa cookies: solo recoge estadísticas de visitas anónimas (GoatCounter). Actualizada en diciembre de 2026.</p>
+    <p class="hecho">Hecho <i lang="la">gratis et amore</i> en Roquetas de Mar</p>
+  </div>
+</footer>
+
+<script src="../../anim.js?v=20261205" defer></script>
+<script data-goatcounter="https://latinygriegosabinar.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
