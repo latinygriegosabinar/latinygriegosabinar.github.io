@@ -2,6 +2,65 @@
    Sin JavaScript, el libro se ve entero, como antes. El contenido de los <article> no se toca. */
 (function(){
   var libro=document.querySelector('.libro'); if(!libro) return;
+  /* Accesibilidad (lectores de pantalla, 20-12-2026). Se hace aquí, al cargar,
+     para no tocar el contenido de los <article> que viene de Moodle. */
+  (function(){
+    var GR=/[\u0370-\u03FF\u1F00-\u1FFF]/;
+    var RUN=/[\u0370-\u03FF\u1F00-\u1FFF][\u0370-\u03FF\u1F00-\u1FFF\u0300-\u036F]*(?:[\s,.;:·'’\u0387\-]+[\u0370-\u03FF\u1F00-\u1FFF][\u0370-\u03FF\u1F00-\u1FFF\u0300-\u036F]*)*/g;
+    var EMO;try{EMO=new RegExp('(?:\\p{Extended_Pictographic}(?:\\uFE0F|\\u200D\\p{Extended_Pictographic})*\\uFE0F?|[\\u2190-\\u2193])\\s*','gu')}catch(e){EMO=null}
+    function textos(){
+      var out=[],w=document.createTreeWalker(libro,NodeFilter.SHOW_TEXT,null,false);
+      while(w.nextNode()){var p=w.currentNode.parentNode;if(p&&!/^(SCRIPT|STYLE|AUDIO|TEXTAREA)$/.test(p.nodeName))out.push(w.currentNode)}
+      return out;
+    }
+    function envolver(t,re,hacer){
+      var s=t.data,m,ult=0,frag=null;re.lastIndex=0;
+      while((m=re.exec(s))){
+        if(!m[0]){re.lastIndex++;continue}
+        frag=frag||document.createDocumentFragment();
+        if(m.index>ult)frag.appendChild(document.createTextNode(s.slice(ult,m.index)));
+        frag.appendChild(hacer(m[0]));ult=m.index+m[0].length;
+      }
+      if(!frag)return;
+      if(ult<s.length)frag.appendChild(document.createTextNode(s.slice(ult)));
+      t.parentNode.replaceChild(frag,t);
+    }
+    /* 1. El griego, marcado como griego: el lector lo pronuncia en griego y no como castellano */
+    textos().forEach(function(t){
+      if(!GR.test(t.data))return;
+      var l=t.parentNode.closest('[lang]');if(l&&/^(grc|el)/i.test(l.getAttribute('lang')))return;
+      envolver(t,RUN,function(x){var s=document.createElement('span');s.lang='grc';s.textContent=x;return s});
+    });
+    /* 2. Las palabras latinas del libro de etimología (cursiva marrón) */
+    [].forEach.call(libro.querySelectorAll('span[style*="7a3e00"]'),function(s){if(!s.closest('[lang]')||s.closest('[lang]')===document.documentElement)s.lang='la'});
+    /* 3. Iconos y flechas de adorno: que el lector no los lea */
+    if(EMO)textos().forEach(function(t){
+      EMO.lastIndex=0;if(!EMO.test(t.data))return;
+      envolver(t,EMO,function(x){var s=document.createElement('span');s.setAttribute('aria-hidden','true');s.textContent=x;return s});
+    });
+    /* 4. Cada audio con su nombre: "Audio: 3. Las vocales..." */
+    [].forEach.call(libro.querySelectorAll('audio'),function(au){
+      if(au.hasAttribute('aria-label'))return;
+      var art=au.closest('article'),h=art&&art.querySelector('h2');
+      au.setAttribute('aria-label','Audio'+(h?': '+h.textContent.replace(/\s+/g,' ').trim():' de esta página'));
+    });
+    /* 5. Niveles de título sin saltos (h2 y después h4): solo para el lector, no cambia el aspecto */
+    if(!libro.querySelector('article h3'))[].forEach.call(libro.querySelectorAll('article h4, article h5, article h6'),function(h){
+      h.setAttribute('aria-level',String(+h.tagName.charAt(1)-1));
+    });
+    /* 6. Celdas de encabezado vacías: pasan a ser celdas normales */
+    [].forEach.call(libro.querySelectorAll('th'),function(th){
+      if(th.textContent.trim()||th.querySelector('img'))return;
+      var td=document.createElement('td');
+      for(var i=0;i<th.attributes.length;i++)td.setAttribute(th.attributes[i].name,th.attributes[i].value);
+      th.parentNode.replaceChild(td,th);
+    });
+    /* 7. Grises y dorados demasiado claros, un poco más oscuros */
+    var css=document.createElement('style'),reglas=[],C={'#888':'#666','#999':'#666','#777':'#666','#9a6a00':'#7a5300','#9a6512':'#7a4f0e','#a4570c':'#8a4708'};
+    Object.keys(C).forEach(function(k){reglas.push('.libro [style*="color:'+k+'"],.libro [style*="color: '+k+'"]{color:'+C[k]+'!important}')});
+    reglas.push('.libro h2[tabindex="-1"]:focus{outline:none}');
+    css.textContent=reglas.join('');document.head.appendChild(css);
+  })();
   var arts=[].slice.call(libro.querySelectorAll(':scope > article')); if(arts.length<2) return;
   var indice=document.getElementById('indice');
   var n=arts.length, actual=-1;
@@ -30,7 +89,7 @@
   function titulo(a){var h=a.querySelector('h2');return h?h.textContent.replace(/^\s*\d+\.\s*/,''):''}
   function barra(abajo){
     var d=document.createElement('div');d.className='lib-barra'+(abajo?' abajo':'');
-    d.innerHTML='<button type="button" class="ant">← Anterior</button><span class="lib-medio" aria-live="polite"></span><button type="button" class="sig">Siguiente →</button>';
+    d.innerHTML='<button type="button" class="ant"><span aria-hidden="true">← </span>Anterior</button><span class="lib-medio" aria-live="polite"></span><button type="button" class="sig">Siguiente<span aria-hidden="true"> →</span></button>';
     d.querySelector('.ant').onclick=function(){ir(actual-1,true,-1)};
     d.querySelector('.sig').onclick=function(){ir(actual+1,true,1)};
     return d;
@@ -67,10 +126,15 @@
     });
     prog.firstChild.style.width=((i+1)/n*100)+'%';
   }
+  function enfocar(i){ // el lector de pantalla sigue leyendo por el título de la página nueva
+    var h=arts[i].querySelector('h2'); if(!h) return;
+    h.setAttribute('tabindex','-1'); try{h.focus({preventScroll:true})}catch(e){h.focus()}
+  }
   function ir(i,empujar,dir){
     if(i<0||i>=n) return;
     abrirIndice(false);
     pintar(i,dir);
+    enfocar(i);
     var id=arts[i].id;
     if(empujar&&id){ if(location.hash!=='#'+id) history.pushState(null,'','#'+id); }
     arriba.scrollIntoView({block:'start'});
@@ -85,6 +149,7 @@
     if(k<0){ if(actual<0) pintar(0,0); return; }
     abrirIndice(false);
     pintar(k,primera?0:(k>actual?1:-1));
+    if(!primera) enfocar(k);
     if(el===a) arriba.scrollIntoView({block:'start'}); else el.scrollIntoView({block:'start'});
   }
   window.addEventListener('hashchange',function(){desdeHash(false)});
