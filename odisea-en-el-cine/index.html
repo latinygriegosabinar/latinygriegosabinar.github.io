@@ -49,6 +49,16 @@
 .od-trailer span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--rojo);color:#fff;border-radius:999px;padding:14px 26px;font-size:18px;font-weight:600;box-shadow:0 4px 18px rgba(0,0,0,.5)}
 .od-trailer:hover span{background:var(--rojo-osc)}
 .od-trailer iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* Maquetación: una sola columna centrada para toda la página */
+main > section > .wrap{max-width:908px}
+.od-txt{max-width:none}
+.od-figs{grid-template-columns:1fr}
+@media (min-width:640px){.od-figs{grid-template-columns:repeat(2,1fr)}}
+.od-trailer{max-width:none}
+.od-gal{display:grid;gap:16px;margin-top:18px;grid-template-columns:1fr}
+@media (min-width:480px){.od-gal{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:720px){.od-gal{grid-template-columns:repeat(3,1fr)}.od-gal.dos{grid-template-columns:repeat(2,1fr)}.od-gal .ancha{grid-column:span 2}.od-gal .ancha img{aspect-ratio:2.058/1}}
+.od-intro{display:flex;flex-wrap:wrap;gap:28px 44px;align-items:center}
 </style>
 </head>
 <body>
@@ -85,14 +95,14 @@
 </section>
 
 <section class="activ">
-  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:28px 48px;align-items:flex-start">
-    <div style="flex:1 1 420px;max-width:680px;font-size:18.5px">
+  <div class="wrap od-intro">
+    <div style="flex:1 1 420px;font-size:18.5px">
     <p style="margin:0 0 16px">El viernes 18 de diciembre llenamos una sala de los Yelmo Cines de Roquetas de Mar para ver <i>La Odisea</i>. Vinieron alumnos de Latín y Griego de 4.º de ESO y de Bachillerato, de día y del nocturno, con la participación de los Departamentos de Filosofía y de Música del IES Sabinar y del Departamento de Latín y Griego del IES Turaniana. A todos, gracias.</p>
     <p style="margin:0 0 16px">La película terminó con un aplauso de toda la sala. Casi tres mil años después, la historia de Odiseo, el héroe que tarda diez años en volver a casa, sigue emocionando. Ahora llega lo mejor: comparar en clase lo que la película conserva del poema de Homero y lo que cambia.</p>
     <p style="margin:0">Para recordarlo, hemos compuesto <a href="../antes-de-la-flecha/"><i>Antes de la flecha</i></a>, una pieza breve inspirada en el arco de Odiseo, que puedes escuchar y llevarte gratis al móvil.</p>
     </div>
     <h2 id="video" class="vh">El vídeo</h2>
-    <figure style="margin:0;flex:0 1 340px">
+    <figure style="margin:0;flex:0 1 300px">
       <video controls playsinline preload="none" poster="video-la-odisea-portada.jpg" width="720" height="1280" style="display:block;width:100%;height:auto;background:#182C4A;border:1px solid var(--ocre)"><source src="video-la-odisea.mp4" type="video/mp4">Tu navegador no puede reproducir el vídeo. <a href="video-la-odisea.mp4">Descárgalo aquí</a>.</video>
       <figcaption style="font-size:14.5px;color:#6b5d4f;margin-top:8px;line-height:1.45">Con nuestra música, <a href="../antes-de-la-flecha/"><i>Antes de la flecha</i></a>.</figcaption>
     </figure>
@@ -102,7 +112,7 @@
 <section class="activ" style="padding-top:0">
   <div class="wrap">
     <h2 id="fotos" class="galeria-tit">Las fotos</h2>
-    <div class="galeria" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))">
+    <div class="galeria od-gal">
       <a class="g-item" href="camino-del-cine.jpg"><img src="camino-del-cine-600.jpg" loading="lazy" decoding="async" alt="Un grupo de alumnos camina de espaldas por un paseo con palmeras hacia el cine"><span>Camino del cine</span></a>
       <a class="g-item" href="por-el-paseo.jpg"><img src="por-el-paseo-600.jpg" loading="lazy" decoding="async" alt="Alumnos de espaldas caminando por la acera de un paseo con palmeras"><span>Por el paseo, hacia los Yelmo Cines</span></a>
       <a class="g-item" href="llegada-al-cine.jpg"><img src="llegada-al-cine-600.jpg" loading="lazy" decoding="async" alt="Grupo de alumnos en el vestíbulo del cine, bajo los carteles de las películas"><span>Llegada al cine, bajo los carteles</span></a>
@@ -112,11 +122,11 @@
       <a class="g-item" href="entrando-en-la-sala.jpg"><img src="entrando-en-la-sala-600.jpg" loading="lazy" decoding="async" alt="Alumnos subiendo por la escalera de la sala mientras se llenan las butacas"><span>Entrando en la sala</span></a>
       <a class="g-item" href="alejandra-y-toufik-sala.jpg"><img src="alejandra-y-toufik-sala-600.jpg" loading="lazy" decoding="async" alt="Dos alumnos del Bachillerato de adultos posan en la sala, delante de las butacas"><span>Alejandra y Toufik, ya en la sala</span></a>
       <a class="g-item" href="la-sala-llena.jpg"><img src="la-sala-llena-600.jpg" loading="lazy" decoding="async" alt="Vista de la sala del cine llena de alumnos, desde abajo"><span>La sala, llena</span></a>
-      <a class="g-item" href="la-sala-llena-2.jpg"><img src="la-sala-llena-2-600.jpg" loading="lazy" decoding="async" alt="La sala del cine llena de alumnos, vista desde la pantalla"><span>Casi cien alumnos, a punto de empezar</span></a>
+      <a class="g-item ancha" href="la-sala-llena-2.jpg"><img src="la-sala-llena-2.jpg" loading="lazy" decoding="async" alt="La sala del cine llena de alumnos, vista desde la pantalla"><span>Casi cien alumnos, a punto de empezar</span></a>
       <a class="g-item" href="saludando-desde-la-sala.jpg"><img src="saludando-desde-la-sala-600.jpg" loading="lazy" decoding="async" alt="Alumnos sentados en la sala saludan con la mano, vistos desde el lateral"><span>Saludando desde la sala, antes de empezar</span></a>
     </div>
     <h3 id="pantalla" style="font-size:24px;color:var(--rojo-osc);margin:34px 0 0">Y en la pantalla, Homero</h3>
-    <div class="galeria" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))">
+    <div class="galeria od-gal dos">
       <a class="g-item" href="la-nave-en-la-pantalla.jpg"><img src="la-nave-en-la-pantalla-600.jpg" loading="lazy" decoding="async" alt="Fotograma de la película en la pantalla del cine: la nave de Odiseo con la vela roja"><span>La nave de Odiseo, con su vela roja</span></a>
       <a class="g-item" href="odiseo-en-la-pantalla.jpg"><img src="odiseo-en-la-pantalla-600.jpg" loading="lazy" decoding="async" alt="Fotograma de la película en la pantalla del cine: Odiseo con casco"><span>Odiseo, con su casco</span></a>
     </div>
