@@ -30,6 +30,12 @@
 .od-ind a{display:inline-block;border:1px solid var(--ocre);color:#F4EBDC;text-decoration:none;border-radius:999px;padding:5px 14px;font-size:15px}
 .od-ind a:hover{background:var(--rojo);border-color:var(--rojo)}
 .od-sec{padding:64px 0}
+.od-gr{display:grid;gap:18px;margin-top:26px;grid-template-columns:1fr}
+@media (min-width:640px){.od-gr{grid-template-columns:repeat(2,1fr)}}
+.od-gr div{background:#fff;border:1px solid var(--marfil-2);border-top:4px solid var(--rojo);padding:16px 18px}
+.od-gr h3{font-size:19px;color:var(--rojo-osc);margin:0 0 2px;line-height:1.25}
+.od-gr .ies{font-size:14.5px;color:#6b5d4f;margin:0 0 10px;text-transform:uppercase;letter-spacing:.06em}
+.od-gr ul{margin:0;padding:0;list-style:none}.od-gr li{margin:0 0 8px;font-size:17px;line-height:1.4}.od-gr li:last-child{margin:0}
 .od-sec.claro{background:#FBF6EE;border-top:1px solid var(--marfil-2);border-bottom:1px solid var(--marfil-2)}
 .od-sec h2{font-size:clamp(32px,4vw,44px);color:var(--rojo-osc);margin:0 0 6px}
 .od-txt{max-width:780px;font-size:18px}
@@ -90,14 +96,14 @@ main > section > .wrap{max-width:908px}
     <p class="eyebrow">Noticias · 18 de diciembre de 2026</p>
     <h1>"La Odisea" en el cine</h1>
     <p class="intro">Casi cien alumnos del IES Sabinar y del IES Turaniana fuimos juntos a ver la película de Christopher Nolan. Aquí tienes el vídeo y las fotos del día, y algo más: quién fue Homero, cómo es Odiseo y qué tiene la película de Nolan.</p>
-    <ul class="od-ind"><li><a href="#video">El vídeo</a></li><li><a href="#fotos">Las fotos</a></li><li><a href="#homero">Homero</a></li><li><a href="#odiseo">Odiseo</a></li><li><a href="#nostoi">Los nóstoi</a></li><li><a href="#pelicula">La película</a></li></ul>
+    <ul class="od-ind"><li><a href="#video">El vídeo</a></li><li><a href="#fotos">Las fotos</a></li><li><a href="#gracias">Gracias</a></li><li><a href="#homero">Homero</a></li><li><a href="#odiseo">Odiseo</a></li><li><a href="#nostoi">Los nóstoi</a></li><li><a href="#pelicula">La película</a></li></ul>
   </div>
 </section>
 
 <section class="activ">
   <div class="wrap od-intro">
     <div style="flex:1 1 420px;font-size:18.5px">
-    <p style="margin:0 0 16px">El viernes 18 de diciembre llenamos una sala de los Yelmo Cines de Roquetas de Mar para ver <i>La Odisea</i>. Vinieron alumnos de Latín y Griego de 4.º de ESO y de Bachillerato, de día y del nocturno, con la participación de los Departamentos de Filosofía y de Música del IES Sabinar y del Departamento de Latín y Griego del IES Turaniana. A todos, gracias.</p>
+    <p style="margin:0 0 16px">El viernes 18 de diciembre llenamos una sala de los Yelmo Cines de Roquetas de Mar para ver <i>La Odisea</i>. Vinieron alumnos de Latín y Griego de 4.º de ESO y de Bachillerato, de día y del nocturno, con la participación de los Departamentos de Filosofía y de Música del IES Sabinar y del Departamento de Latín y Griego del IES Turaniana. A todos, <a href="#gracias">gracias</a>.</p>
     <p style="margin:0 0 16px">La película terminó con un aplauso de toda la sala. Casi tres mil años después, la historia de Odiseo, el héroe que tarda diez años en volver a casa, sigue emocionando. Ahora llega lo mejor: comparar en clase lo que la película conserva del poema de Homero y lo que cambia.</p>
     <p style="margin:0">Para recordarlo, hemos compuesto <a href="../antes-de-la-flecha/"><i>Antes de la flecha</i></a>, una pieza breve inspirada en el arco de Odiseo, que puedes escuchar y llevarte gratis al móvil.</p>
     </div>
@@ -131,6 +137,19 @@ main > section > .wrap{max-width:908px}
       <a class="g-item" href="odiseo-en-la-pantalla.jpg"><img src="odiseo-en-la-pantalla-600.jpg" loading="lazy" decoding="async" alt="Fotograma de la película en la pantalla del cine: Odiseo con casco"><span>Odiseo, con su casco</span></a>
     </div>
     <p class="nota" style="margin-top:18px;font-size:14.5px;color:#6b5d4f">Pulsa una foto para verla en grande. Fotos del profesorado del Departamento de Latín y Griego. Fotogramas de la película: <i>La Odisea</i> (Christopher Nolan, Universal Pictures, 2026), fotografiados en la sala con fines educativos.</p>
+  </div>
+</section>
+<section class="od-sec" id="gracias">
+  <div class="wrap">
+    <p class="eyebrow">Gracias</p>
+    <h2>Lo hicimos entre todos</h2>
+    <div class="od-txt"><p>Esta salida fue posible gracias al trabajo de compañeros de varios departamentos y de dos institutos. El Departamento de Latín y Griego del IES Sabinar quiere darles las gracias de corazón.</p></div>
+    <div class="od-gr">
+      <div><h3>Departamento de Latín y Griego</h3><p class="ies">IES Sabinar</p><ul><li><b>Doña Almudena</b>, pieza clave de toda la organización.</li></ul></div>
+      <div><h3>Departamento de Filosofía</h3><p class="ies">IES Sabinar</p><ul><li><b>Doña Elisa</b>, del turno nocturno, de quien nació la idea de esta salida.</li><li><b>Don Alfonso</b>.</li></ul></div>
+      <div><h3>Departamento de Música</h3><p class="ies">IES Sabinar</p><ul><li><b>Don Roberto</b>.</li><li><b>Don Samuel</b>.</li></ul></div>
+      <div><h3>Departamento de Latín y Griego</h3><p class="ies">IES Turaniana</p><ul><li><b>Doña Laura Boix</b>.</li></ul></div>
+    </div>
   </div>
 </section>
 <section class="od-sec claro" id="homero">
