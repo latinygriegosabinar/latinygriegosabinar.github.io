@@ -286,6 +286,7 @@ header.top a:focus-visible,.pared a:focus-visible,.adultos a:focus-visible,foote
 .paso p{font-size:16.5px}
 .paso b{color:#FFF8EC}
 .apuntarte a{color:#F0C98A;font-weight:600}
+.apuntarte a.btn-ocre{color:var(--negro)}
 .apuntarte .nota{margin-top:22px;font-size:15.5px;max-width:900px}
 /* recursos con dos versiones */
 .recurso2{display:flex;flex-direction:column;justify-content:center;gap:6px;padding:16px 22px;border:1px solid var(--ocre);color:var(--tinta);font-weight:500;background:#FBF6EE}
@@ -683,7 +684,7 @@ header.top nav .nv-sep{width:1px;height:22px;background:rgba(201,146,58,.45);fle
 .fb-icono{width:70px;height:70px;border-radius:50%;background:var(--rojo-osc);display:flex;align-items:center;justify-content:center}
 .fb-icono svg{width:40px;height:40px;fill:#F0C98A}
 .fb-txt{display:flex;flex-direction:column;gap:4px}
-.fb-eti{font-family:var(--sc);font-size:17px;letter-spacing:.14em;color:var(--rojo-osc)}
+.fb-eti{font-family:var(--sc);font-size:17px;letter-spacing:.14em;color:#521510}
 .fb-txt b{font-family:var(--serif);font-size:clamp(24px,2.6vw,31px);line-height:1.12;font-weight:700}
 .fb-sub{font-size:16px;color:#2B231C}
 .fb-ir{background:var(--negro);color:#F6E7D2;font-weight:600;padding:12px 20px;white-space:nowrap}
