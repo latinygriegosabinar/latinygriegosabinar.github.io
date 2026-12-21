@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El mundo de Homero · Latín y Griego · IES Sabinar</title>
+<meta name="description" content="Homero, la Ilíada y la Odisea en la web del Departamento de Latín y Griego del IES Sabinar: Odiseo, los regresos de los héroes, el arte griego, conferencias, lecturas y materiales para 2.º de Bachillerato.">
+<link rel="canonical" href="https://latinygriegosabinar.github.io/homero/">
+<meta name="theme-color" content="#1B1714">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Latín y Griego · IES Sabinar">
+<meta property="og:title" content="El mundo de Homero · Latín y Griego · IES Sabinar">
+<meta property="og:description" content="Homero, la Ilíada y la Odisea en la web del Departamento de Latín y Griego del IES Sabinar: Odiseo, los regresos de los héroes, el arte griego, conferencias, lecturas y materiales para 2.º de Bachillerato.">
+<meta property="og:url" content="https://latinygriegosabinar.github.io/homero/">
+<meta property="og:image" content="https://latinygriegosabinar.github.io/nostoi/tarjeta.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nave griega pintada en un vaso: Odiseo ante las sirenas. El mundo de Homero, Latín y Griego, IES Sabinar.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://latinygriegosabinar.github.io/nostoi/tarjeta.jpg">
+<link rel="preload" href="../fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo.css?v=20261205">
+<style>
+.ns-sub{font-family:var(--serif);font-size:clamp(24px,3vw,32px);color:#F0C98A;margin:6px 0 14px}
+.ns-sec{padding:56px 0}
+.ns-sec.ns-claro{background:#FBF6EE;border-top:1px solid var(--marfil-2);border-bottom:1px solid var(--marfil-2)}
+main > section > .wrap{max-width:960px}
+.ns-sec h2{font-size:clamp(32px,4vw,44px);color:var(--rojo-osc);margin:0 0 6px}
+.ns-txt{font-size:18.5px;line-height:1.65}
+.ns-txt p{margin:0 0 16px}
+.ns-txt h3{font-size:26px;color:var(--rojo-osc);margin:28px 0 8px}
+.ns-lista{margin:0 0 16px;padding-left:22px}.ns-lista li{margin:0 0 9px}
+.ns-verso{text-align:center;margin:26px 0}
+.ns-gr{font-family:var(--serif);font-size:clamp(21px,2.8vw,28px);line-height:1.55;color:var(--ocre-osc);margin:0 0 14px}
+.ns-tr{font-family:var(--serif);font-weight:600;font-size:clamp(22px,3vw,29px);line-height:1.35;color:var(--rojo-osc);margin:0;padding:18px 24px;background:#FBF4E6;border:1px solid var(--ocre);border-left:6px solid var(--rojo);text-align:left}
+.ns-cita{font-family:var(--sc);letter-spacing:.12em;color:var(--ocre-osc);margin:10px 0 0;font-size:17px}
+.ns-rasgo{margin:30px 0 0;padding:22px 24px;background:#fff;border:1px solid rgba(201,146,58,.7);text-align:center}
+.ns-rasgo h3{font-size:clamp(25px,3vw,31px);color:var(--rojo-osc);margin:0 0 12px;line-height:1.15}
+.ns-rasgo h3 span{display:inline-block;width:1.5em;height:1.5em;line-height:1.5em;border-radius:50%;background:var(--rojo);color:#fff;font-size:.7em;vertical-align:.2em;margin-right:6px}
+.ns-com{font-size:17px;line-height:1.6;margin:12px auto 0;max-width:760px;color:#3a3028;text-align:left}
+.ns-dest{border-left:4px solid var(--ocre);background:#FFF8EC;padding:14px 18px;margin:20px 0;font-size:17.5px;line-height:1.6}
+.ns-dest p{margin:0 0 8px}.ns-dest p:last-child{margin:0}
+.ns-gran{margin:26px 0 0;background:#fff;border:1px solid rgba(201,146,58,.7)}
+.ns-gran img{display:block;width:100%;height:auto;max-height:760px;object-fit:contain;background:#1B1714}
+.ns-gran figcaption{padding:12px 16px 14px;font-size:15.5px;line-height:1.5}
+.ns-arte{display:grid;grid-template-columns:1fr;gap:22px;margin:26px 0 0}
+@media (min-width:640px){.ns-arte{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:900px){.ns-arte.tres{grid-template-columns:repeat(3,1fr)}}
+.ns-arte figure{margin:0;background:#fff;border:1px solid rgba(201,146,58,.7);display:flex;flex-direction:column}
+.ns-arte img{display:block;width:100%;height:250px;object-fit:cover;background:#1B1714}
+.ns-arte img.cont{object-fit:contain;background:#E9E7E1}
+.ns-arte figcaption,.ns-gran figcaption{font-size:15.5px;line-height:1.5;color:#3a3028}
+.ns-arte figcaption{padding:12px 16px 14px}
+.ns-arte figcaption b,.ns-gran figcaption b{display:block;font-family:var(--serif);font-size:23px;color:var(--rojo-osc);margin-bottom:4px;line-height:1.15}
+.cred{display:block;font-size:12.5px;color:#6b5d4f;margin-top:6px}
+.cred a{color:inherit}
+.ns-insc{margin:22px 0;background:#fff;border:1px solid rgba(201,146,58,.7)}
+.ns-insc img{display:block;width:100%;height:auto}
+.ns-insc figcaption{padding:12px 16px 14px;font-size:15.5px;line-height:1.5}
+/* índice de héroes */
+.ns-heroes{display:grid;grid-template-columns:1fr;gap:22px;margin-top:28px}
+@media (min-width:600px){.ns-heroes{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:900px){.ns-heroes{grid-template-columns:repeat(3,1fr)}}
+.ns-heroe{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid rgba(201,146,58,.7);border-top:4px solid var(--rojo);text-decoration:none;color:inherit}
+a.ns-heroe:hover{box-shadow:0 6px 22px rgba(27,23,20,.18)}
+a.ns-heroe:hover h3{text-decoration:underline}
+.ns-heroe img{display:block;width:100%;aspect-ratio:3/2;height:auto;object-fit:cover;background:#1B1714}
+.ns-heroe div{padding:14px 18px 18px;display:flex;flex-direction:column;flex:1}
+.ns-heroe h3{font-size:27px;color:var(--rojo-osc);margin:0;line-height:1.1}
+.ns-heroe .gr{font-family:var(--serif);color:var(--ocre-osc);font-size:19px;margin:2px 0 8px}
+.ns-heroe p{margin:0 0 10px;font-size:16px;line-height:1.5}
+.ns-heroe .ir{margin-top:auto;font-weight:600;color:var(--rojo)}
+.ns-heroe.pronto{border-top-color:#B7A88F}
+.ns-heroe.pronto img{filter:saturate(.55)}
+.ns-heroe.pronto .ir{color:#6b5d4f;font-weight:400;font-style:italic}
+.ns-etq{position:absolute;z-index:2;top:10px;left:10px;background:var(--rojo);color:#fff;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px}
+.ns-heroe.pronto .ns-etq{background:#5A4A35}
+.ns-trag{display:grid;grid-template-columns:1fr;gap:16px;margin-top:22px}
+@media (min-width:640px){.ns-trag{grid-template-columns:repeat(2,1fr)}}
+.ns-trag div{background:#fff;border:1px solid var(--marfil-2);border-left:4px solid var(--ocre);padding:14px 18px;font-size:16.5px;line-height:1.5}
+.ns-trag b{display:block;font-family:var(--serif);font-size:22px;color:var(--rojo-osc)}
+.ns-trag span{display:block;font-size:14px;color:#6b5d4f;margin-bottom:4px}
+/* vídeos */
+.ns-vid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:22px}
+@media (min-width:640px){.ns-vid{grid-template-columns:repeat(2,1fr)}}
+.ns-vid article{background:#fff;border:1px solid var(--marfil-2);display:flex;flex-direction:column}
+.ns-vid .play{position:relative;display:block;aspect-ratio:16/9;background:#000}
+.ns-vid .play img{width:100%;height:100%;object-fit:cover;opacity:.85;display:block}
+.ns-vid .play span{position:absolute;inset:0;margin:auto;width:68px;height:48px;border-radius:12px;background:rgba(200,0,0,.9)}
+.ns-vid .play span::after{content:"";position:absolute;left:27px;top:14px;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #fff}
+.ns-vid .yt{position:absolute;right:8px;bottom:8px;font-style:normal;font-size:13px;color:#fff;background:rgba(0,0,0,.7);padding:2px 8px;border-radius:6px}
+.ns-vid div{padding:12px 15px 15px;font-size:15.5px;line-height:1.5}
+.ns-vid h3{font-size:20px;line-height:1.25;color:var(--rojo-osc);margin:0 0 6px}
+.ns-vid p{margin:0 0 6px}
+.ns-vid .meta{font-size:13.5px;color:#6b5d4f}
+.ns-vid .frag a{color:var(--rojo);font-weight:600}
+.ns-vid .org{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--rojo);font-weight:600;margin:0 0 4px}
+.ns-vid .pon{font-weight:600;margin:0 0 2px}
+.ns-vid .aviso{font-size:14px;color:#6b5d4f;font-style:italic}
+.ns-vid .mom-t{font-size:13.5px;font-weight:600;color:#3a3028;margin:10px 0 4px}
+.ns-vid ul.mom{margin:0;padding:0;list-style:none}.ns-vid ul.mom li{margin:0 0 5px;font-size:15px}
+.ns-vid ul.mom a{color:var(--rojo);font-weight:600;font-variant-numeric:tabular-nums}
+.ns-vid article.aud{border-top:4px solid var(--ocre)}
+.btn-aud{display:inline-block;margin-top:4px;padding:8px 14px;background:var(--rojo);color:#fff!important;text-decoration:none;font-size:15px}
+.ns-nav{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.ns-fuentes{font-size:15px;color:#5A4A35;line-height:1.6}
+</style>
+<style>
+.hm-grupo{margin-top:40px}
+.hm-grupo:first-of-type{margin-top:10px}
+.hm-grupo h2{font-size:clamp(28px,3.5vw,38px);color:var(--rojo-osc);margin:0 0 4px}
+.hm-grupo .hm-ent{font-size:18px;margin:0 0 4px;color:#4a3f35}
+</style>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="marca" href="../"><span class="marca-logo"><picture><source type="image/webp" srcset="../mochuelo-romano-240.webp"><img src="../mochuelo-romano-240.png" width="186" height="240" alt=""></picture></span><span class="marca-txt"><b>Latín y Griego</b><span>IES Sabinar · Roquetas de Mar</span></span></a>
+    <nav aria-label="Secciones">
+      <a href="../familias/" class="nv-pill nv-fam"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.5" cy="6.5" r="3"/><circle cx="16.5" cy="7.5" r="2.5"/><path d="M2.5 20c0-4 2.7-7 6-7s6 3 6 7z"/><path d="M13.5 20c.3-3 1.5-5.5 3-5.5s4.2 2 4.7 5.5z"/></svg>Información para familias</a>
+      <a href="../#alumnos" class="nv-pill nv-alu">Información para alumnos</a>
+      <span class="nv-sep" aria-hidden="true"></span>
+      <a href="../4eso/">Latín 4.º ESO</a>
+      <a href="../bachillerato/">Bachillerato</a>
+      <a href="../adultos/">Adultos</a>
+      <a href="../aprende/">Aprende y juega</a>
+      <a href="../galeria/">Arte antiguo</a>
+      <a href="../noticias/">Noticias</a>
+      <a href="../programaciones/">Programaciones</a>
+      <a href="../pau/" class="nv-pill nv-pau">PAU</a>
+      <a href="../#contacto" class="nv-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zm2 2v.5l7 4.5 7-4.5V7zm14 2.9-7 4.5-7-4.5V17h14z"/></svg>Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="cab-pag">
+  <div class="wrap">
+    <p class="eyebrow">Homero, la <i>Ilíada</i> y la <i>Odisea</i></p>
+    <h1>El mundo de Homero</h1>
+    <p class="ns-sub"><span lang="grc">Ὅμηρος</span> · "el Poeta"</p>
+    <p class="intro">Todo lo que tenemos sobre Homero, en un solo sitio: el poeta y sus héroes, los regresos de Troya, el arte griego que los cuenta, conferencias, lecturas y materiales para estudiar. Iremos añadiendo más.</p>
+  </div>
+</section>
+
+<figure class="banda entera">
+  <img src="../nostoi/banda-nave-800.jpg" srcset="../nostoi/banda-nave-800.jpg 800w, ../nostoi/banda-nave.jpg 1400w" sizes="(max-width: 960px) 100vw, 960px" width="1400" height="700" fetchpriority="high" decoding="async" alt="Pintura de figuras rojas sobre un vaso griego: una nave con remeros y un hombre atado al mástil">
+  <figcaption><b>Odiseo ante las sirenas.</b> Estamnos ático del Pintor de las Sirenas, hacia 480-470 a. C. (Museo Británico, Londres). <span class="cred">Foto: <a href="https://commons.wikimedia.org/wiki/File:Odysseus_Sirens_BM_E440_n2.jpg" target="_blank" rel="noopener">Jastrow<span class="vh"> (se abre en una pestaña nueva)</span></a>, dominio público.</span></figcaption>
+</figure>
+
+<section class="ns-sec">
+  <div class="wrap">
+    <div class="hm-grupo">
+      <h2>El poeta y sus héroes</h2>
+      <p class="hm-ent">Y si quieres ver cómo fuimos al cine a ver <i>La Odisea</i> de Nolan, aquí tienes <a href="../odisea-en-el-cine/">la crónica, las fotos y el vídeo</a>.</p>
+      <div class="ns-heroes">
+      <a class="ns-heroe" href="../odisea-en-el-cine/#homero">
+        <img src="../odisea-en-el-cine/arte-homero-busto.jpg" width="600" height="400" loading="lazy" decoding="async" alt="Busto de mármol de un anciano barbudo con los ojos cerrados: Homero" style="object-position:center 25%">
+        <div><h3>Homero, "el Poeta"</h3><p class="gr" lang="grc">Ὅμηρος</p><p>Quién fue, si existió de verdad y por qué la <i>Ilíada</i> y la <i>Odisea</i> nacieron de una larga tradición de cantores.</p><span class="ir">Conoce a Homero →</span></div>
+      </a>
+      <a class="ns-heroe" href="../odisea-en-el-cine/#odiseo">
+        <img src="../odisea-en-el-cine/arte-odiseo-carnero.jpg" width="600" height="400" loading="lazy" decoding="async" alt="Estatua de mármol: Odiseo escondido bajo el vientre de un carnero" style="object-position:center">
+        <div><h3>Odiseo</h3><p class="gr" lang="grc">Ὀδυσσεύς</p><p>El héroe "de muchos ardides", con sus epítetos en griego: el que más sufre y el que más tarda en volver a casa.</p><span class="ir">Conoce a Odiseo →</span></div>
+      </a>
+      <a class="ns-heroe" href="../galeria/ceramica/">
+        <img src="../galeria/img/cer-francois.jpg" width="600" height="400" loading="lazy" decoding="async" alt="Vaso griego de figuras negras: un guerrero carga a hombros con el cuerpo de otro" style="object-position:center">
+        <div><h3>Troya en la cerámica griega</h3><p>Los héroes de Homero pintados por los griegos: el vaso François, Exekias, Eufronio y otras obras maestras.</p><span class="ir">Ver la cerámica →</span></div>
+      </a>
+      </div>
+    </div>
+    <div class="hm-grupo">
+      <h2>Después de Troya</h2>
+      <div class="ns-heroes">
+      <a class="ns-heroe" href="../nostoi/">
+        <img src="../nostoi/banda-nave-800.jpg" width="600" height="400" loading="lazy" decoding="async" alt="Nave griega pintada en un vaso, con un hombre atado al mástil" style="object-position:center">
+        <div><h3>Nóstoi: los regresos</h3><p class="gr" lang="grc">νόστοι</p><p>Después de diez años de guerra, cada héroe vuelve a casa a su manera. Una página para cada regreso.</p><span class="ir">Los regresos, héroe a héroe →</span></div>
+      </a>
+      <a class="ns-heroe" href="../nostoi/nestor/">
+        <img src="../nostoi/card-nestor.jpg" width="600" height="400" loading="lazy" decoding="async" alt="Vaso griego: un anciano de barba blanca hace un sacrificio ante un altar" style="object-position:center">
+        <div><h3>Néstor</h3><p class="gr" lang="grc">Νέστωρ</p><p>El anciano sabio de Pilos, de voz "más dulce que la miel": el único que vuelve pronto y feliz.</p><span class="ir">El regreso feliz →</span></div>
+      </a>
+      <a class="ns-heroe" href="../antes-de-la-flecha/">
+        <img src="../antes-de-la-flecha/arte-skyphos-odiseo-detalle.jpg" width="600" height="400" loading="lazy" decoding="async" alt="Odiseo, en un vaso griego, tensa el arco y dispara" style="object-position:center">
+        <div><h3>Antes de la flecha</h3><p class="gr" lang="grc">Πρὶν βαλεῖν</p><p>El arco de Odiseo y la venganza en Ítaca, en el arte griego y en una música nuestra para tu móvil.</p><span class="ir">Escucha y mira →</span></div>
+      </a>
+      </div>
+    </div>
+    <div class="hm-grupo">
+      <h2>Para saber más y para estudiar</h2>
+      <div class="ns-heroes">
+      <a class="ns-heroe" href="../odisea-en-el-cine/#conferencias-march">
+        <img src="../odisea-en-el-cine/arte-apoteosis-homero.jpg" width="600" height="400" loading="lazy" decoding="async" alt="Relieve de mármol con dioses y musas; abajo, Homero sentado en un trono" style="object-position:center 85%">
+        <div><h3>Conferencias</h3><p>Grandes especialistas hablan de Homero, Ulises y la guerra de Troya: vídeos y audios de la Fundación Juan March.</p><span class="ir">Ver y escuchar →</span></div>
+      </a>
+      <a class="ns-heroe" href="../odisea-en-el-cine/#lecturas">
+        <img src="../odisea-en-el-cine/arte-odiseo-penelope.jpg" width="600" height="400" loading="lazy" decoding="async" alt="Relieve griego: Odiseo, vestido de mendigo, ante Penélope" style="object-position:center">
+        <div><h3>Lecturas</h3><p>Qué traducción de la <i>Odisea</i> y de la <i>Ilíada</i> leer, y los mejores libros para entender a Homero.</p><span class="ir">Qué leer →</span></div>
+      </a>
+      <a class="ns-heroe" href="../pau/literatura/griego2-epica/">
+        <img src="../arte-aquiles-ayax.jpg" width="600" height="400" loading="lazy" decoding="async" alt="Aquiles y Áyax, con sus armaduras, inclinados sobre un tablero de juego, en un vaso griego" style="object-position:center">
+        <div><h3>La épica, en 2.º de Bachillerato</h3><p>El tema de la épica griega para Griego II y la PAU, página a página, con audios y en PDF.</p><span class="ir">Estudiar la épica →</span></div>
+      </a>
+      </div>
+    </div>
+    <p class="ns-fuentes" style="margin-top:34px"><b>Imágenes de las tarjetas</b> (Wikimedia Commons): Homero, Museo Británico, dominio público; Odiseo bajo el carnero y Odiseo y Penélope, fotos de Mark Landon, <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0<span class="vh"> (se abre en una pestaña nueva)</span></a>; vaso François y Aquiles y Áyax, dominio público; nave de Odiseo, foto de Jastrow, dominio público; Néstor, crátera del Museo Arqueológico Nacional, foto de Jastrow, <a href="https://creativecommons.org/licenses/by/2.5/deed.es" target="_blank" rel="noopener">CC BY 2.5<span class="vh"> (se abre en una pestaña nueva)</span></a>; Odiseo con el arco, foto de ArchaiOptix, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0<span class="vh"> (se abre en una pestaña nueva)</span></a>; apoteosis de Homero, foto de Marie-Lan Nguyen, dominio público. Los detalles de cada foto están en la página a la que lleva la tarjeta.</p>
+  </div>
+</section>
+</main>
+
+<div class="greca" aria-hidden="true"></div>
+<div class="greca" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <div><b>IES Sabinar</b><p>C/ Pío Baroja, 1 · 04740 Roquetas de Mar (Almería) · <a href="https://www.google.com/maps/search/?api=1&amp;query=IES+Sabinar+Roquetas+de+Mar" target="_blank" rel="noopener">Ver en el mapa<span class="vh"> (se abre en una pestaña nueva)</span></a><br><a href="https://www.ies-sabinar.com/" target="_blank" rel="noopener">www.ies-sabinar.com<span class="vh"> (se abre en una pestaña nueva)</span></a></p></div>
+    <div class="pie-nav"><b>En esta web</b><ul><li><a href="../familias/">Información para familias</a></li><li><a href="../#alumnos">Información para alumnos</a></li><li><a href="../4eso/">Latín en 4.º de ESO</a></li><li><a href="../bachillerato/">Bachillerato de Humanidades</a></li><li><a href="../adultos/">Bachillerato para personas adultas</a></li><li><a href="../pau/">Preparar la PAU</a></li><li><a href="../pau/literatura/">Literatura de 2.º de Bachillerato</a></li><li><a href="../aprende/">Aprende y juega</a></li><li><a href="../galeria/">Arte de Grecia y Roma</a></li><li><a href="../etimologia/">Etimología latina</a></li><li><a href="../noticias/">Noticias</a></li><li><a href="../programaciones/">Programaciones</a></li><li><a href="../profesorado/">Para el profesorado</a></li><li><a href="https://www.ies-sabinar.com/recursos/10/latin-y-griego" target="_blank" rel="noopener">Biblioteca de recursos del centro<span class="vh"> (se abre en una pestaña nueva)</span></a></li></ul></div>
+    <div><b>Contacto</b><p>Teléfono: <a href="tel:+34950156783">950 156 783</a><br><a href="mailto:tic@correo.ies-sabinar.com">tic@correo.ies-sabinar.com</a></p></div>
+    <p class="legal">Web del Departamento de Latín y Griego del IES Sabinar. No usa cookies: solo recoge estadísticas de visitas anónimas (GoatCounter). Imágenes del mundo clásico: Wikimedia Commons (autor y licencia en el pie de cada foto). Actualizada en diciembre de 2026.</p>
+    <p class="hecho">Hecho <i lang="la">gratis et amore</i> en Roquetas de Mar</p>
+  </div>
+</footer>
+
+<script src="../anim.js?v=20261219" defer></script>
+<script data-goatcounter="https://latinygriegosabinar.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
