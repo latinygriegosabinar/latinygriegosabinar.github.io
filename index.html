@@ -52,6 +52,16 @@
 .destaca .dc-btn{display:inline-block;background:var(--ocre);color:#182C4A;text-decoration:none;font-weight:600;padding:10px 20px;border-radius:999px;font-size:15.5px;white-space:nowrap}
 .destaca .dc-btn:hover{background:#E0AE57;color:#182C4A}
 .destaca a:focus-visible{outline:3px solid #FFF8EC;outline-offset:2px}
+.mundo{background:#FBF4E6;border-bottom:1px solid var(--marfil-2);padding:26px 0}
+.mundo .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px}
+.mundo .mh-img{width:280px;height:auto;border:1px solid var(--ocre);display:block}
+.mundo .mh-txt{flex:1 1 380px;margin:0;font-size:17px;line-height:1.5;color:#3a3028}
+.mundo .mh-et{display:block;font-family:var(--sc);letter-spacing:.14em;color:var(--ocre-osc);font-size:16px}
+.mundo .mh-tit{display:block;font-family:var(--serif);font-weight:600;font-size:32px;line-height:1.15;color:var(--rojo-osc);margin:2px 0 6px}
+.mundo .mh-g{color:var(--ocre-osc);font-weight:400}
+.mundo .mh-btn{display:inline-block;background:var(--rojo);color:#FFF8EC;text-decoration:none;font-weight:600;padding:11px 22px;border-radius:999px;font-size:16px;white-space:nowrap}
+.mundo .mh-btn:hover{background:var(--rojo-osc);color:#FFF8EC}
+@media (max-width:620px){.mundo .mh-img{width:100%}.mundo .mh-tit{font-size:27px}.mundo .mh-txt{font-size:16px;flex-basis:100%}}
 .destaca .wrap+.wrap{margin-top:18px;padding-top:18px;border-top:1px solid rgba(201,146,58,.55)}
 @media (max-width:620px){.destaca .dc-img{width:100%}.destaca .dc-tit{font-size:26px}.destaca .dc-txt{font-size:16px;flex-basis:100%}}
 /* Fichas por curso: estas dos imágenes van más altas, para que se vea bien el motivo */
@@ -151,6 +161,14 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
     <img class="dc-img" src="antes-de-la-flecha/banda-vaso-800.jpg" width="800" height="400" loading="lazy" decoding="async" alt="">
     <p class="dc-txt"><span class="dc-et">Novedad · Música del departamento</span><span class="dc-tit">Antes de la flecha · <span class="dc-g" lang="grc">Πρὶν βαλεῖν</span></span>El canto del arco de Odiseo, en una pieza breve para piano y cuerda inspirada en la <i>Odisea</i>. Llévatela gratis al móvil como tono de llamada, de notificación o de despertador.</p>
     <a class="dc-btn" href="antes-de-la-flecha/">🎵 Escúchala y descárgala</a>
+  </div>
+</aside>
+
+<aside class="mundo" id="homero" aria-label="El mundo de Homero">
+  <div class="wrap">
+    <a href="homero/" tabindex="-1" aria-hidden="true"><img class="mh-img" src="nostoi/banda-nave-800.jpg" width="800" height="400" loading="lazy" decoding="async" alt=""></a>
+    <p class="mh-txt"><span class="mh-et">Para leer, ver y estudiar</span><span class="mh-tit">El mundo de Homero · <span class="mh-g" lang="grc">Ὅμηρος</span></span>Homero y sus héroes, los regresos de Troya, el arte griego que los cuenta, conferencias, lecturas y materiales para 2.º de Bachillerato: todo en un solo sitio.</p>
+    <a class="mh-btn" href="homero/">Entra en el mundo de Homero</a>
   </div>
 </aside>
 
