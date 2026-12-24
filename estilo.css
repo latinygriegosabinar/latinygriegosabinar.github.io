@@ -776,6 +776,7 @@ header.top nav .nv-sep{width:1px;height:22px;background:rgba(201,146,58,.45);fle
   header.top nav a.nv-pill{order:0}
   header.top nav{gap:6px 18px}
 }
+@media (min-width:861px) and (max-width:1000px){header.top nav{gap:6px 10px}}
 /* Imágenes de adorno repartidas por la portada (3 dic 2026) */
 .friso{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--negro);border-top:3px solid var(--ocre);border-bottom:3px solid var(--ocre)}
 .fr,.fa{margin:0;position:relative;overflow:hidden;background:#111;line-height:0}
