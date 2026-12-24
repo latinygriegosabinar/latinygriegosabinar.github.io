@@ -863,3 +863,9 @@ footer .pie-nav li{break-inside:avoid}
 .pau-directo a{display:block;padding:10px 0;font-weight:500;text-decoration:none}
 .pau-directo a:hover{text-decoration:underline}
 .pau-directo a::after{content:" →";color:var(--ocre)}
+/* Al abrir un enlace directo a un apartado, la cabecera fija no tapa el título */
+main[id],main section[id]{scroll-margin-top:190px!important}
+main :not(section)[id]{scroll-margin-top:206px!important}
+@media (max-width:860px){main[id],main section[id]{scroll-margin-top:140px!important}main :not(section)[id]{scroll-margin-top:156px!important}}
+@media (max-width:359px){main[id],main section[id]{scroll-margin-top:162px!important}main :not(section)[id]{scroll-margin-top:178px!important}}
+@media (max-width:329px){main[id],main section[id]{scroll-margin-top:192px!important}main :not(section)[id]{scroll-margin-top:208px!important}}
