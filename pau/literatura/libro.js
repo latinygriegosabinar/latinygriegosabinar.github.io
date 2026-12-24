@@ -61,6 +61,17 @@
     reglas.push('.libro h2[tabindex="-1"]:focus{outline:none}');
     css.textContent=reglas.join('');document.head.appendChild(css);
   })();
+  /* 8. Tablas más anchas que la pantalla: se pueden desplazar también con el teclado */
+  (function(){
+    function mide(){
+      [].forEach.call(libro.querySelectorAll('table'),function(t){
+        if(t.scrollWidth>t.clientWidth+1&&getComputedStyle(t).overflowX==='auto')t.tabIndex=0;
+        else t.removeAttribute('tabindex');
+      });
+    }
+    if('ResizeObserver' in window)new ResizeObserver(mide).observe(libro);
+    mide();
+  })();
   var arts=[].slice.call(libro.querySelectorAll(':scope > article')); if(arts.length<2) return;
   var indice=document.getElementById('indice');
   var n=arts.length, actual=-1;

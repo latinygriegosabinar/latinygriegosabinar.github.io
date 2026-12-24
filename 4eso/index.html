@@ -64,6 +64,7 @@
       <li><a href="#video">Mira el vídeo (48 s)</a></li>
       <li><a href="#latin">Estoy en 3.º: elegir Latín</a></li>
       <li><a href="#clase">Cómo es la materia</a></li>
+      <li><a href="#juego">Juega: ¿cuánto latín sabes?</a></li>
       <li><a href="#cultura-clasica">Estoy en 2.º: Cultura Clásica</a></li>
       <li><a href="#preguntas">Preguntas frecuentes</a></li>
       <li><a href="../familias/">Para las familias</a></li>
@@ -120,8 +121,8 @@
           <div><h4 aria-level="3">Por qué te conviene</h4><ul><li>Te ayuda en Lengua, en inglés y en cualquier materia: entenderás mejor las palabras difíciles.</li><li>Es compatible con cualquier Bachillerato, también con el de Ciencias.</li><li>Si después eliges Humanidades, llegarás a 1.º con ventaja.</li></ul></div>
           <div class="pc-hacer"><h4 aria-level="3">Qué tienes que hacer</h4><p><b>Márcalo</b> cuando el instituto te pregunte, antes de acabar 3.º, qué materias quieres cursar en 4.º. Si tienes dudas, pregunta a tu tutor o tutora, a Orientación o a nosotros.</p></div>
         </div>
-        <p class="pc-despues"><span>Y después:</span> Bachillerato de Humanidades, con Latín I y Griego I</p>
-        <div class="pc-botones"><a class="btn btn-rojo" href="../aprende/#undia">Un día en clase de Latín</a><a class="btn btn-borde" href="../aprende/#juego">Juega con las palabras</a><a class="btn btn-borde" href="/descargas/alumnado-2-he-acabado-3-eso.pdf" target="_blank" rel="noopener">Ficha (PDF)<span class="vh"> (se abre en una pestaña nueva)</span></a></div>
+        <p class="pc-despues"><span>Y después:</span> Bachillerato de Humanidades, con Latín I y <a href="../griego/">Griego I</a></p>
+        <div class="pc-botones"><a class="btn btn-rojo" href="../aprende/#undia">Un día en clase de Latín</a><a class="btn btn-borde" href="#juego">Juega: ¿cuánto latín sabes?</a><a class="btn btn-borde" href="/descargas/alumnado-2-he-acabado-3-eso.pdf" target="_blank" rel="noopener">Ficha (PDF)<span class="vh"> (se abre en una pestaña nueva)</span></a></div>
       </article>
     </div>
   </div>
@@ -151,6 +152,65 @@
     </div>
   </div>
 </section>
+
+<section id="juego" class="juego" style="padding-top:56px">
+  <div class="wrap">
+    <div class="caja">
+      <p class="eyebrow">Un juego de un minuto</p>
+      <h2>¿Sabes más latín del que crees?</h2>
+      <div id="l4-zona">
+        <p class="cont" id="l4-cont"></p>
+        <p class="preg" id="l4-preg">¿Qué palabra española viene de esta palabra latina?</p>
+        <p class="pal" id="l4-pal" lang="la"></p>
+        <p class="preg" id="l4-tr" style="margin-bottom:16px"></p>
+        <div class="ops" id="l4-ops"></div>
+        <p class="exp" id="l4-exp" aria-live="polite"></p>
+        <button type="button" class="sig" id="l4-sig" hidden>Siguiente palabra →</button>
+      </div>
+      <noscript><p>Este juego necesita JavaScript.</p></noscript>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+var P=[
+["luna","luna","lunes",["lujo","lucha"],"El lunes era en Roma <i lang=\"la\">dies Lunae</i>, \"el día de la Luna\"."],
+["equus","caballo","equitación",["equipo","equilibrio"],"Equitación, ecuestre y equino vienen de <i lang=\"la\">equus</i>. Yegua viene del femenino, <i lang=\"la\">equa</i>."],
+["liber","libro","librería",["libertad","libélula"],"De <i lang=\"la\">liber, libri</i> vienen libro, librería y libreta. Libertad viene de otra palabra que se escribe igual: <i lang=\"la\">liber</i>, \"libre\"."],
+["digitus","dedo","digital",["digno","dinero"],"Dedo y digital vienen de <i lang=\"la\">digitus</i>. Los números se contaban con los dedos: por eso las cifras se llaman dígitos."],
+["canis","perro","canino",["canal","canción"],"Los colmillos se llaman caninos porque recuerdan a los del perro."],
+["stella","estrella","constelación",["estatua","estilo"],"Una constelación es un grupo de estrellas: <i lang=\"la\">cum</i>, \"con\", y <i lang=\"la\">stella</i>."],
+["aqua","agua","acuario",["aguja","acusar"],"Agua, acuario, acuático y acueducto vienen de <i lang=\"la\">aqua</i>."],
+["video","veo","evidente",["vidrio","vida"],"Evidente es lo que se ve con claridad. Y vídeo es la misma palabra latina: <i lang=\"la\">video</i>, \"veo\"."]
+];
+function id(x){return document.getElementById('l4-'+x)}
+function mezcla(a){for(var k=a.length-1;k>0;k--){var j=Math.floor(Math.random()*(k+1)),t=a[k];a[k]=a[j];a[j]=t}return a}
+var i=0,ac=0,q;
+function empieza(){i=0;ac=0;id('preg').hidden=false;id('pal').lang='la';mezcla(P);pinta()}
+function pinta(){
+  q=P[i];id('cont').textContent='Palabra '+(i+1)+' de '+P.length;
+  id('pal').textContent=q[0];id('tr').textContent='Significa "'+q[1]+'".';id('exp').textContent='';id('sig').hidden=true;id('ops').innerHTML='';
+  mezcla([q[2]].concat(q[3])).forEach(function(o){
+    var b=document.createElement('button');b.type='button';b.textContent=o;
+    b.onclick=function(){elige(b)};id('ops').appendChild(b)});
+}
+function elige(b){
+  var ok=b.textContent===q[2];if(ok)ac++;else b.className='mal';
+  [].forEach.call(id('ops').children,function(x){x.disabled=true;if(x.textContent===q[2])x.className='bien'});
+  id('exp').innerHTML=(ok?'<b>¡Bien!</b> ':'<b>Era "'+q[2]+'".</b> ')+q[4];
+  id('sig').textContent=i<P.length-1?'Siguiente palabra →':'Ver resultado →';id('sig').hidden=false;id('sig').focus();
+}
+id('sig').onclick=function(){
+  if(i<P.length-1){i++;pinta();id('ops').firstChild.focus();return}
+  if(i===P.length){empieza();id('ops').firstChild.focus();return}
+  i=P.length;id('preg').hidden=true;id('pal').lang='es';id('cont').textContent='Resultado';id('pal').textContent=ac+' de '+P.length;id('ops').innerHTML='';
+  id('tr').textContent=ac>5?'Ya sabes más latín del que creías.':'En Latín de 4.º, estas palabras las verás enseguida.';
+  id('exp').innerHTML='¿Te ha gustado? Marca <b>Latín</b> cuando el instituto te pregunte qué quieres cursar en 4.º.';
+  id('sig').textContent='Jugar otra vez';
+};
+empieza();
+})();
+</script>
 
 <section class="elige pag-curso">
   <div class="wrap">
@@ -183,7 +243,7 @@
       <details><summary>¿Sirve el latín si voy a estudiar Ciencias o Medicina?</summary><div class="resp"><p>Sí. El griego es la lengua de la Medicina: cardiología, anestesia, diagnóstico, hemorragia, pediatría… Quien lo conoce entiende los términos en lugar de memorizarlos. Para entrar en los grados de Ciencias de la Salud ponderan las materias científicas, así que tu camino es el Bachillerato de Ciencias, y el Latín de 4.º de ESO es compatible con él: es la mejor forma de llevarte esa ventaja. Además, traducir entrena lo que piden todas las carreras: comprender, analizar y expresarse con precisión.</p></div></details>
       <details><summary>¿Por qué es tan importante marcar Latín y Griego cuando me pregunten?</summary><div class="resp"><p>Porque las materias se imparten cuando hay alumnado que las pide. Si te interesan, márcalas cuando el instituto pregunte por las materias del curso siguiente. Tienes todas las fechas en el <a href="/descargas/calendario-de-matricula.pdf" target="_blank" rel="noopener">calendario de matrícula (PDF)<span class="vh"> (se abre en una pestaña nueva)</span></a>.</p></div></details>
       <details><summary>¿Tengo que haber estudiado Latín en 4.º de ESO para hacer el Bachillerato de Humanidades?</summary><div class="resp"><p>No. En 1.º de Bachillerato, Latín I y <a href="../griego/">Griego I</a> empiezan desde cero. Y el alfabeto griego no es un obstáculo: <a href="../aprende/#alfabeto">mira cómo se aprende en cuatro minutos</a>. Si has cursado Latín en 4.º, llegas con ventaja, pero no es imprescindible.</p></div></details>
-      <details><summary>¿Dónde puedo preguntar?</summary><div class="resp"><p>En el Departamento de Orientación, en el Departamento de Latín y Griego o llamando al instituto al <a href="tel:+34950156783">950 156 783</a>. Te atenderemos encantados.</p></div></details>
+      <details><summary>¿Dónde puedo preguntar?</summary><div class="resp"><p>En el Departamento de Orientación, en el Departamento de Latín y Griego (<a href="mailto:marcelolorente@correo.ies-sabinar.com?cc=almudenarodriguez@correo.ies-sabinar.com&amp;subject=Pregunta%20sobre%20Lat%C3%ADn%20de%204.%C2%BA">escríbenos</a>) o llamando al instituto al <a href="tel:+34950156783">950 156 783</a>. Te atenderemos encantados.</p></div></details>
     </div>
   </div>
 </section>
@@ -191,6 +251,7 @@
 <section class="pasarela" aria-label="Sigue por aquí" style="padding-top:8px">
   <div class="wrap">
     <a class="pas p-rojo" href="../aprende/"><p class="eyebrow" style="color:#F0C98A">Aprende y juega</p><h3>Prueba cuánto latín y griego sabes ya</h3><p>Un día en clase, la palabra de la semana, dos juegos y todas las fichas y recursos del departamento.</p><span class="ir">Entrar en Aprende y juega →</span></a>
+    <a class="pas p-negro" href="../griego/"><p class="eyebrow" style="color:var(--ocre)">En 1.º de Bachillerato</p><h3>Y también Griego</h3><p>Se empieza desde cero y el alfabeto se aprende enseguida. Mira por qué merece la pena y prueba el juego.</p><span class="ir">¿Por qué estudiar Griego? →</span></a>
     <a class="pas p-negro" href="../bachillerato/"><p class="eyebrow" style="color:var(--ocre)">Y después de 4.º</p><h3>Bachillerato de Humanidades</h3><p>Latín y Griego en los dos cursos: qué se estudia, qué puedes estudiar después y cuánto suben tu nota de admisión.</p><span class="ir">Ver el Bachillerato de Humanidades →</span></a>
   </div>
 </section>
