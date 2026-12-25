@@ -1,7 +1,7 @@
 /* Buscador por construcción gramatical.
    Un banco: {lang, autor, materia, nex, nsint,
               grupos: [{t, c: [{id, n, p, ex, si, frs: [[fragmento, dónde]], nota}]}],
-              textos: [{ancla, titulo, pasaje, nivel, nuevo (sin ejercicios), c: {id: [fragmentos]}}]}
+              textos: [{ancla, titulo, pasaje, nivel, c: {id: [fragmentos]}}]}
    ex: en cuántos textos de examen ha salido. si: en cuántos entraba en la pregunta de sintaxis. */
 function montaBuscador(caja, banco, tabla) {
   var NIVELES = [[0, 'Todos'], [1, 'Básico'], [2, 'Intermedio'], [3, 'Alto']];
@@ -66,9 +66,7 @@ function montaBuscador(caja, banco, tabla) {
       var li = nodo('li'), a = nodo('a', t.titulo);
       a.href = '#' + t.ancla;
       li.appendChild(a);
-      var datos = nodo('small', t.pasaje + ' · nivel ' + NIVELES[t.nivel][1].toLowerCase());
-      if (t.nuevo) { datos.appendChild(document.createTextNode(' ')); datos.appendChild(nodo('span', 'Sin ejercicios', 'bn-eti')); }
-      li.appendChild(datos);
+      li.appendChild(nodo('small', t.pasaje + ' · nivel ' + NIVELES[t.nivel][1].toLowerCase()));
       t.c[estado.c].forEach(function (f) { li.appendChild(nodo('span', f, 'bc-frag', banco.lang)); });
       lista.appendChild(li);
     });
