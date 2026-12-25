@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buscar en la web de Latín y Griego · IES Sabinar</title>
+<meta name="description" content="Buscador de la web de Latín y Griego del IES Sabinar: materias, matrícula, textos de la PAU, mitología, arte y documentos para descargar.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://latinygriegosabinar.github.io/buscar/">
+<meta name="theme-color" content="#1B1714">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo.css?v=20261205">
+<style>
+.bus-cab{padding:36px 0 34px}
+.bus-cab h1{font-size:clamp(34px,5vw,52px)}
+.bus-form{margin:18px 0 0;max-width:760px}
+.bus-form label{display:block;font-size:18px;margin:0 0 8px;color:#E3D6C1}
+.bus-fila{display:flex;gap:10px}
+.bus-fila input{flex:1 1 0;min-width:0;min-height:52px;padding:8px 16px;border:2px solid var(--ocre);border-radius:6px;background:#fff;color:var(--tinta);font-family:var(--sans);font-size:19px}
+.bus-fila button{min-height:52px;padding:8px 22px;border:0;border-radius:6px;background:var(--ocre);color:var(--negro);font-family:var(--sans);font-size:18px;font-weight:600;cursor:pointer}
+.bus-fila button:hover{background:#E0AA52}
+.bus-fila input:focus-visible,.bus-fila button:focus-visible{outline:3px solid #FFF8EC;outline-offset:3px}
+.bus-priv{font-size:15.5px;color:#D8C9B2;margin:10px 0 0}
+.bus{padding:26px 0 60px}
+.bus .wrap>*{max-width:820px}
+.bus [hidden]{display:none!important}
+#bus-mas{border:0;min-height:48px;font-family:var(--sans);font-size:17px;cursor:pointer;margin-top:8px}
+.bus h2{font-size:28px;margin:0 0 10px}
+.bus-chips{list-style:none;margin:0 0 26px;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.bus-chips button,.bus-ot button{min-height:44px;padding:8px 16px;border:1.5px solid var(--ocre);border-radius:22px;background:#fff;color:var(--tinta);font-family:var(--sans);font-size:16px;cursor:pointer}
+.bus-chips button:hover,.bus-ot button:hover{background:var(--marfil-2)}
+.bus fieldset{border:0;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.bus-f{position:relative;display:inline-flex}
+.bus-f input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.bus-f span{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 14px;border:1.5px solid var(--ocre);border-radius:22px;background:#fff;font-size:16px}
+.bus-f b{font-weight:600;font-size:14.5px}
+.bus-f input:checked+span{background:var(--rojo);border-color:var(--rojo);color:#FFF8EC}
+.bus-f input:disabled+span{background:transparent;border-color:#CDBB9C;color:#6B5D4F}
+.bus-f input:disabled{cursor:default}
+.bus-f input:focus-visible+span,#bus-estado:focus-visible,.bus-chips button:focus-visible,.bus-ot button:focus-visible{outline:3px solid var(--rojo);outline-offset:3px}
+#bus-estado{font-size:17px;margin:0 0 6px;min-height:1.6em;overflow-wrap:anywhere}
+#bus-lista{list-style:none;margin:0;padding:0}
+.bus-r{padding:20px 0;border-top:1px solid rgba(122,81,15,.35)}
+.bus-r h2{font-size:26px;line-height:1.2;margin:0 0 4px}
+.bus-r h2 a{color:var(--rojo-osc);text-decoration:none}
+.bus-r h2 a:hover{text-decoration:underline}
+.bus-r p{margin:0}
+.bus-z{font-size:15px;color:#6B470D;font-weight:500}
+.bus-r .bus-t{font-size:17px;line-height:1.55;margin:6px 0 0;overflow-wrap:anywhere}
+.bus-r mark{background:#F5DDA6;color:inherit;padding:0 1px}
+.bus-ap{list-style:none;margin:8px 0 0;padding:0}
+.bus-ap li{margin:0}
+.bus-ap a{display:inline-block;padding:5px 0;font-size:16.5px;line-height:1.4}
+.bus-ap a::before{content:"→ " / "";text-decoration:none}
+.bus-ot button{border-radius:6px;background:var(--marfil-2);font-size:17px}
+.bus a,.bus button,.bus input,.bus-fila button{scroll-margin:206px 0 24px} /* al volver con el teclado, la cabecera fija no tapa el foco */
+@media (max-width:860px){.bus a,.bus button,.bus input,.bus-fila button{scroll-margin-top:156px}}
+@media (max-width:359px){.bus a,.bus button,.bus input,.bus-fila button{scroll-margin-top:208px}}
+@media (max-width:420px){.bus-fila button{padding:8px 16px}.bus-cab{padding:24px 0 26px}.bus-f span{padding:6px 11px;font-size:15.5px}}
+</style>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="marca" href="../"><span class="marca-logo"><picture><source type="image/webp" srcset="../mochuelo-romano-240.webp"><img src="../mochuelo-romano-240.png" width="186" height="240" alt=""></picture></span><span class="marca-txt"><b>Latín y Griego</b><span>IES Sabinar · Roquetas de Mar</span></span></a>
+    <nav aria-label="Secciones">
+      <a href="../familias/" class="nv-pill nv-fam"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.5" cy="6.5" r="3"/><circle cx="16.5" cy="7.5" r="2.5"/><path d="M2.5 20c0-4 2.7-7 6-7s6 3 6 7z"/><path d="M13.5 20c.3-3 1.5-5.5 3-5.5s4.2 2 4.7 5.5z"/></svg>Información para familias</a>
+      <a href="../#alumnos" class="nv-pill nv-alu">Información para alumnos</a>
+      <span class="nv-sep" aria-hidden="true"></span>
+      <a href="../4eso/">Latín 4.º ESO</a>
+      <a href="../griego/">Griego</a>
+      <a href="../bachillerato/">Bachillerato</a>
+      <a href="../adultos/">Adultos</a>
+      <a href="../aprende/">Aprende y juega</a>
+      <a href="../galeria/">Arte antiguo</a>
+      <a href="../noticias/">Noticias</a>
+      <a href="../programaciones/">Programaciones</a>
+      <a href="../pau/" class="nv-pill nv-pau">PAU</a>
+      <a href="../#contacto" class="nv-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zm2 2v.5l7 4.5 7-4.5V7zm14 2.9-7 4.5-7-4.5V17h14z"/></svg>Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="cab-pag bus-cab">
+  <div class="wrap">
+    <h1>Buscar en la web</h1>
+    <noscript><p class="intro">El buscador necesita JavaScript, que está desactivado en este navegador. Se puede llegar a todo desde el menú y desde los enlaces del pie.</p></noscript>
+    <form id="bus-form" class="bus-form" role="search" action="./" hidden>
+      <label for="bus-q">Una materia, un autor, un mito, un trámite…</label>
+      <div class="bus-fila">
+        <input id="bus-q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="120" aria-describedby="bus-priv">
+        <button type="submit">Buscar</button>
+      </div>
+      <p class="bus-priv" id="bus-priv">La búsqueda se hace en este dispositivo: lo que se escribe no se envía ni se guarda en ningún servidor.</p>
+    </form>
+  </div>
+</section>
+
+<section class="bus">
+  <div class="wrap">
+    <fieldset id="bus-filtros" hidden>
+      <legend class="vh">Qué resultados ver</legend>
+      <label class="bus-f"><input type="radio" name="bus-tipo" value="todo" checked><span>Todo <b></b></span></label>
+      <label class="bus-f"><input type="radio" name="bus-tipo" value="estudiar"><span>Estudiar aquí <b></b></span></label>
+      <label class="bus-f"><input type="radio" name="bus-tipo" value="pau"><span>PAU <b></b></span></label>
+      <label class="bus-f"><input type="radio" name="bus-tipo" value="cultura"><span>Mitos, arte y juegos <b></b></span></label>
+      <label class="bus-f"><input type="radio" name="bus-tipo" value="docs"><span>Documentos <b></b></span></label>
+    </fieldset>
+    <p id="bus-estado" role="status" tabindex="-1"></p>
+    <p id="bus-parecida" class="bus-ot" hidden>¿Es esto lo que buscas? <button type="button" data-q></button></p>
+    <ul id="bus-lista" role="list"></ul>
+    <button type="button" id="bus-mas" class="btn btn-ocre" hidden>Ver más resultados</button>
+
+    <div id="bus-nada" hidden>
+      <p>Prueba con menos palabras o con otra parecida. También se puede entrar por la <a href="../familias/">información para familias</a>, la <a href="../#alumnos">información para alumnos</a> o la <a href="../pau/">preparación de la PAU</a>, o <a href="../#contacto">preguntar al centro</a>.</p>
+    </div>
+
+    <div id="bus-inicio" hidden>
+      <h2>Para elegir materias</h2>
+      <ul class="bus-chips" role="list">
+          <li><button type="button" data-q="matrícula">Matrícula</button></li>
+          <li><button type="button" data-q="ponderaciones">Ponderaciones</button></li>
+          <li><button type="button" data-q="empezar griego">Empezar Griego</button></li>
+          <li><button type="button" data-q="personas adultas">Personas adultas</button></li>
+      </ul>
+      <h2>Para la PAU</h2>
+      <ul class="bus-chips" role="list">
+          <li><button type="button" data-q="exámenes PAU">Exámenes</button></li>
+          <li><button type="button" data-q="Catulo">Catulo</button></li>
+          <li><button type="button" data-q="Eneida">Eneida</button></li>
+          <li><button type="button" data-q="ablativo absoluto">Ablativo absoluto</button></li>
+          <li><button type="button" data-q="étimos griegos">Étimos griegos</button></li>
+      </ul>
+      <h2>Por curiosidad</h2>
+      <ul class="bus-chips" role="list">
+          <li><button type="button" data-q="Medusa">Medusa</button></li>
+          <li><button type="button" data-q="Troya">Troya</button></li>
+          <li><button type="button" data-q="Turaniana">Turaniana</button></li>
+          <li><button type="button" data-q="Odisea cine">La Odisea en el cine</button></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>IES Sabinar</b><p>C/ Pío Baroja, 1 · 04740 Roquetas de Mar (Almería) · <a href="https://www.google.com/maps/search/?api=1&amp;query=IES+Sabinar+Roquetas+de+Mar" target="_blank" rel="noopener">Ver en el mapa<span class="vh"> (se abre en una pestaña nueva)</span></a><br><a href="https://www.ies-sabinar.com/" target="_blank" rel="noopener">www.ies-sabinar.com<span class="vh"> (se abre en una pestaña nueva)</span></a></p></div>
+    <div class="pie-nav"><b>En esta web</b><ul><li><a href="../familias/">Información para familias</a></li><li><a href="../#alumnos">Información para alumnos</a></li><li><a href="../4eso/">Latín en 4.º de ESO</a></li><li><a href="../bachillerato/">Bachillerato de Humanidades</a></li><li><a href="../adultos/">Bachillerato para personas adultas</a></li><li><a href="../pau/">Preparar la PAU</a></li><li><a href="../pau/literatura/">Literatura de 2.º de Bachillerato</a></li><li><a href="../aprende/">Aprende y juega</a></li><li><a href="../galeria/">Arte de Grecia y Roma</a></li><li><a href="../etimologia/">Etimología latina</a></li><li><a href="../noticias/">Noticias</a></li><li><a href="../programaciones/">Programaciones</a></li><li><a href="../profesorado/">Para el profesorado</a></li><li><a href="https://www.ies-sabinar.com/recursos/10/latin-y-griego" target="_blank" rel="noopener">Biblioteca de recursos del centro<span class="vh"> (se abre en una pestaña nueva)</span></a></li></ul></div>
+    <div><b>Contacto</b><p>Teléfono: <a href="tel:+34950156783">950 156 783</a><br><a href="mailto:tic@correo.ies-sabinar.com">tic@correo.ies-sabinar.com</a></p></div>
+    <p class="legal">Web del Departamento de Latín y Griego del IES Sabinar. No usa cookies: solo recoge estadísticas de visitas anónimas (GoatCounter). Actualizada en diciembre de 2026.</p>
+    <p class="hecho">Hecho <i lang="la">gratis et amore</i> en Roquetas de Mar</p>
+  </div>
+</footer>
+
+<script src="../anim.js?v=20261205" defer></script>
+<script src="buscar.js" defer></script>
+<script data-goatcounter="https://latinygriegosabinar.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
