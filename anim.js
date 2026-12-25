@@ -21,6 +21,23 @@
   });
 })();
 
+/* Acceso al buscador en la cabecera de todas las páginas. En el móvil, con el menú cerrado, queda solo la lupa. */
+(function(){
+  var g=document.currentScript, nav=document.querySelector('header.top nav'); if(!g||!nav) return;
+  var a=document.createElement('a');
+  a.href=new URL('buscar/',g.src).href; a.className='nv-pill nv-bus';
+  if(a.pathname===location.pathname) a.setAttribute('aria-current','page');
+  a.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3a7 7 0 1 0 4.2 12.6l5.1 5.1 1.4-1.4-5.1-5.1A7 7 0 0 0 10 3zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"/></svg><span>Buscar</span>';
+  nav.insertBefore(a,nav.querySelector('.nv-sep'));
+  var css=document.createElement('style'), c='header.top.js-menu:not(.abierto) nav>a.nv-bus';
+  css.textContent='@media (max-width:860px){'+
+    c+'{display:inline-flex;flex:none;align-self:center;width:44px;height:44px;padding:0;margin:0;border-radius:50%}'+
+    c+' svg{width:20px;height:20px}'+
+    c+' span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}'+
+    '@media (max-width:389px){header.top.js-menu:not(.abierto) nav>a.nv-fam svg{display:none}header.top.js-menu:not(.abierto) nav>a.nv-fam,header.top.js-menu:not(.abierto) nav>a.nv-alu{padding:7px 6px}}';
+  document.head.appendChild(css);
+})();
+
 /* Aparición suave al bajar por la página. Se desactiva si el usuario prefiere reducir el movimiento. */
 (function(){
   if(!('IntersectionObserver' in window)) return;
