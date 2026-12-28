@@ -25,7 +25,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HighSchool","name":"IES Sabinar","url":"https://www.ies-sabinar.com/","telephone":"+34950156783","address":{"@type":"PostalAddress","streetAddress":"C/ Pío Baroja, 1","postalCode":"04740","addressLocality":"Roquetas de Mar","addressRegion":"Almería","addressCountry":"ES"},"department":{"@type":"EducationalOrganization","name":"Departamento de Latín y Griego del IES Sabinar","url":"https://latinygriegosabinar.github.io/","description":"Latín en 4.º de ESO, Bachillerato de Humanidades (Latín y Griego) y Bachillerato semipresencial para personas adultas."}}</script>
 <link rel="preload" href="fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilo.css?v=20261205">
+<link rel="stylesheet" href="estilo.css?v=20261229">
 <style>
 /* Aviso con la próxima fecha importante */
 .aviso-f{background:#FBF4E6;color:#2A211B;padding:18px 0;border-top:3px double var(--ocre);border-bottom:3px double var(--ocre)}
@@ -52,21 +52,33 @@
 .destaca .dc-btn{display:inline-block;background:var(--ocre);color:#182C4A;text-decoration:none;font-weight:600;padding:10px 20px;border-radius:999px;font-size:15.5px;white-space:nowrap}
 .destaca .dc-btn:hover{background:#E0AE57;color:#182C4A}
 .destaca a:focus-visible{outline:3px solid #FFF8EC;outline-offset:2px}
-.mundo{background:#FBF4E6;border-bottom:1px solid var(--marfil-2);padding:26px 0}
-.mundo .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px}
-.mundo .mh-img{width:280px;height:auto;border:1px solid var(--ocre);display:block}
-.mundo .mh-txt{flex:1 1 380px;margin:0;font-size:17px;line-height:1.5;color:#3a3028}
-.mundo .mh-et{display:block;font-family:var(--sc);letter-spacing:.14em;color:var(--ocre-osc);font-size:16px}
-.mundo .mh-tit{display:block;font-family:var(--serif);font-weight:600;font-size:32px;line-height:1.15;color:var(--rojo-osc);margin:2px 0 6px}
-.mundo .mh-g{color:var(--ocre-osc);font-weight:400}
-.mundo .mh-btn{display:inline-block;background:var(--rojo);color:#FFF8EC;text-decoration:none;font-weight:600;padding:11px 22px;border-radius:999px;font-size:16px;white-space:nowrap}
-.mundo .mh-btn:hover{background:var(--rojo-osc);color:#FFF8EC}
-@media (max-width:620px){.mundo .mh-img{width:100%}.mundo .mh-tit{font-size:27px}.mundo .mh-txt{font-size:16px;flex-basis:100%}}
+/* Clásicos del futuro: tres tarjetas de la biblioteca digital */
+.clasicos{background:#F7EFDF;padding:27px 0 22px;border-bottom:3px double var(--ocre)}
+.cl-cab{display:flex;align-items:center;gap:18px;margin-bottom:17px}
+.cl-cab::after{content:"";flex:1;height:1px;background:#CDA366}
+.cl-cab h2{font-size:38px;font-weight:700;line-height:1.1;color:var(--rojo)}
+.cl-cab p,.cl-et{font-weight:600;font-size:12px;letter-spacing:.11em;text-transform:uppercase;color:#774823;line-height:1.35}
+.cl-tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cl-tj{display:flex;align-items:center;gap:16px;padding:18px 14px;background:#FFFAF0;border:1px solid #DAC5A3;color:var(--negro);text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.cl-tj:hover{color:var(--negro);border-color:var(--rojo);box-shadow:0 3px 12px rgba(85,17,17,.1)}
+.cl-tj:hover .cl-ir{text-decoration:underline;text-underline-offset:3px}
+.cl-tj img{flex:none;width:29%;max-width:104px;height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #FFFAF0,0 0 0 3px #BE934E}
+.cl-tj>div{min-width:0}
+.cl-tj h3{font-size:25px;font-weight:700;line-height:1.05;margin:6px 0}
+.cl-tj p:not(.cl-et){font-size:15px;line-height:1.4;margin:0 0 7px}
+.cl-ir{display:inline-block;line-height:1.35;font-weight:600;font-size:15px;color:var(--rojo)}
+.cl-cred{margin-top:13px;font-size:12.5px;line-height:1.45;color:#5A4A35}
+.cl-cred a{color:inherit}
+@media (max-width:1040px) and (min-width:861px){.cl-tj{flex-direction:column;align-items:flex-start}.cl-tj img{width:84px}}
+@media (max-width:860px){.cl-tres{grid-template-columns:1fr}.cl-cab h2{font-size:30px}.cl-tj img{width:92px}}
+@media (max-width:480px){.cl-cab{flex-wrap:wrap;gap:2px 14px}.cl-cab p{order:3;flex-basis:100%}}
+@media (max-width:359px){.cl-tj{gap:12px;padding:16px 10px}.cl-tj img{width:72px}.cl-et{letter-spacing:.05em}}
 .destaca .wrap+.wrap{margin-top:18px;padding-top:18px;border-top:1px solid rgba(201,146,58,.55)}
 @media (max-width:620px){.destaca .dc-img{width:100%}.destaca .dc-tit{font-size:26px}.destaca .dc-txt{font-size:16px;flex-basis:100%}}
 /* Fichas por curso: estas dos imágenes van más altas, para que se vea bien el motivo */
 .pc-img.entera img{height:clamp(220px,32vw,400px)}
 </style>
+<noscript><style>.nv-flecha{display:none}</style></noscript>
 </head>
 <body>
 <script>
@@ -74,7 +86,7 @@
 </script>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 
-<header class="top">
+<header class="top con-bib">
   <div class="wrap">
     <a class="marca" href="#inicio"><span class="marca-logo"><picture><source type="image/webp" srcset="mochuelo-romano-240.webp"><img src="mochuelo-romano-240.png" width="186" height="240" alt=""></picture></span><span class="marca-txt"><b>Latín y Griego</b><span>IES Sabinar · Roquetas de Mar</span></span></a>
     <nav aria-label="Secciones">
@@ -86,6 +98,18 @@
       <a href="bachillerato/">Bachillerato</a>
       <a href="adultos/">Adultos</a>
       <a href="aprende/">Aprende y juega</a>
+      <div class="nv-bib">
+        <a class="nv-lit" href="pau/literatura/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20"/></svg>Literatura</a>
+        <button type="button" class="nv-flecha" aria-expanded="false" aria-controls="biblioteca-clasica" aria-label="Biblioteca clásica"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8 8 8-8"/></svg></button>
+        <div class="nv-lista" id="biblioteca-clasica" hidden><p class="nv-lista-t">Biblioteca clásica</p>
+          <ul>
+            <li><a href="pau/literatura/#griego">Literatura griega</a></li>
+            <li><a href="pau/literatura/#latin">Literatura latina</a></li>
+            <li><a href="pau/literatura/bestiario-de-esopo/">El monetario de Esopo</a></li>
+            <li><a href="homero/">El mundo de Homero</a></li>
+          </ul>
+        </div>
+      </div>
       <a href="galeria/">Arte antiguo</a>
       <a href="noticias/">Noticias</a>
       <a href="programaciones/">Programaciones</a>
@@ -152,6 +176,17 @@ else if(f<=710)a=['Ahora: matrícula abierta','<b>Del 1 al 10 de julio</b> es la
 else a=['Próxima fecha: 1 de septiembre','El <b>1 de septiembre</b> se abre el plazo extraordinario de matrícula del Bachillerato semipresencial para personas adultas, solo si quedan plazas.','adultos/','Bachillerato para adultos'];
 var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;function dias(Y,M,D){return Math.round((Date.UTC(Y,M-1,D)-hoy)/864e5)}if(f>=1101)c=[dias(y+1,3,1),'para pedir plaza'];else if(f<=229)c=[dias(y,3,1),'para pedir plaza'];else if(f<=331)c=[dias(y,3,31)+1,'para pedir plaza'];else if(f<=630)c=[dias(y,7,1),'para la matrícula'];else if(f<=710)c=[dias(y,7,10)+1,'para matricularte'];if(c&&c[0]>0){var e=document.getElementById('af-cd'),ul=(f>=301&&f<=331||f>=701&&f<=710)&&c[0]==1;document.getElementById('af-n').textContent=ul?'Hoy':c[0];document.getElementById('af-u').textContent=ul?'último día '+c[1]:(c[0]==1?'día ':'días ')+c[1];e.setAttribute('aria-label',e.textContent);e.hidden=false}document.getElementById('af-et').textContent=a[0];document.getElementById('af-txt').innerHTML=a[1];var b=document.getElementById('af-btn');b.href=a[2];b.textContent=a[3];})();
 </script>
+<section class="clasicos" id="clasicos-del-futuro" aria-labelledby="clasicos-t">
+  <div class="wrap">
+    <div class="cl-cab"><h2 id="clasicos-t">Clásicos del futuro</h2><p>Biblioteca digital</p></div>
+    <div class="cl-tres">
+      <a class="cl-tj" href="pau/literatura/"><img src="clasicos-literatura-240.jpg" width="240" height="240" loading="lazy" decoding="async" alt=""><div><p class="cl-et">Griego II · Latín II</p><h3>Literatura clásica</h3><p>Doce libros ilustrados con audio, lecturas y ejercicios.</p><span class="cl-ir">Explorar los libros <span aria-hidden="true">→</span></span></div></a>
+      <a class="cl-tj" id="homero" href="homero/"><img src="clasicos-homero-240.jpg" width="240" height="240" loading="lazy" decoding="async" alt=""><div><p class="cl-et">El viaje de Ulises</p><h3>El mundo de Homero</h3><p>Héroes, arte y relatos de los regresos de Troya.</p><span class="cl-ir">Seguir el viaje <span aria-hidden="true">→</span></span></div></a>
+      <a class="cl-tj" href="pau/literatura/bestiario-de-esopo/"><img src="clasicos-esopo-240.jpg" width="240" height="240" loading="lazy" decoding="async" alt=""><div><p class="cl-et">Bestiario interactivo</p><h3>El monetario de Esopo</h3><p>Dieciocho animales y 55&nbsp;fábulas dramatizadas.</p><span class="cl-ir">Escuchar las fábulas <span aria-hidden="true">→</span></span></div></a>
+    </div>
+    <p class="cl-cred cred">Imágenes, recortadas: maestro con una tablilla, copa de Duris, h. 480 a. C. (Berlín), foto de <a href="https://commons.wikimedia.org/wiki/File:Douris_Man_with_wax_tablet.jpg" target="_blank" rel="noopener">Pottery Fan<span class="vh"> (se abre en una pestaña nueva)</span></a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es" target="_blank" rel="noopener">CC BY-SA 3.0<span class="vh"> (se abre en una pestaña nueva)</span></a>, igual que el recorte. Odiseo ante las sirenas, estamnos ático, h. 480-470 a. C. (Museo Británico), foto de <a href="https://commons.wikimedia.org/wiki/File:Odysseus_Sirens_BM_E440_n2.jpg" target="_blank" rel="noopener">Jastrow<span class="vh"> (se abre en una pestaña nueva)</span></a>, dominio público. Moneda de la zorra: recreación artística actual, hecha con inteligencia artificial (ChatGPT), no es una pieza antigua, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-NC-SA<span class="vh"> (se abre en una pestaña nueva)</span></a>.</p>
+  </div>
+</section>
 <aside class="destaca" id="novedad" aria-label="Novedades">
   <div class="wrap">
     <a href="odisea-en-el-cine/" tabindex="-1" aria-hidden="true"><img class="dc-img" src="banda-cine-800.jpg" width="800" height="400" decoding="async" alt=""></a>
@@ -162,14 +197,6 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
     <img class="dc-img" src="antes-de-la-flecha/banda-vaso-800.jpg" width="800" height="400" loading="lazy" decoding="async" alt="">
     <p class="dc-txt"><span class="dc-et">Novedad · Música del departamento</span><span class="dc-tit">Antes de la flecha · <span class="dc-g" lang="grc">Πρὶν βαλεῖν</span></span>El canto del arco de Odiseo, en una pieza breve para piano y cuerda inspirada en la <i>Odisea</i>. Llévatela gratis al móvil como tono de llamada, de notificación o de despertador.</p>
     <a class="dc-btn" href="antes-de-la-flecha/">🎵 Escúchala y descárgala</a>
-  </div>
-</aside>
-
-<aside class="mundo" id="homero" aria-label="El mundo de Homero">
-  <div class="wrap">
-    <a href="homero/" tabindex="-1" aria-hidden="true"><img class="mh-img" src="nostoi/banda-nave-800.jpg" width="800" height="400" loading="lazy" decoding="async" alt=""></a>
-    <p class="mh-txt"><span class="mh-et">Para leer, ver y estudiar</span><span class="mh-tit">El mundo de Homero · <span class="mh-g" lang="grc">Ὅμηρος</span></span>Homero y sus héroes, los regresos de Troya, el arte griego que los cuenta, conferencias, lecturas y materiales para 2.º de Bachillerato: todo en un solo sitio.</p>
-    <a class="mh-btn" href="homero/">Entra en el mundo de Homero</a>
   </div>
 </aside>
 
@@ -456,7 +483,7 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
   </div>
 </footer>
 
-<script src="anim.js?v=20261205" defer></script>
+<script src="anim.js?v=20261229" defer></script>
 <script data-goatcounter="https://latinygriegosabinar.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

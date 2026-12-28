@@ -38,6 +38,40 @@
   document.head.appendChild(css);
 })();
 
+/* "Literatura" y su desplegable "Biblioteca clásica". La portada los lleva escritos en el HTML.
+   En las demás páginas los pone este guion si EN_TODA_LA_WEB es true, sin tocar cada documento.
+   Para añadir un apartado: una línea en LISTA y otra en el menú de index.html. */
+(function(){
+  var EN_TODA_LA_WEB=true;
+  var LISTA=[['pau/literatura/#griego','Literatura griega'],['pau/literatura/#latin','Literatura latina'],['pau/literatura/bestiario-de-esopo/','El monetario de Esopo'],['homero/','El mundo de Homero']];
+  var g=document.currentScript, cab=document.querySelector('header.top'), nav=cab&&cab.querySelector('nav'); if(!nav) return;
+  var bib=nav.querySelector('.nv-bib');
+  if(!bib){
+    if(!EN_TODA_LA_WEB||!g) return;
+    var antes=nav.querySelector('a[href$="galeria/"],a[href$="galeria/index.html"]')||[].filter.call(nav.children,function(x){return x.textContent.trim()==='Arte antiguo';})[0];
+    if(!antes) return;
+    var url=function(r){ return new URL(r,g.src).href; };
+    bib=document.createElement('div'); bib.className='nv-bib';
+    bib.innerHTML='<a class="nv-lit" href="'+url('pau/literatura/')+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20"/></svg>Literatura</a>'+
+      '<button type="button" class="nv-flecha" aria-expanded="false" aria-controls="biblioteca-clasica" aria-label="Biblioteca clásica"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8 8 8-8"/></svg></button>'+
+      '<div class="nv-lista" id="biblioteca-clasica" hidden><p class="nv-lista-t">Biblioteca clásica</p><ul>'+
+      LISTA.map(function(x){ return '<li><a href="'+url(x[0])+'">'+x[1]+'</a></li>'; }).join('')+'</ul></div>';
+    nav.insertBefore(bib,antes); cab.classList.add('con-bib');
+    [].forEach.call(bib.querySelectorAll('a'),function(a){ if(!a.hash&&a.pathname===location.pathname) a.setAttribute('aria-current','page'); });
+  }
+  var b=bib.querySelector('.nv-flecha'), l=bib.querySelector('.nv-lista');
+  function poner(si){ l.hidden=!si; b.setAttribute('aria-expanded',si?'true':'false'); cab.classList.toggle('bib-abierta',si); }
+  function escape(e){ if(e.key==='Escape'&&!l.hidden){ var dentro=bib.contains(document.activeElement); poner(false); if(dentro) b.focus(); return true; } }
+  b.addEventListener('click',function(){ poner(l.hidden); });
+  /* Escape cierra primero este desplegable y, si se repite, el menú del móvil */
+  bib.addEventListener('keydown',function(e){ if(escape(e)) e.stopPropagation(); });
+  document.addEventListener('keydown',escape);
+  document.addEventListener('click',function(e){ if(!bib.contains(e.target)||e.target.closest('.nv-lista a')) poner(false); });
+  bib.addEventListener('focusout',function(e){ if(e.relatedTarget&&!bib.contains(e.relatedTarget)) poner(false); });
+  function baja(){ cab.classList.toggle('baja',window.scrollY>160); }
+  window.addEventListener('scroll',baja,{passive:true}); baja();
+})();
+
 /* Aparición suave al bajar por la página. Se desactiva si el usuario prefiere reducir el movimiento. */
 (function(){
   if(!('IntersectionObserver' in window)) return;

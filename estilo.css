@@ -869,3 +869,59 @@ main :not(section)[id]{scroll-margin-top:206px!important}
 @media (max-width:860px){main[id],main section[id]{scroll-margin-top:140px!important}main :not(section)[id]{scroll-margin-top:156px!important}}
 @media (max-width:359px){main[id],main section[id]{scroll-margin-top:162px!important}main :not(section)[id]{scroll-margin-top:178px!important}}
 @media (max-width:329px){main[id],main section[id]{scroll-margin-top:192px!important}main :not(section)[id]{scroll-margin-top:208px!important}}
+
+/* ===== Literatura y "Biblioteca clásica" en la cabecera (dic 2026). Solo actúa en cabeceras con la clase con-bib ===== */
+.nv-bib{position:relative;display:flex;align-items:center;flex:none}
+header.top nav .nv-bib a.nv-lit{order:0;display:inline-flex;align-items:center;gap:7px;color:#F0C98A;font-weight:600}
+.nv-lit svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
+.nv-flecha{display:inline-flex;align-items:center;justify-content:center;width:28px;height:36px;padding:0;margin:0;background:none;border:0;border-radius:4px;color:#F0C98A;cursor:pointer}
+.nv-flecha svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s}
+.nv-flecha:hover{color:#FFF8EC}
+.nv-flecha[aria-expanded="true"] svg{transform:rotate(180deg)}
+header.top .nv-flecha:focus-visible{outline:3px solid #F0C98A;outline-offset:1px}
+.nv-lista{position:absolute;top:100%;left:0;z-index:40;min-width:250px;background:#231E19;border:1px solid var(--ocre);box-shadow:0 9px 22px rgba(0,0,0,.35);padding:14px 18px 8px}
+.nv-lista[hidden]{display:none}
+.nv-lista-t{font-family:var(--serif);font-size:23px;font-weight:600;line-height:1.1;color:#E7B864;margin:0 0 4px}
+.nv-lista ul{list-style:none;margin:0;padding:0}
+.nv-lista li+li{border-top:1px solid rgba(201,146,58,.28)}
+header.top nav .nv-lista a,header.top.js-menu nav .nv-lista a{display:block;font-size:15px;padding:11px 2px;border-bottom:0}
+header.top nav .nv-lista a:hover{text-decoration:underline;text-underline-offset:4px}
+@media (min-width:861px){
+  header.top.con-bib .wrap{position:relative;padding-top:10px;padding-bottom:8px}
+  header.top.con-bib .marca{position:absolute;left:24px;top:10px;z-index:1}
+  header.top.con-bib nav{width:100%;justify-content:space-between;gap:0 10px}
+  header.top.con-bib nav a.nv-pill{margin:10px 0 11px;padding:6px 11px}
+  header.top.con-bib nav a.nv-fam{margin-left:auto}
+  header.top.con-bib nav a:last-child{margin-right:0}
+  header.top.con-bib nav .nv-bib{order:2;border-bottom:1px solid var(--ocre)}
+  header.top.con-bib nav .nv-bib a.nv-lit{border-bottom:0}
+}
+/* Entre tableta y escritorio, los dos botones de información se parten en dos líneas y la cabecera sigue teniendo dos filas */
+@media (min-width:861px) and (max-width:1207px){
+  header.top.con-bib nav a.nv-fam,header.top.con-bib nav a.nv-alu{white-space:normal;width:148px;line-height:1.15;font-size:14px;text-align:center;justify-content:center;border-radius:14px;margin:8px 0 10px;padding:5px 9px}
+  header.top.con-bib nav a.nv-fam{margin-left:auto}
+}
+@media (min-width:861px) and (max-width:1040px){
+  header.top.con-bib nav{font-size:13.5px;gap:0 6px}
+  header.top.con-bib nav a{letter-spacing:0;padding-left:0;padding-right:0}
+  header.top.con-bib nav a.nv-fam svg,header.top.con-bib nav .nv-lit svg{display:none}
+  header.top.con-bib nav a.nv-fam,header.top.con-bib nav a.nv-alu{font-size:13px;width:122px}
+  header.top.con-bib nav .nv-flecha{width:24px}
+  header.top.con-bib .marca .marca-txt span{letter-spacing:.04em;font-size:14px}
+}
+@media (max-width:860px){
+  header.top.con-bib.js-menu:not(.abierto) nav{flex-wrap:wrap;gap:4px 8px;padding-bottom:0}
+  header.top.con-bib.js-menu:not(.abierto) nav>.nv-bib{display:flex;flex:0 0 100%;justify-content:center;border-bottom:1px solid rgba(201,146,58,.6)}
+  header.top.con-bib.js-menu:not(.abierto) nav .nv-lit{min-height:44px;padding:0 6px;font-size:16px;border-bottom:0}
+  header.top.con-bib.js-menu .nv-flecha{width:44px;height:44px}
+  header.top.con-bib.js-menu .nv-flecha svg{width:16px;height:16px}
+  header.top.con-bib.js-menu:not(.abierto) .nv-lista{right:0;max-height:calc(100vh - 210px);overflow-y:auto}
+  header.top.con-bib.js-menu:not(.abierto) .wrap{padding-bottom:0}
+  /* Al bajar por la página se recoge la fila de Literatura: la cabecera ocupa lo mismo que antes. Vuelve arriba del todo o al recibir el foco */
+  header.top.con-bib.js-menu.baja:not(.abierto):not(.bib-abierta):not(:focus-within){clip-path:inset(0 0 45px 0)}
+  /* Dentro del menú desplegado */
+  header.top.js-menu.abierto nav .nv-bib{flex-wrap:wrap;border-bottom:1px solid rgba(201,146,58,.22)}
+  header.top.js-menu.abierto nav .nv-bib a.nv-lit{flex:1 1 auto;border-bottom:0}
+  header.top.js-menu.abierto .nv-lista{position:static;flex:0 0 100%;box-shadow:none;margin-bottom:10px}
+}
+@media (prefers-reduced-motion:reduce){.nv-flecha svg{transition:none}}
