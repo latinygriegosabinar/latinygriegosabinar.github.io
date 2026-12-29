@@ -75,21 +75,27 @@
 @media (max-width:359px){.cl-tj{gap:12px;padding:16px 10px}.cl-tj img{width:72px}.cl-et{letter-spacing:.05em}}
 .destaca .wrap+.wrap{margin-top:18px;padding-top:18px;border-top:1px solid rgba(201,146,58,.55)}
 @media (max-width:620px){.destaca .dc-img{width:100%}.destaca .dc-tit{font-size:26px}.destaca .dc-txt{font-size:16px;flex-basis:100%}}
-/* Bloque "Ciencias y Humanidades": Fabiola Gianotti y Alessio Figalli */
+/* Bloque "Ciencias y Humanidades": Fabiola Gianotti, Alessio Figalli y Ashish George */
 .cyh{margin-top:44px}
-.cyh>h3{font-size:clamp(27px,3vw,34px);color:var(--rojo-osc);max-width:860px}
+.cyh>h3{font-size:clamp(27px,3vw,34px);color:var(--rojo-osc)}
 .cyh-ent{margin-top:8px;font-size:18px}
-.cyh-dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:20px}
-.cyh-tj{background:#FBF6EE;border:1px solid var(--ocre);border-top:4px solid var(--rojo);padding:22px 26px 20px;display:grid;grid-row:1 / span 4;grid-template-rows:auto 1fr auto auto;grid-template-rows:subgrid;row-gap:0;justify-items:start}
+.cyh-tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 22px;margin-top:20px}
+.cyh-tj{background:#FBF6EE;border:1px solid var(--ocre);border-top:4px solid var(--rojo);padding:18px 24px 20px;display:grid;grid-row:1 / span 5;grid-template-rows:auto auto 1fr auto auto;grid-template-rows:subgrid;row-gap:0;justify-items:start}
+.cyh-tj>.cyh-mat{font-family:var(--sc);font-size:21px;line-height:1.3;letter-spacing:.12em;color:var(--ocre-osc);margin:0 0 2px}
 .cyh-tj h4{font-family:var(--serif);font-weight:600;font-size:27px;line-height:1.1;color:var(--rojo-osc);margin:0 0 8px}
 .cyh-tj>p{font-size:16.5px;line-height:1.6}
-.cyh-tj .btn{border:0;cursor:pointer;font-family:var(--sans);line-height:1.35;text-align:left;margin-top:18px}
-.cyh-tj .btn[hidden],.cyh-video[hidden]{display:none}
+.cyh-tj .btn{border:0;cursor:pointer;font-family:var(--sans);line-height:1.35;margin-top:18px;width:100%;padding:12px 10px;font-size:15.5px;display:flex;align-items:center;justify-content:center;text-align:center}
+.cyh-tj .btn[hidden],.cyh-video[hidden],.cyh-testi[hidden],.cyh-cerrar[hidden]{display:none}
 .cyh-pie-tj{margin-top:12px;font-size:15px;line-height:1.5;color:#5A4A35}
-.cyh-video{grid-column:1 / -1;grid-row:5;width:100%;max-width:800px;margin:0 auto;scroll-margin-bottom:16px}
+.cyh-video{grid-column:1 / -1;grid-row:6;width:100%;max-width:800px;margin:22px auto 0;scroll-margin-bottom:16px}
 .cyh-video .video-caja{margin:12px 0 0;max-width:none;aspect-ratio:auto}
 .cyh-video iframe{position:static;display:block;height:auto;aspect-ratio:16/9}
 .cyh-video .video-cred{margin-top:8px}
+.cyh-testi{grid-column:1 / -1;grid-row:7;width:100%;max-width:800px;margin:22px auto 0;background:#FBF6EE;border:1px solid var(--ocre);border-left:5px solid var(--rojo);padding:20px 26px 22px;scroll-margin-bottom:16px}
+.cyh-testi h5{font-family:var(--serif);font-weight:600;font-size:24px;line-height:1.15;color:var(--rojo-osc);margin:0 0 8px}
+.cyh-testi p+p{margin-top:10px}
+.cyh-testi ul{margin:12px 0 16px;padding-left:20px;font-size:16px;line-height:1.5}
+.cyh-testi li+li{margin-top:6px}
 .cyh-nw{white-space:nowrap}
 .cyh-cerrar{background:transparent;cursor:pointer;font-family:var(--sans)}
 .cyh-pie{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 30px;margin-top:16px;font-size:15px;line-height:1.5}
@@ -98,9 +104,9 @@
 .cyh-pie details[open]{flex-basis:100%}
 .cyh-pie details p{margin:4px 0 6px;font-size:16px;max-width:900px}
 .cyh-pie>a{padding:4px 0}
-@media (max-width:860px){.cyh-dos{grid-template-columns:1fr;gap:16px}.cyh-tj,.cyh-video{grid-row:auto;grid-template-rows:none}}
-@media (max-width:620px){.cyh{margin-top:34px}.cyh-tj{padding:20px 18px 18px}}
-@media print{.cyh-tj button,.cyh-video{display:none}}
+@media (max-width:1000px){.cyh-tres{grid-template-columns:1fr;gap:16px}.cyh-video,.cyh-testi{margin-top:0}.cyh-tj .btn{width:auto;padding:13px 20px;font-size:16px}.cyh-tj,.cyh-video,.cyh-testi{grid-row:auto;grid-template-rows:none}}
+@media (max-width:620px){.cyh{margin-top:34px}.cyh-tj{padding:16px 18px 18px}.cyh-tj .btn{width:100%;padding:13px 8px;font-size:15.5px}.cyh-testi{padding:18px 16px 18px}}
+@media print{.cyh-tj button,.cyh-video,.cyh-testi button{display:none}.cyh-testi[hidden]{display:block}}
 /* Fichas por curso: estas dos imágenes van más altas, para que se vea bien el motivo */
 .pc-img.entera img{height:clamp(220px,32vw,400px)}
 </style>
@@ -365,10 +371,11 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
     </div>
     <div class="cyh" id="ciencias-y-clasicas" role="group" aria-labelledby="cyh-t">
       <p class="eyebrow">Ciencias y Humanidades</p>
-      <h3 id="cyh-t">¿Qué tienen en común una física del CERN y un matemático con la medalla Fields?</h3>
-      <p class="cyh-ent">Los dos estudiaron latín y griego en el instituto.</p>
-      <div class="cyh-dos">
+      <h3 id="cyh-t">¿Para qué le sirven el latín y el griego a quien quiere estudiar Ciencias?</h3>
+      <p class="cyh-ent">Una física, un matemático y un médico siguieron caminos distintos. Los tres estudiaron latín y griego.</p>
+      <div class="cyh-tres">
         <div class="cyh-tj">
+          <p class="cyh-mat">Física</p>
           <h4>Fabiola Gianotti</h4>
           <p>Fue la primera mujer en dirigir el CERN, el centro europeo de investigación en física de partículas. Nuccio Ordine cuenta por qué Gianotti valoraba tanto sus años de latín, griego y piano.</p>
           <button type="button" class="btn btn-rojo" id="cyh-abrir" aria-expanded="false" aria-controls="cyh-video" hidden>Escuchar a Nuccio Ordine · 54 s</button>
@@ -380,10 +387,28 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
           <p class="video-cred">Habla Nuccio Ordine, en una charla publicada en marzo de 2019. Gianotti dirigía entonces el CERN.</p>
         </div>
         <div class="cyh-tj">
+          <p class="cyh-mat">Matemáticas</p>
           <h4>Alessio Figalli</h4>
-          <p>Estudiaba latín y griego en el liceo clásico Vivona de Roma cuando descubrió en las olimpiadas matemáticas que quería seguir ese camino. En 2018 recibió la medalla Fields.</p>
+          <p>Estudió latín y griego en el liceo clásico Vivona de Roma. En las olimpiadas matemáticas descubrió que quería dedicarse a las matemáticas. En 2018 recibió la medalla Fields.</p>
           <a class="btn btn-rojo" href="noticias/#figalli">Leer la historia de Alessio Figalli</a>
           <div class="cyh-pie-tj"><p>Noticias del Departamento · IES Sabinar</p></div>
+        </div>
+        <div class="cyh-tj">
+          <p class="cyh-mat">Medicina</p>
+          <h4>Ashish George</h4>
+          <p>Antes de estudiar Medicina, se graduó en Estudios Clásicos. George cuenta que el latín y el griego le facilitaron parte de la carrera. De su formación clásica destaca sobre todo lo que aprendió sobre las emociones humanas y cómo le ayudó a conectar con sus pacientes.</p>
+          <button type="button" class="btn btn-rojo" id="cyh-leer" aria-expanded="true" aria-controls="cyh-testi" hidden>Leer el testimonio de Ashish George</button>
+          <div class="cyh-pie-tj"><p>Estudios universitarios en Estados Unidos</p></div>
+        </div>
+        <div class="cyh-testi" id="cyh-testi" role="group" aria-labelledby="cyh-testi-t">
+          <h5 id="cyh-testi-t">¿Qué tiene que ver estudiar a los clásicos con atender a un paciente?</h5>
+          <p>Cuando estudiaba Medicina, Ashish George explicó que comprender mejor las emociones le ayudaba a ponerse en el lugar de las personas a las que atendía.</p>
+          <p>Hoy es neumólogo pediátrico, especialista en las enfermedades respiratorias de los niños.</p>
+          <ul>
+            <li><a href="https://classics.umd.edu/beyond-the-classroom/careers/undergraduate-alumni-careers" target="_blank" rel="noopener">Testimonio original en inglés · Universidad de Maryland<span class="vh"> (se abre en una pestaña nueva)</span></a>. Busca Ashish George en la página y pulsa en su nombre.</li>
+            <li><a href="https://providers.childrensdayton.org/provider/ashish-george/4880950" target="_blank" rel="noopener">Perfil médico · Dayton Children’s<span class="vh"> (se abre en una pestaña nueva)</span></a></li>
+          </ul>
+          <button type="button" class="btn btn-borde cyh-cerrar" id="cyh-plegar" hidden>Cerrar el testimonio</button>
         </div>
       </div>
       <div class="cyh-pie">
@@ -408,6 +433,14 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
       c.addEventListener('click',cerrar);
       v.addEventListener('keydown',function(e){ if(e.key==='Escape') cerrar(); });
       b.hidden=false;
+      /* El testimonio está escrito en la página: sin JavaScript se lee entero; con él, se pliega y se abre desde su botón. */
+      var l=document.getElementById('cyh-leer'),t=document.getElementById('cyh-testi'),x=document.getElementById('cyh-plegar');
+      function ver(si){ t.hidden=!si;l.setAttribute('aria-expanded',si?'true':'false'); }
+      function plegar(){ ver(false);l.focus(); }
+      l.addEventListener('click',function(){ ver(t.hidden); if(!t.hidden) t.scrollIntoView({block:'nearest'}); });
+      x.addEventListener('click',plegar);
+      [l,t].forEach(function(e){ e.addEventListener('keydown',function(k){ if(k.key==='Escape'&&!t.hidden) plegar(); }); });
+      ver(false);l.hidden=x.hidden=false;
       /* Quien llega desde Familias: cuando termina de cargar la página, se recoloca aquí si aún no ha tocado nada. */
       if(location.hash==='#ciencias-y-clasicas'){
         var quieto=true;
@@ -483,7 +516,7 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
       <details><summary>¿Tengo que haber estudiado Latín en 4.º de ESO para hacer el Bachillerato de Humanidades?</summary><div class="resp"><p>No. En 1.º de Bachillerato, Latín I y Griego I empiezan desde cero. Y el alfabeto griego no es un obstáculo: <a href="aprende/#alfabeto">mira cómo se aprende en cuatro minutos</a>. Si has cursado Latín en 4.º, llegas con ventaja, pero no es imprescindible.</p></div></details>
       <details><summary>¿Es muy difícil?</summary><div class="resp"><p>Exige constancia, como cualquier materia, pero se aprende paso a paso y con mucho acompañamiento. En la PAU de 2026, el alumnado del IES Sabinar obtuvo una media de 8,58 en Griego II (7 presentados) y de 8,14 en Latín II (8 presentados), entre las más altas del centro.</p></div></details>
       <details><summary>¿Me cierra puertas si luego quiero estudiar otra cosa?</summary><div class="resp"><p>No. Con el Bachillerato y la PAU puedes acceder a cualquier grado universitario. Las ponderaciones solo suman: en algunos grados, Latín II y Griego II te dan puntos extra; en los demás, cuentan las otras materias.</p></div></details>
-      <details><summary>¿Sirve el latín si voy a estudiar Ciencias o Medicina?</summary><div class="resp"><p>Sí. El griego es la lengua de la Medicina: cardiología, anestesia, diagnóstico, hemorragia, pediatría… Quien lo conoce entiende los términos en lugar de memorizarlos. Para entrar en los grados de Ciencias de la Salud ponderan las materias científicas, así que tu camino es el Bachillerato de Ciencias, y el Latín de 4.º de ESO es compatible con él: es la mejor forma de llevarte esa ventaja. Además, traducir entrena lo que piden todas las carreras: comprender, analizar y expresarse con precisión.</p><p><a href="#ciencias-y-clasicas">Conoce las historias de Fabiola Gianotti y Alessio Figalli</a></p></div></details>
+      <details><summary>¿Sirve el latín si voy a estudiar Ciencias o Medicina?</summary><div class="resp"><p>Sí. El griego es la lengua de la Medicina: cardiología, anestesia, diagnóstico, hemorragia, pediatría… Quien lo conoce entiende los términos en lugar de memorizarlos. Para entrar en los grados de Ciencias de la Salud ponderan las materias científicas, así que tu camino es el Bachillerato de Ciencias, y el Latín de 4.º de ESO es compatible con él: es la mejor forma de llevarte esa ventaja. Además, traducir entrena lo que piden todas las carreras: comprender, analizar y expresarse con precisión.</p><p><a href="#ciencias-y-clasicas">Descubre tres historias de la física, las matemáticas y la medicina</a></p></div></details>
       <details><summary>¿Por qué es tan importante marcar Latín y Griego cuando me pregunten?</summary><div class="resp"><p>Porque las materias se imparten cuando hay alumnado que las pide. Si te interesan, márcalas cuando el instituto pregunte por las materias del curso siguiente. Tienes todas las fechas en el <a href="/descargas/calendario-de-matricula.pdf" target="_blank" rel="noopener">calendario de matrícula (PDF)<span class="vh"> (se abre en una pestaña nueva)</span></a>.</p></div></details>
       <details><summary>¿Dónde puedo preguntar?</summary><div class="resp"><p>En el Departamento de Orientación, en el Departamento de Latín y Griego o llamando al instituto al <a href="tel:+34950156783">950 156 783</a>. Te atenderemos encantados.</p></div></details>
     </div>
