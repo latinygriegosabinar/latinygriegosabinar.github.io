@@ -75,6 +75,32 @@
 @media (max-width:359px){.cl-tj{gap:12px;padding:16px 10px}.cl-tj img{width:72px}.cl-et{letter-spacing:.05em}}
 .destaca .wrap+.wrap{margin-top:18px;padding-top:18px;border-top:1px solid rgba(201,146,58,.55)}
 @media (max-width:620px){.destaca .dc-img{width:100%}.destaca .dc-tit{font-size:26px}.destaca .dc-txt{font-size:16px;flex-basis:100%}}
+/* Bloque "Ciencias y Humanidades": Fabiola Gianotti y Alessio Figalli */
+.cyh{margin-top:44px}
+.cyh>h3{font-size:clamp(27px,3vw,34px);color:var(--rojo-osc);max-width:860px}
+.cyh-ent{margin-top:8px;font-size:18px}
+.cyh-dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:20px}
+.cyh-tj{background:#FBF6EE;border:1px solid var(--ocre);border-top:4px solid var(--rojo);padding:22px 26px 20px;display:grid;grid-row:1 / span 4;grid-template-rows:auto 1fr auto auto;grid-template-rows:subgrid;row-gap:0;justify-items:start}
+.cyh-tj h4{font-family:var(--serif);font-weight:600;font-size:27px;line-height:1.1;color:var(--rojo-osc);margin:0 0 8px}
+.cyh-tj>p{font-size:16.5px;line-height:1.6}
+.cyh-tj .btn{border:0;cursor:pointer;font-family:var(--sans);line-height:1.35;text-align:left;margin-top:18px}
+.cyh-tj .btn[hidden],.cyh-video[hidden]{display:none}
+.cyh-pie-tj{margin-top:12px;font-size:15px;line-height:1.5;color:#5A4A35}
+.cyh-video{grid-column:1 / -1;grid-row:5;width:100%;max-width:800px;margin:0 auto;scroll-margin-bottom:16px}
+.cyh-video .video-caja{margin:12px 0 0;max-width:none;aspect-ratio:auto}
+.cyh-video iframe{position:static;display:block;height:auto;aspect-ratio:16/9}
+.cyh-video .video-cred{margin-top:8px}
+.cyh-nw{white-space:nowrap}
+.cyh-cerrar{background:transparent;cursor:pointer;font-family:var(--sans)}
+.cyh-pie{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 30px;margin-top:16px;font-size:15px;line-height:1.5}
+.cyh-pie summary{cursor:pointer;font-weight:600;color:var(--rojo);padding:4px 0}
+.cyh-pie summary:focus-visible{outline:3px solid var(--rojo);outline-offset:3px}
+.cyh-pie details[open]{flex-basis:100%}
+.cyh-pie details p{margin:4px 0 6px;font-size:16px;max-width:900px}
+.cyh-pie>a{padding:4px 0}
+@media (max-width:860px){.cyh-dos{grid-template-columns:1fr;gap:16px}.cyh-tj,.cyh-video{grid-row:auto;grid-template-rows:none}}
+@media (max-width:620px){.cyh{margin-top:34px}.cyh-tj{padding:20px 18px 18px}}
+@media print{.cyh-tj button,.cyh-video{display:none}}
 /* Fichas por curso: estas dos imágenes van más altas, para que se vea bien el motivo */
 .pc-img.entera img{height:clamp(220px,32vw,400px)}
 </style>
@@ -337,6 +363,63 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
       <div class="raiz"><span class="lat" lang="la">Ratio</span><span class="trad">razón</span><h3>Aprende a razonar</h3><p>Traducir es analizar, ordenar y decidir: un entrenamiento que sirve para cualquier estudio.</p></div>
       <div class="raiz"><span class="lat" lang="la">Radix</span><span class="trad">raíz</span><h3>Las raíces de Europa</h3><p>Mitología, filosofía, democracia, derecho y teatro: Grecia y Roma explican mucho de lo que somos.</p></div>
     </div>
+    <div class="cyh" id="ciencias-y-clasicas" role="group" aria-labelledby="cyh-t">
+      <p class="eyebrow">Ciencias y Humanidades</p>
+      <h3 id="cyh-t">¿Qué tienen en común una física del CERN y un matemático con la medalla Fields?</h3>
+      <p class="cyh-ent">Los dos estudiaron latín y griego en el instituto.</p>
+      <div class="cyh-dos">
+        <div class="cyh-tj">
+          <h4>Fabiola Gianotti</h4>
+          <p>Fue la primera mujer en dirigir el CERN, el centro europeo de investigación en física de partículas. Nuccio Ordine cuenta por qué Gianotti valoraba tanto sus años de latín, griego y piano.</p>
+          <button type="button" class="btn btn-rojo" id="cyh-abrir" aria-expanded="false" aria-controls="cyh-video" hidden>Escuchar a Nuccio Ordine · 54 s</button>
+          <div class="cyh-pie-tj"><p><a href="https://www.youtube.com/watch?v=co_F_zYqnEQ&amp;t=4395s" target="_blank" rel="noopener">Abrir en YouTube en el 1:13:15<span class="vh"> (se abre en una pestaña nueva)</span></a> · <span class="cyh-nw">Pausa en 1:14:09</span></p><p>Aprendemos Juntos 2030 · BBVA</p></div>
+        </div>
+        <div class="cyh-video" id="cyh-video" hidden>
+          <button type="button" class="btn btn-borde cyh-cerrar" id="cyh-cerrar">Cerrar el vídeo</button>
+          <div class="video-caja"></div>
+          <p class="video-cred">Habla Nuccio Ordine, en una charla publicada en marzo de 2019. Gianotti dirigía entonces el CERN.</p>
+        </div>
+        <div class="cyh-tj">
+          <h4>Alessio Figalli</h4>
+          <p>Estudiaba latín y griego en el liceo clásico Vivona de Roma cuando descubrió en las olimpiadas matemáticas que quería seguir ese camino. En 2018 recibió la medalla Fields.</p>
+          <a class="btn btn-rojo" href="noticias/#figalli">Leer la historia de Alessio Figalli</a>
+          <div class="cyh-pie-tj"><p>Noticias del Departamento · IES Sabinar</p></div>
+        </div>
+      </div>
+      <div class="cyh-pie">
+        <details><summary>Qué cuenta Ordine, en pocas líneas</summary><p>Ordine pone a Fabiola Gianotti como ejemplo de para qué sirve una lengua antigua: estudió latín y griego en el instituto y diez años de piano. Cuando los periodistas le preguntan de qué le sirvió todo eso a una física, ella responde que, si hoy es una buena física, es también por aquella formación.</p></details>
+        <a href="noticias/#liceo-clasico">Qué dicen los datos del liceo clásico italiano</a>
+      </div>
+    </div>
+    <script>
+    /* El vídeo se pide a YouTube solo al pulsar. Al cerrarlo se quita, se detiene y el foco vuelve al botón. */
+    (function(){
+      var b=document.getElementById('cyh-abrir'),v=document.getElementById('cyh-video'),c=document.getElementById('cyh-cerrar'),k=v.querySelector('.video-caja');
+      function abrir(){
+        var i=document.createElement('iframe');
+        i.src='https://www.youtube-nocookie.com/embed/co_F_zYqnEQ?start=4395&end=4449&rel=0';
+        i.title='Nuccio Ordine habla de Fabiola Gianotti, el latín y el griego (vídeo de YouTube, 54 segundos)';
+        i.allow='encrypted-media; picture-in-picture; fullscreen';
+        i.referrerPolicy='strict-origin-when-cross-origin';i.allowFullscreen=true;
+        k.appendChild(i);v.hidden=false;b.setAttribute('aria-expanded','true');c.focus({preventScroll:true});v.scrollIntoView({block:'nearest'});
+      }
+      function cerrar(){ k.textContent='';v.hidden=true;b.setAttribute('aria-expanded','false');b.focus(); }
+      b.addEventListener('click',function(){ if(v.hidden) abrir(); else cerrar(); });
+      c.addEventListener('click',cerrar);
+      v.addEventListener('keydown',function(e){ if(e.key==='Escape') cerrar(); });
+      b.hidden=false;
+      /* Quien llega desde Familias: cuando termina de cargar la página, se recoloca aquí si aún no ha tocado nada. */
+      if(location.hash==='#ciencias-y-clasicas'){
+        var quieto=true;
+        ['wheel','touchstart','keydown','mousedown'].forEach(function(t){ addEventListener(t,function(){ quieto=false; },{passive:true,once:true}); });
+        var fija=function(){ if(quieto) document.getElementById('ciencias-y-clasicas').scrollIntoView({behavior:'instant'}); };
+        addEventListener('load',function(){ (document.fonts?document.fonts.ready:Promise.resolve()).then(function(){
+          fija(); if(!window.ResizeObserver) return;
+          var o=new ResizeObserver(fija); o.observe(document.body); setTimeout(function(){ o.disconnect(); fija(); },1500);
+        }); });
+      }
+    })();
+    </script>
   </div>
 </section>
 
@@ -400,7 +483,7 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
       <details><summary>¿Tengo que haber estudiado Latín en 4.º de ESO para hacer el Bachillerato de Humanidades?</summary><div class="resp"><p>No. En 1.º de Bachillerato, Latín I y Griego I empiezan desde cero. Y el alfabeto griego no es un obstáculo: <a href="aprende/#alfabeto">mira cómo se aprende en cuatro minutos</a>. Si has cursado Latín en 4.º, llegas con ventaja, pero no es imprescindible.</p></div></details>
       <details><summary>¿Es muy difícil?</summary><div class="resp"><p>Exige constancia, como cualquier materia, pero se aprende paso a paso y con mucho acompañamiento. En la PAU de 2026, el alumnado del IES Sabinar obtuvo una media de 8,58 en Griego II (7 presentados) y de 8,14 en Latín II (8 presentados), entre las más altas del centro.</p></div></details>
       <details><summary>¿Me cierra puertas si luego quiero estudiar otra cosa?</summary><div class="resp"><p>No. Con el Bachillerato y la PAU puedes acceder a cualquier grado universitario. Las ponderaciones solo suman: en algunos grados, Latín II y Griego II te dan puntos extra; en los demás, cuentan las otras materias.</p></div></details>
-      <details><summary>¿Sirve el latín si voy a estudiar Ciencias o Medicina?</summary><div class="resp"><p>Sí. El griego es la lengua de la Medicina: cardiología, anestesia, diagnóstico, hemorragia, pediatría… Quien lo conoce entiende los términos en lugar de memorizarlos. Para entrar en los grados de Ciencias de la Salud ponderan las materias científicas, así que tu camino es el Bachillerato de Ciencias, y el Latín de 4.º de ESO es compatible con él: es la mejor forma de llevarte esa ventaja. Además, traducir entrena lo que piden todas las carreras: comprender, analizar y expresarse con precisión.</p></div></details>
+      <details><summary>¿Sirve el latín si voy a estudiar Ciencias o Medicina?</summary><div class="resp"><p>Sí. El griego es la lengua de la Medicina: cardiología, anestesia, diagnóstico, hemorragia, pediatría… Quien lo conoce entiende los términos en lugar de memorizarlos. Para entrar en los grados de Ciencias de la Salud ponderan las materias científicas, así que tu camino es el Bachillerato de Ciencias, y el Latín de 4.º de ESO es compatible con él: es la mejor forma de llevarte esa ventaja. Además, traducir entrena lo que piden todas las carreras: comprender, analizar y expresarse con precisión.</p><p><a href="#ciencias-y-clasicas">Conoce las historias de Fabiola Gianotti y Alessio Figalli</a></p></div></details>
       <details><summary>¿Por qué es tan importante marcar Latín y Griego cuando me pregunten?</summary><div class="resp"><p>Porque las materias se imparten cuando hay alumnado que las pide. Si te interesan, márcalas cuando el instituto pregunte por las materias del curso siguiente. Tienes todas las fechas en el <a href="/descargas/calendario-de-matricula.pdf" target="_blank" rel="noopener">calendario de matrícula (PDF)<span class="vh"> (se abre en una pestaña nueva)</span></a>.</p></div></details>
       <details><summary>¿Dónde puedo preguntar?</summary><div class="resp"><p>En el Departamento de Orientación, en el Departamento de Latín y Griego o llamando al instituto al <a href="tel:+34950156783">950 156 783</a>. Te atenderemos encantados.</p></div></details>
     </div>
