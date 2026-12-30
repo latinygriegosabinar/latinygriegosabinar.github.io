@@ -81,6 +81,21 @@
   window.addEventListener('scroll',baja,{passive:true}); baja();
 })();
 
+/* "Profesorado" en el menú de todas las páginas, detrás de "Programaciones". Cabe en la misma fila y no cambia la altura de la cabecera.
+   En el móvil solo aparece con el menú abierto. */
+(function(){
+  var g=document.currentScript, nav=document.querySelector('header.top nav'); if(!g||!nav||nav.querySelector('.nv-prof')) return;
+  var prog=[].filter.call(nav.children,function(x){ return x.tagName==='A'&&x.textContent.trim()==='Programaciones'; })[0]; if(!prog) return;
+  var a=document.createElement('a');
+  a.href=new URL('profesorado/',g.src).href; a.className='nv-prof'; a.textContent='Profesorado';
+  if(a.pathname===location.pathname) a.setAttribute('aria-current','page');
+  nav.insertBefore(a,prog.nextSibling);
+  var css=document.createElement('style');
+  css.textContent='@media (min-width:861px) and (max-width:1207px){header.top.con-bib nav{column-gap:2px}}'+
+    '@media (min-width:1041px) and (max-width:1100px){header.top.con-bib nav>a:not(.nv-pill){letter-spacing:0}}';
+  document.head.appendChild(css);
+})();
+
 /* Aparición suave al bajar por la página. Se desactiva si el usuario prefiere reducir el movimiento. */
 (function(){
   if(!('IntersectionObserver' in window)) return;
