@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Materiales para el profesorado de Latín y Griego · IES Sabinar</title>
-<meta name="description" content="Materiales de acceso libre para el profesorado de Latín y Griego: textos de la PAU de Andalucía traducidos, en PDF y Word, guías para traducir, juegos para el aula y programaciones.">
+<title>Latín y Griego: materiales para el profesorado y la PAU · IES Sabinar</title>
+<meta name="description" content="Para docentes de Latín y Griego: doce libros de literatura con audio, 90 textos de Eutropio y Jenofonte, textos de la PAU de Andalucía, juegos y programaciones.">
 <link rel="canonical" href="https://latinygriegosabinar.github.io/profesorado/">
 <meta name="theme-color" content="#1B1714">
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -13,13 +13,13 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Latín y Griego · IES Sabinar">
-<meta property="og:title" content="Materiales para el profesorado de Latín y Griego · IES Sabinar">
-<meta property="og:description" content="Materiales de acceso libre para el profesorado de Latín y Griego: textos de la PAU de Andalucía traducidos, en PDF y Word, guías para traducir, juegos para el aula y programaciones.">
+<meta property="og:title" content="Latín y Griego: materiales para el profesorado y la PAU · IES Sabinar">
+<meta property="og:description" content="Para docentes de Latín y Griego: doce libros de literatura con audio, 90 textos de Eutropio y Jenofonte, textos de la PAU de Andalucía, juegos y programaciones.">
 <meta property="og:url" content="https://latinygriegosabinar.github.io/profesorado/">
 <meta property="og:image" content="https://latinygriegosabinar.github.io/tarjeta.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Latín y Griego, IES Sabinar: Noticias. El departamento en marcha.">
+<meta property="og:image:alt" content="Departamento de Latín y Griego del IES Sabinar, Roquetas de Mar. Las palabras tienen historia.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://latinygriegosabinar.github.io/tarjeta.jpg">
 <link rel="preload" href="../fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -29,6 +29,43 @@
 /* Página para el profesorado */
 #materiales .grid{margin-bottom:10px}
 #materiales .recurso2 .vers{display:flex;flex-wrap:wrap;gap:4px 16px}
+main a:focus-visible,footer a:focus-visible{scroll-margin-top:185px!important;scroll-margin-bottom:12px}
+html:has(:focus-visible){scroll-behavior:auto}
+@media (max-width:860px){main :not(section)[id]{scroll-margin-top:184px!important}}
+@media (max-width:480px){main section[id]{scroll-margin-top:122px!important}main :not(section)[id]{scroll-margin-top:160px!important}}
+.cab-pag p.intro b{color:#FFF8EC;font-weight:600}
+.bib-prof{padding:44px 0 0}
+.bib-prof h2{font-size:clamp(30px,4vw,38px);line-height:1.1;color:var(--rojo)}
+.bib-prof .bib-intro{max-width:760px;margin:8px 0 20px}
+.bib-dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.bib-tj{display:flex;gap:18px;padding:22px 22px 10px;background:#FFFAF0;border:1px solid var(--ocre);border-top:5px solid var(--rojo)}
+.bib-tj img{flex:none;width:96px;height:96px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #FFFAF0,0 0 0 3px #BE934E}
+.bib-tj>div{min-width:0}
+.bib-tj h3{font-size:27px;line-height:1.1;margin:0 0 8px}
+.bib-tj p{font-size:16px;line-height:1.5;margin:0 0 10px}
+.bib-tj ul{list-style:none;margin:0 0 12px;padding:0;font-size:15.5px;line-height:1.45}
+.bib-tj li{padding:7px 0;border-top:1px solid #E2CFAE}
+.bib-tj p.vers{margin:0;display:flex;flex-wrap:wrap;gap:0 18px;font-weight:600;font-size:16px}
+.bib-tj .vers a,.bib-ir a{display:inline-flex;align-items:center;min-height:44px}
+.bib-tj .vers a{color:var(--rojo)}
+.bib-ir a{color:#FFF8EC;text-decoration:underline;text-decoration-color:#CDA366;text-underline-offset:5px}
+.bib-cred,.prof-nota p.bib-cred{margin:12px 0 14px;font-size:12.5px;line-height:1.45;color:#5A4A35}
+.bib-cred a,.prof-nota .bib-cred a{color:inherit;font-weight:400}
+.bib-ir{display:flex;overflow:visible;white-space:normal;-webkit-mask-image:none;mask-image:none;flex-wrap:wrap;gap:0 20px;margin:22px 0 0;padding:4px 0;border-top:1px solid #8A6A3A;border-bottom:1px solid #8A6A3A;font-size:16px;font-weight:600;align-items:center}
+.bib-ir span{font-weight:400;color:#E3D6C1}
+.bib-prof + #materiales{padding-top:16px}
+#materiales .recurso2.dest{grid-column:1/-1;border-width:1px 1px 1px 6px;border-left-color:var(--rojo);background:#FFFAF0;padding:18px 22px}
+#materiales .dest>span:first-child{font-family:var(--serif);font-size:25px;line-height:1.15;font-weight:700}
+#materiales .dest .prog-sub{font-size:15.5px;max-width:860px}
+#materiales .dest .niv{font-weight:400}
+#materiales .dest .vers{font-size:16px;gap:0 22px}
+#materiales .dest .vers a{display:inline-block;padding:9px 0}
+.prof-nota ul,.prof-nota ol{margin:0 0 14px;padding-left:22px}
+.prof-nota li{margin:0 0 8px}
+.prof-nota h4{font-family:var(--sans);font-size:17px;font-weight:600;margin:16px 0 6px}
+@media (max-width:860px){.bib-dos{grid-template-columns:1fr}}
+@media (max-width:620px){.bib-prof{padding-top:32px}.bib-tj{display:block;padding:18px 16px 6px}.bib-tj img{float:right;width:72px;height:72px;margin:0 0 8px 12px}.bib-tj h3{font-size:25px}.prof-nota{padding:18px 16px}}
+@media print{.bib-ir{display:none}.bib-tj{break-inside:avoid}}
 .prof-nota{max-width:860px;margin-top:40px;background:#FBF6EC;border:1px solid var(--ocre);border-left:6px solid var(--rojo);padding:22px 26px}
 .prof-nota h3{font-size:26px;margin:0 0 8px}
 .prof-nota p{margin:0 0 10px}
@@ -64,24 +101,73 @@
   <div class="wrap">
     <p class="eyebrow">Para el profesorado de Latín y Griego</p>
     <h1>Materiales para tus clases</h1>
-    <p class="intro">Si das clase de Latín o de Griego, aquí tienes reunido lo que hemos preparado en el departamento: textos de la PAU traducidos y listos para repartir, guías para enseñar a traducir, juegos para el aula y nuestras programaciones. Todo es de acceso libre.</p>
+    <p class="intro">Si das clase de Latín o de Griego, aquí tienes <b>doce libros digitales</b> de literatura clásica, con audio y actividades, y <b>noventa textos graduados</b> de Eutropio y Jenofonte, listos para repartir. También encontrarás los textos literarios de la PAU, guías para enseñar a traducir, juegos para el aula y nuestras programaciones. Todo es de acceso libre.</p>
+    <nav class="bib-ir" aria-label="En esta página"><span>En esta página:</span><a href="#biblioteca">Biblioteca</a><a href="#latin-ii">Latín II</a><a href="#griego-ii">Griego II</a><a href="#iniciacion">Para empezar</a><a href="#documentos">Programaciones</a><a href="#uso">Cómo usarlos</a></nav>
+  </div>
+</section>
+
+<section class="bib-prof" id="biblioteca" aria-labelledby="biblioteca-t">
+  <div class="wrap">
+    <h2 id="biblioteca-t">Biblioteca de literatura clásica</h2>
+    <p class="bib-intro">Para leer, escuchar y practicar en clase o en casa. Se abre en el navegador, sin registro.</p>
+    <div class="bib-dos">
+      <div class="bib-tj">
+        <img src="../clasicos-literatura-240.jpg" width="240" height="240" loading="lazy" decoding="async" alt="" data-no-ampliar>
+        <div>
+          <h3>Literatura de Latín II y Griego II</h3>
+          <p>Doce libros digitales ilustrados, con audio, PDF para imprimir y actividades interactivas que se corrigen solas.</p>
+          <ul>
+            <li><b>Latín II, géneros de la PAU:</b> épica, lírica, comedia, historiografía y oratoria.</li>
+            <li><b>Griego II, géneros de la PAU:</b> épica, lírica, drama (tragedia y comedia), historiografía, oratoria y fábula.</li>
+            <li><b>Ampliación:</b> la fábula latina, que no entra en la PAU de Latín II.</li>
+          </ul>
+          <p class="vers"><a href="../pau/literatura/">Ver los doce libros →</a><a href="../pau/literatura/#latin">Latín II →</a><a href="../pau/literatura/#griego">Griego II →</a></p>
+        </div>
+      </div>
+      <div class="bib-tj">
+        <img src="../clasicos-esopo-240.jpg" width="240" height="240" loading="lazy" decoding="async" alt="" data-no-ampliar>
+        <div>
+          <h3>El monetario de Esopo</h3>
+          <p>Bestiario interactivo de 18 animales y 55 fábulas griegas y latinas, con audio, buscador, comparación de versiones y ejercicios.</p>
+          <ul>
+            <li><b>Para trabajar:</b> la comprensión lectora, la comparación de textos y la tradición clásica.</li>
+            <li><b>En la PAU:</b> incluye "La zorra y la máscara" (<i>Fábulas</i> 27), una de las lecturas de Griego II. En Latín II, la fábula es ampliación.</li>
+          </ul>
+          <p class="vers"><a href="../pau/literatura/bestiario-de-esopo/">Abrir el monetario →</a></p>
+        </div>
+      </div>
+    </div>
+    <p class="bib-cred cred">Géneros de la PAU según las orientaciones de Andalucía para 2026-2027: <a href="https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/examanes_anios_anteriores/selectividad/sel_2026-2027-Orientaciones_latin.pdf" target="_blank" rel="noopener">Latín II (PDF)<span class="vh"> (se abre en una pestaña nueva)</span></a> y <a href="https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/examanes_anios_anteriores/selectividad/sel_2026-2027-Orientaciones_griego.pdf" target="_blank" rel="noopener">Griego II (PDF)<span class="vh"> (se abre en una pestaña nueva)</span></a>. "La zorra y la máscara" figura como "Fábulas 27" en la selección de literatura de los <a href="https://drive.google.com/file/d/1CRO_1fNIizKNcaSRe0g_fk3ey2FccNP4/view" target="_blank" rel="noopener">Materiales de referencia de Griego II<span class="vh"> (se abre en una pestaña nueva)</span></a> de la Ponencia (página 79, la 80 del PDF).</p>
   </div>
 </section>
 
 <section id="materiales" class="recursos">
   <div class="wrap">
     <h3 class="subrec" aria-level="2" id="latin-ii">Latín II: preparar la PAU</h3>
-    <div class="grid"><div class="recurso2"><span>Los 25 textos literarios</span><small class="prog-sub">Traducidos por el departamento, con guía de comentario y cuestionario que se corrige solo. Cada uno, en PDF y en Word para repartir en clase.</small><span class="vers"><a href="../pau/latin/#textos">Ver los 25 textos →</a></span></div><div class="recurso2"><span>Traducir a Eutropio</span><small class="prog-sub">Guía paso a paso: el diccionario, las construcciones que se repiten, un texto resuelto y textos de práctica.</small><span class="vers"><a href="../pau/latin/eutropio.html">Abrir la guía →</a></span></div><div class="recurso2"><span>Banco de 45 textos de Eutropio</span><small class="prog-sub">Textos originales del <i>Breviario</i> en tres niveles, con notas, vocabulario, ejemplos resueltos y los ejercicios del examen. Un PDF por nivel para repartir en clase. Licencia CC BY-SA 4.0.</small><span class="vers"><a href="../pau/latin/banco-eutropio.html">Abrir el banco →</a></span></div><div class="recurso2"><span>Traducir la antología poética</span><small class="prog-sub">Los cinco autores, qué cambia en la poesía, del verso a la prosa y textos por niveles.</small><span class="vers"><a href="../pau/latin/antologia.html">Abrir la guía →</a></span></div><div class="recurso2"><span>Léxico y evolución fonética</span><small class="prog-sub">Las palabras de las orientaciones, con sus derivados y un juego.</small><span class="vers"><a href="../pau/latin/etimologia.html">Abrir el léxico →</a></span></div><div class="recurso2"><span>La tabla de historia y cultura</span><small class="prog-sub">Juego para practicar la pregunta nueva del examen: personajes, obras y conceptos de Roma.</small><span class="vers"><a href="../pau/latin/tablas.html">Abrir el juego →</a></span></div><div class="recurso2"><span>El examen y la coordinación</span><small class="prog-sub">Resumen del modelo de examen y de la reunión de coordinación de noviembre de 2026.</small><span class="vers"><a href="../pau/latin/#examen">Ver el resumen →</a></span></div></div>
+    <div class="grid"><div class="recurso2 dest"><span>Banco de 45 textos de Eutropio</span><small class="prog-sub">Textos originales del <i>Breviario</i> en tres niveles, con notas, vocabulario, ejemplos resueltos y los ejercicios del examen. Puedes buscarlos por construcción gramatical y repartir un PDF por nivel. Licencia CC BY-SA 4.0.</small><span class="vers"><a href="../pau/latin/banco-eutropio.html">Abrir el banco de Eutropio →</a><span class="niv">Por nivel, con su PDF: <a href="../pau/latin/banco-eutropio.html#basico">básico</a> · <a href="../pau/latin/banco-eutropio.html#intermedio">intermedio</a> · <a href="../pau/latin/banco-eutropio.html#alto">alto</a></span></span></div><div class="recurso2"><span>Los 25 textos literarios</span><small class="prog-sub">En castellano, con guía de comentario y cuestionario que se corrige solo. Cada uno, en PDF y en Word para repartir en clase.</small><span class="vers"><a href="../pau/latin/#textos">Ver los 25 textos →</a></span></div><div class="recurso2"><span>Traducir a Eutropio</span><small class="prog-sub">Guía paso a paso: el diccionario, las construcciones que se repiten, un texto resuelto y textos de práctica.</small><span class="vers"><a href="../pau/latin/eutropio.html">Abrir la guía →</a></span></div><div class="recurso2"><span>Traducir la antología poética</span><small class="prog-sub">Los cinco autores, qué cambia en la poesía, del verso a la prosa y textos por niveles.</small><span class="vers"><a href="../pau/latin/antologia.html">Abrir la guía →</a></span></div><div class="recurso2"><span>Léxico y evolución fonética</span><small class="prog-sub">Las palabras de las orientaciones, con sus derivados y un juego.</small><span class="vers"><a href="../pau/latin/etimologia.html">Abrir el léxico →</a></span></div><div class="recurso2"><span>La tabla de historia y cultura</span><small class="prog-sub">Juego para practicar la pregunta nueva del examen: personajes, obras y conceptos de Roma.</small><span class="vers"><a href="../pau/latin/tablas.html">Abrir el juego →</a></span></div><div class="recurso2"><span>El examen y la coordinación</span><small class="prog-sub">Resumen del modelo de examen y de la reunión de coordinación de noviembre de 2026.</small><span class="vers"><a href="../pau/latin/#examen">Ver el resumen →</a></span></div></div>
     <h3 class="subrec" aria-level="2" id="griego-ii">Griego II: preparar la PAU</h3>
-    <div class="grid"><div class="recurso2"><span>Los 20 fragmentos literarios</span><small class="prog-sub">Traducidos por el departamento, por géneros, con guía de comentario y cuestionario. Cada uno, en PDF y en Word.</small><span class="vers"><a href="../pau/griego.html#textos">Ver los 20 fragmentos →</a></span></div><div class="recurso2"><span>Traducir a Jenofonte</span><small class="prog-sub">Guía paso a paso para la <i>Anábasis</i>: diccionario, frases que crecen, construcciones, vocabulario y textos de práctica.</small><span class="vers"><a href="../pau/jenofonte.html">Abrir la guía →</a></span></div><div class="recurso2"><span>Banco de 45 textos de Jenofonte</span><small class="prog-sub">Textos originales de la <i>Anábasis</i> I en tres niveles, con notas, vocabulario, ejemplos resueltos y los ejercicios del examen. Un PDF por nivel para repartir en clase. Licencia CC BY-SA 4.0.</small><span class="vers"><a href="../pau/banco-jenofonte.html">Abrir el banco →</a></span></div><div class="recurso2"><span>Los 69 étimos</span><small class="prog-sub">Léxico y etimología de las orientaciones, con juego.</small><span class="vers"><a href="../pau/etimologia.html">Abrir los étimos →</a></span></div><div class="recurso2"><span>La tabla de personajes y cultura</span><small class="prog-sub">Juego para practicar la pregunta de referentes: personajes, obras y conceptos de Grecia.</small><span class="vers"><a href="../pau/referentes.html">Abrir el juego →</a></span></div><div class="recurso2"><span>El examen y la coordinación</span><small class="prog-sub">Resumen del modelo de examen y de lo acordado en la coordinación para 2026-2027.</small><span class="vers"><a href="../pau/griego.html#examen">Ver el resumen →</a></span></div></div>
+    <div class="grid"><div class="recurso2 dest"><span>Banco de 45 textos de Jenofonte</span><small class="prog-sub">Textos originales de la <i>Anábasis</i> I en tres niveles, con notas, vocabulario, ejemplos resueltos y los ejercicios del examen. Puedes buscarlos por construcción gramatical y repartir un PDF por nivel. Licencia CC BY-SA 4.0.</small><span class="vers"><a href="../pau/banco-jenofonte.html">Abrir el banco de Jenofonte →</a><span class="niv">Por nivel, con su PDF: <a href="../pau/banco-jenofonte.html#basico">básico</a> · <a href="../pau/banco-jenofonte.html#intermedio">intermedio</a> · <a href="../pau/banco-jenofonte.html#alto">alto</a></span></span></div><div class="recurso2"><span>Los 20 fragmentos literarios</span><small class="prog-sub">En castellano y ordenados por géneros, con guía de comentario y cuestionario. Cada uno, en PDF y en Word.</small><span class="vers"><a href="../pau/griego.html#textos">Ver los 20 fragmentos →</a></span></div><div class="recurso2"><span>Traducir a Jenofonte</span><small class="prog-sub">Guía paso a paso para la <i>Anábasis</i>: diccionario, frases que crecen, construcciones, vocabulario y textos de práctica.</small><span class="vers"><a href="../pau/jenofonte.html">Abrir la guía →</a></span></div><div class="recurso2"><span>Los 69 étimos</span><small class="prog-sub">Léxico y etimología de las orientaciones, con juego.</small><span class="vers"><a href="../pau/etimologia.html">Abrir los étimos →</a></span></div><div class="recurso2"><span>La tabla de personajes y cultura</span><small class="prog-sub">Juego para practicar la pregunta de referentes: personajes, obras y conceptos de Grecia.</small><span class="vers"><a href="../pau/referentes.html">Abrir el juego →</a></span></div><div class="recurso2"><span>El examen y la coordinación</span><small class="prog-sub">Resumen del modelo de examen y de lo acordado en la coordinación para 2026-2027.</small><span class="vers"><a href="../pau/griego.html#examen">Ver el resumen →</a></span></div></div>
     <h3 class="subrec" aria-level="2" id="iniciacion">Para empezar: 4.º de ESO y 1.º de Bachillerato</h3>
     <div class="grid"><div class="recurso2"><span>Latín I en abierto</span><small class="prog-sub">Situaciones de aprendizaje elaboradas por Marcelo Antonio Lorente Lindes para los Recursos Educativos Abiertos de Latín I de la Junta de Andalucía.</small><span class="vers"><a href="../aprende/#latin-i">Ver las unidades →</a></span></div><div class="recurso2"><span>Un día en clase de Latín y de Griego</span><small class="prog-sub">Dos sesiones de muestra, pensadas para presentar las materias al alumnado de 3.º y 4.º de ESO.</small><span class="vers"><a href="../aprende/#undia">Latín →</a><a href="../aprende/#undia-griego">Griego →</a></span></div><div class="recurso2"><span>Juegos para el aula</span><small class="prog-sub">"¿De dónde viene esta palabra?", el alfabeto griego en cuatro minutos y "Escribe tu nombre en griego". Funcionan en la pantalla digital y en el móvil.</small><span class="vers"><a href="../aprende/#juego">Etimología →</a><a href="../aprende/#alfabeto">Alfabeto →</a><a href="../aprende/#nombre">Tu nombre →</a></span></div><div class="recurso2"><span>Enlaces recomendados</span><small class="prog-sub">Diccionarios, mitología, museos y conferencias, ordenados por temas.</small><span class="vers"><a href="../aprende/#enlaces">Ver los enlaces →</a></span></div></div>
     <h3 class="subrec" aria-level="2" id="documentos">Programaciones y orientación</h3>
     <div class="grid"><div class="recurso2"><span>Programaciones didácticas 2026-2027</span><small class="prog-sub">Latín de 4.º de ESO y Latín y Griego de Bachillerato, del diurno y del Bachillerato para personas adultas (semipresencial).</small><span class="vers"><a href="../programaciones/">Ver las programaciones →</a></span></div><div class="recurso2"><span>Para orientar al alumnado</span><small class="prog-sub">Páginas listas para enseñar en tutoría o enviar a las familias: qué se elige, salidas, ponderaciones y calculadora de nota.</small><span class="vers"><a href="../familias/">Familias →</a><a href="../4eso/">Latín de 4.º →</a><a href="../bachillerato/">Bachillerato →</a></span></div><div class="recurso2"><span>Charla para 4.º de ESO</span><small class="prog-sub">Presentación del Bachillerato de Humanidades para una tutoría, de 15 a 20 minutos, con tres actividades y notas para quien la da.</small><span class="vers"><a href="/descargas/charla-4-eso-bachillerato-humanidades.pptx" download>Descargar en PowerPoint →</a><a href="/descargas/charla-4-eso-bachillerato-humanidades.pdf" target="_blank" rel="noopener">Ver en PDF →<span class="vh"> (se abre en una pestaña nueva)</span></a></span></div><div class="recurso2"><span>Biblioteca de recursos del centro</span><small class="prog-sub">Fichas en PDF del departamento en la web del IES Sabinar.</small><span class="vers"><a href="https://www.ies-sabinar.com/recursos/10/latin-y-griego" target="_blank" rel="noopener">Abrir la Biblioteca →<span class="vh"> (se abre en una pestaña nueva)</span></a></span></div></div>
-    <div class="prof-nota">
-      <h3>Cómo usarlos</h3>
-      <p>Puedes usar estos materiales en tus clases y adaptarlos a tu alumnado. Si los compartes, te agradecemos que cites al Departamento de Latín y Griego del IES Sabinar.</p>
-      <p>Las traducciones son nuestras y las revisamos con frecuencia. Si ves un error o tienes una sugerencia, escríbenos: <a href="mailto:marcelolorente@correo.ies-sabinar.com">marcelolorente@correo.ies-sabinar.com</a>.</p>
+    <div class="prof-nota" id="uso">
+      <h3 aria-level="2">Cómo usarlos en clase</h3>
+      <p>Tres ideas orientativas:</p>
+      <ul>
+        <li><b>Un género literario.</b> Escucha con la clase el audio de un capítulo, leed el texto en pantalla o en PDF y terminad con las actividades que se corrigen solas.</li>
+        <li><b>Traducir por niveles.</b> Elige en el <a href="../pau/latin/banco-eutropio.html">banco de Eutropio</a> o en el <a href="../pau/banco-jenofonte.html">de Jenofonte</a> un nivel o una construcción gramatical. Los textos no llevan la solución: se corrigen en clase.</li>
+        <li><b>Comparar dos versiones.</b> En <a href="../pau/literatura/bestiario-de-esopo/">El monetario de Esopo</a>, sigue con tu grupo el recorrido de doce minutos: buscar "uvas" y comparar lo que cuentan Esopo y Babrio.</li>
+      </ul>
+      <h4 aria-level="3">Licencias y créditos</h4>
+      <p>Puedes usar estos materiales en tus clases. No todos tienen la misma licencia: antes de adaptarlos o volver a publicarlos, mira las condiciones y los créditos de cada uno. Si los compartes, cita al Departamento de Latín y Griego del IES Sabinar y las fuentes que indica cada página.</p>
+      <ul>
+        <li><b>Bancos de Eutropio y Jenofonte:</b> CC BY-SA 4.0, como indica cada página.</li>
+        <li><b>Textos literarios de la PAU:</b> pueden usarse en clase citando la fuente, como indica cada página.</li>
+        <li><b>Libros de literatura y monetario:</b> los textos antiguos, las fotografías y las ilustraciones llevan su propia fuente y licencia, junto a cada pieza o en el apartado de créditos.</li>
+      </ul>
+      <p class="bib-cred cred">Imágenes de esta página, recortadas: maestro con una tablilla, copa de Duris, h. 480 a. C. (Berlín), foto de <a href="https://commons.wikimedia.org/wiki/File:Douris_Man_with_wax_tablet.jpg" target="_blank" rel="noopener">Pottery Fan<span class="vh"> (se abre en una pestaña nueva)</span></a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es" target="_blank" rel="noopener">CC BY-SA 3.0<span class="vh"> (se abre en una pestaña nueva)</span></a>, igual que el recorte. Moneda de la zorra: recreación artística actual, hecha con inteligencia artificial (ChatGPT), no es una pieza antigua, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-NC-SA<span class="vh"> (se abre en una pestaña nueva)</span></a>.</p>
+      <p>Revisamos los textos y las traducciones con frecuencia. Si ves un error o tienes una sugerencia, escríbenos: <a href="mailto:marcelolorente@correo.ies-sabinar.com">marcelolorente@correo.ies-sabinar.com</a>.</p>
     </div>
   </div>
 </section>
