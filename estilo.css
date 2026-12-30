@@ -944,3 +944,10 @@ header.top nav .nv-lista a:hover{text-decoration:underline;text-underline-offset
   header.top.js-menu:not(.abierto) nav>a.nv-fam,header.top.js-menu:not(.abierto) nav>a.nv-alu{font-size:13px}
 }
 @media (max-width:480px){main[id],main section[id]{scroll-margin-top:112px!important}main :not(section)[id]{scroll-margin-top:122px!important}}
+
+/* Con el teclado, lo enfocado no se queda debajo de la cabecera fija ni a la espera del desplazamiento suave */
+main :is(a,button,input,select,textarea,summary,video,audio,[tabindex]):focus-visible,footer a:focus-visible{scroll-margin-top:185px!important;scroll-margin-bottom:12px}
+html:has(:focus-visible),html:has(:is(audio,video):focus){scroll-behavior:auto}
+/* Al saltar a un apartado en móvil y tableta, el título queda entero bajo la cabecera */
+@media (max-width:860px){main :not(section)[id]{scroll-margin-top:184px!important}}
+@media (max-width:480px){main[id],main section[id]{scroll-margin-top:122px!important}main :not(section)[id]{scroll-margin-top:160px!important}}

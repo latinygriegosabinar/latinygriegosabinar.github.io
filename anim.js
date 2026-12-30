@@ -19,6 +19,15 @@
   document.addEventListener('keydown',function(e){
     if(e.key==='Escape' && cab.classList.contains('abierto')){ poner(false); b.focus(); }
   });
+  /* Teclado: al salir del menú, se cierra (abierto tapaba la página), y lo enfocado nunca queda bajo la cabecera */
+  function despeja(){
+    var e=document.activeElement, r, tope;
+    if(!e || e===document.body || cab.contains(e) || getComputedStyle(cab).position!=='sticky') return;
+    if(cab.classList.contains('abierto')) poner(false);
+    r=e.getBoundingClientRect(); tope=cab.getBoundingClientRect().bottom+12;
+    if(r.top<tope && r.height<innerHeight-tope) window.scrollBy({top:r.top-tope,behavior:'instant'});
+  }
+  document.addEventListener('keydown',function(e){ if(e.key==='Tab') setTimeout(despeja,0); });
 })();
 
 /* Acceso al buscador en la cabecera de todas las páginas. En el móvil, con el menú cerrado, queda solo la lupa. */
