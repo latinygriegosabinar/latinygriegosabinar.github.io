@@ -25,7 +25,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HighSchool","name":"IES Sabinar","url":"https://www.ies-sabinar.com/","telephone":"+34950156783","address":{"@type":"PostalAddress","streetAddress":"C/ Pío Baroja, 1","postalCode":"04740","addressLocality":"Roquetas de Mar","addressRegion":"Almería","addressCountry":"ES"},"department":{"@type":"EducationalOrganization","name":"Departamento de Latín y Griego del IES Sabinar","url":"https://latinygriegosabinar.github.io/","description":"Latín en 4.º de ESO, Bachillerato de Humanidades (Latín y Griego) y Bachillerato semipresencial para personas adultas."}}</script>
 <link rel="preload" href="fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilo.css?v=20261229">
+<link rel="stylesheet" href="estilo.css?v=20261230">
 <style>
 /* Aviso con la próxima fecha importante */
 .aviso-f{background:#FBF4E6;color:#2A211B;padding:18px 0;border-top:3px double var(--ocre);border-bottom:3px double var(--ocre)}
@@ -41,17 +41,6 @@
 .aviso-f .af-cd b{font-family:var(--serif);font-size:38px;font-weight:600}
 .aviso-f .af-cd small{font-size:12.5px;margin-top:3px;max-width:9em;line-height:1.2}
 @media (max-width:620px){.aviso-f .af-et{white-space:normal;font-size:22px}.aviso-f .af-txt{font-size:16px;flex-basis:100%}}
-/* Novedades destacadas: crónica del cine y música Antes de la flecha */
-.destaca{background:#182C4A;color:#F4EBDC;padding:20px 0;border-bottom:3px double var(--ocre)}
-.destaca .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
-.destaca .dc-img{width:250px;height:auto;border:1px solid var(--ocre)}
-.destaca .dc-txt{flex:1 1 380px;margin:0;font-size:17px;line-height:1.45}
-.destaca .dc-et{display:block;font-family:var(--sc);letter-spacing:.14em;color:var(--ocre);font-size:17px}
-.destaca .dc-tit{display:block;font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.15;color:#FFF8EC;margin:2px 0 4px}
-.destaca .dc-g{color:var(--ocre);font-weight:400}
-.destaca .dc-btn{display:inline-block;background:var(--ocre);color:#182C4A;text-decoration:none;font-weight:600;padding:10px 20px;border-radius:999px;font-size:15.5px;white-space:nowrap}
-.destaca .dc-btn:hover{background:#E0AE57;color:#182C4A}
-.destaca a:focus-visible{outline:3px solid #FFF8EC;outline-offset:2px}
 /* Clásicos del futuro: tres tarjetas de la biblioteca digital */
 .clasicos{background:#F7EFDF;padding:27px 0 22px;border-bottom:3px double var(--ocre)}
 .cl-cab{display:flex;align-items:center;gap:18px;margin-bottom:17px}
@@ -73,32 +62,37 @@
 @media (max-width:860px){.cl-tres{grid-template-columns:1fr}.cl-cab h2{font-size:30px}.cl-tj img{width:92px}}
 @media (max-width:480px){.cl-cab{flex-wrap:wrap;gap:2px 14px}.cl-cab p{order:3;flex-basis:100%}}
 @media (max-width:359px){.cl-tj{gap:12px;padding:16px 10px}.cl-tj img{width:72px}.cl-et{letter-spacing:.05em}}
-.destaca .wrap+.wrap{margin-top:18px;padding-top:18px;border-top:1px solid rgba(201,146,58,.55)}
-@media (max-width:620px){.destaca .dc-img{width:100%}.destaca .dc-tit{font-size:26px}.destaca .dc-txt{font-size:16px;flex-basis:100%}}
-/* Bloque "Ciencias y Humanidades": Fabiola Gianotti, Alessio Figalli, Ashish George y Juan José Barcia Goyanes */
-.cyh{margin-top:44px}
+/* Bloque "Ciencias y Humanidades": cuatro perfiles compactos y, en Medicina, el vídeo de Carlos Escobar */
+.cyh{margin-top:44px;padding:0 0 1px}
 .cyh>h3{font-size:clamp(27px,3vw,34px);color:var(--rojo-osc)}
 .cyh-ent{margin-top:8px;font-size:18px}
-.cyh-tjs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px;margin-top:20px}
-/* En escritorio, dos filas de dos y, bajo cada una, sitio para sus desplegables */
-.cyh-tj{background:#FBF6EE;border:1px solid var(--ocre);border-top:4px solid var(--rojo);padding:20px 24px;display:grid;grid-row:1;grid-template-columns:210px minmax(0,1fr);grid-template-rows:auto auto 1fr auto auto;gap:0 22px;justify-items:start;overflow-wrap:anywhere}
-.cyh-f2{grid-row:3;margin-top:22px}
-.cyh-tj>*{grid-column:2}
-.cyh-tj>.cyh-foto{grid-column:1;grid-row:1 / span 3;width:100%;margin:0}
-.cyh-tj>.btn,.cyh-tj>.cyh-pie-tj{grid-column:1 / -1}
-.cyh-foto img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:1px solid var(--ocre)}
-.cyh-foto figcaption{padding:8px 0 0;font-size:14px;line-height:1.4;color:#5A4A35}
-.cyh-tj>.cyh-mat{font-family:var(--sc);font-size:21px;line-height:1.3;letter-spacing:.12em;color:var(--ocre-osc);margin:0 0 2px}
-.cyh-tj h4{font-family:var(--serif);font-weight:600;font-size:27px;line-height:1.1;color:var(--rojo-osc);margin:0 0 8px}
-.cyh-tj>p{font-size:16.5px;line-height:1.55}
-.cyh-tj .btn{border:0;cursor:pointer;font-family:var(--sans);line-height:1.35;margin-top:18px;width:100%;padding:12px 10px;font-size:16px;display:flex;align-items:center;justify-content:center;text-align:center}
-.cyh-tj .btn[hidden],.cyh-video[hidden],.cyh-testi[hidden],.cyh-cerrar[hidden]{display:none}
-.cyh-pie-tj{margin-top:12px;font-size:15px;line-height:1.5;color:#5A4A35}
-.cyh-tj:not(.cyh-f2) .cyh-pie-tj{min-height:3em}
-.cyh-video,.cyh-testi{grid-column:1 / -1;width:100%;max-width:800px;margin:22px auto 0;scroll-margin-bottom:16px}
-.cyh-video{grid-row:2}
-.cyh-testi{grid-row:4;background:#FBF6EE;border:1px solid var(--ocre);border-left:5px solid var(--rojo);padding:20px 26px 22px}
-#cyh-barcia{grid-row:5}
+/* En escritorio, los cuatro en fila y, debajo, sitio para lo que se despliega */
+.cyh-tjs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 16px;margin-top:20px}
+.cyh-tj,.cyh-esc{background:#FBF6EE;border:1px solid var(--ocre);border-top:4px solid var(--rojo);overflow-wrap:anywhere}
+.cyh-tj{grid-row:1;padding:14px 16px 16px;display:flex;flex-direction:column}
+.cyh-foto{margin:0 0 10px}
+.cyh-foto img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border:1px solid var(--ocre)}
+.cyh-foto figcaption{padding:6px 0 0;font-size:13.5px;line-height:1.35;color:#5A4A35}
+@media (min-width:1001px){.cyh-foto figcaption{min-height:calc(4.05em + 6px)}}
+.cyh-mat{font-family:var(--sc);font-size:19px;line-height:1.25;letter-spacing:.09em;color:var(--ocre-osc);margin:0 0 2px}
+.cyh-tj h4,.cyh-esc h4{font-family:var(--serif);font-weight:600;font-size:25px;line-height:1.1;color:var(--rojo-osc);margin:0 0 6px}
+.cyh-tj>p:not(.cyh-mat),.cyh-esc p:not(.cyh-mat):not(.cyh-pie-tj){font-size:16px;line-height:1.5}
+.cyh .btn{border:0;cursor:pointer;font-family:var(--sans);line-height:1.3;font-size:16px;padding:12px 10px}
+.cyh .btn-borde{border:1.5px solid var(--rojo)}
+.cyh-tj .btn{margin-top:auto;width:100%;min-height:46px;display:flex;align-items:center;justify-content:center;text-align:center}
+.cyh-tj>p:not(.cyh-mat){margin-bottom:14px}
+.cyh-tj .btn[hidden],.cyh-esc .btn[hidden],.cyh-video[hidden],.cyh-testi[hidden],.cyh-cerrar[hidden]{display:none}
+.cyh-pie-tj{margin-top:10px;font-size:14px;line-height:1.45;color:#5A4A35}
+@media (min-width:1001px){.cyh-tj .cyh-pie-tj{min-height:4.4em}}
+.cyh-esc{grid-column:1 / -1;grid-row:5;margin-top:16px;padding:16px 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 30px;align-items:center}
+.cyh-esc h4 i{font-weight:500}
+.cyh-esc-b{text-align:center}
+.cyh-esc .btn{width:100%;min-height:46px;padding:12px 20px}
+.cyh-esc .cyh-pie-tj{margin-top:8px}
+.cyh-esc .cyh-esc-cr{grid-column:1 / -1;margin-top:0}
+.cyh-video,.cyh-testi{grid-column:1 / -1;width:100%;max-width:800px;margin:20px auto 4px;scroll-margin-bottom:16px}
+#cyh-video{grid-row:2}#cyh-testi{grid-row:3}#cyh-barcia{grid-row:4}#cyh-video-e{grid-row:6}
+.cyh-testi{background:#FBF6EE;border:1px solid var(--ocre);border-left:5px solid var(--rojo);padding:20px 26px 22px}
 .cyh-video .video-caja{margin:12px 0 0;max-width:none;aspect-ratio:auto}
 .cyh-video iframe{position:static;display:block;height:auto;aspect-ratio:16/9}
 .cyh-video .video-cred{margin-top:8px}
@@ -119,7 +113,7 @@
 .cyh-cred{margin-top:12px;font-size:13px;line-height:1.5;color:#5A4A35}
 .cyh-cred a{color:inherit}
 /* Acceso a los seis retos */
-.cyh-retos{margin:30px 6px 24px;background:var(--rojo);color:#F6E7D2;border:1.5px solid var(--ocre);outline:6px solid var(--rojo);padding:22px 24px 24px}
+.cyh-retos{margin:26px 6px 22px;background:var(--rojo);color:#F6E7D2;border:1.5px solid var(--ocre);outline:6px solid var(--rojo);padding:20px 24px 22px}
 .cyh-retos h4{font-family:var(--serif);font-weight:600;font-size:clamp(26px,2.8vw,33px);line-height:1.12;color:#FFF8EC;margin:0 0 6px}
 .cyh-retos p{font-size:17.5px;line-height:1.45;max-width:none}
 .cyh-retos ul{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
@@ -129,32 +123,78 @@
 .cyh-retos li a:hover{background:#fff}
 .cyh .cyh-retos li a:focus-visible{outline:3px solid #FFF8EC;outline-offset:2px}
 .cyh-juega{font-weight:600}.cyh-testi .cyh-juega{margin:0 0 14px}
-.cyh{padding:0 0 1px}
-@media (max-width:1000px){.cyh-tj:not(.cyh-f2) .cyh-pie-tj{min-height:0}.cyh-tjs{grid-template-columns:minmax(0,1fr);gap:16px}.cyh-tj,.cyh-video,.cyh-testi,#cyh-barcia{grid-row:auto;margin-top:0}
-.cyh-tj{grid-template-columns:230px minmax(0,1fr);column-gap:24px;grid-template-rows:none}.cyh-tj>.cyh-foto{grid-row:1 / span 6}.cyh-foto img{aspect-ratio:3/2}.cyh-tj>.btn,.cyh-tj>.cyh-pie-tj{grid-column:2}.cyh-tj .btn{width:auto;padding:13px 20px}}
-@media (max-width:620px){.cyh{margin-top:34px}.cyh-tj{padding:16px 18px 18px;grid-template-columns:112px minmax(0,1fr);column-gap:16px;grid-template-rows:auto auto 1fr}.cyh-tj>.cyh-foto{display:contents}.cyh-foto picture{grid-column:1;grid-row:1 / span 3}.cyh-foto img{width:112px;height:112px;aspect-ratio:1}.cyh-foto figcaption{grid-column:2;grid-row:3;padding:0;font-size:13.5px;align-self:start}.cyh-tj>.cyh-mat{grid-row:1;font-size:19px}.cyh-tj>.cyh-mat,.cyh-tj h4{overflow-wrap:anywhere}.cyh-tj h4{grid-row:2;font-size:25px;margin-bottom:4px}.cyh-tj>p:not(.cyh-mat),.cyh-tj>.btn,.cyh-tj>.cyh-pie-tj{grid-column:1 / -1}.cyh-tj>p:not(.cyh-mat){margin-top:12px}.cyh-tj .btn{width:100%;padding:13px 8px;font-size:15.5px}.cyh-testi{padding:18px 16px 18px}}
-@media (max-width:1000px){.cyh-retos ul{grid-template-columns:repeat(3,minmax(0,1fr))}.cyh-retos li a{min-height:84px}}
-@media (max-width:620px){.cyh-retos{padding:18px 12px}.cyh-retos ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}.cyh-retos li a{flex-direction:row;justify-content:flex-start;min-width:0;min-height:56px;padding:8px;gap:8px;font-size:15.5px;text-align:left}.cyh-retos svg{width:26px;height:26px;flex:none}}
-/* Móvil: menos aire entre líneas y márgenes, con el mismo contenido */
-@media (max-width:620px){.cyh-ent{font-size:17px;line-height:1.45}.cyh-tjs{gap:12px;margin-top:16px}.cyh-tj{padding:14px 14px 15px}.cyh-tj>.cyh-mat{font-size:18px;letter-spacing:.07em}.cyh-tj>p:not(.cyh-mat){font-size:16px;line-height:1.5;margin-top:10px}.cyh-tj .btn{margin-top:13px}.cyh-pie-tj{margin-top:9px;font-size:14.5px;line-height:1.45}.cyh-retos{margin:24px 6px 20px;padding:16px 12px}.cyh-retos p{font-size:16.5px;line-height:1.42}.cyh-retos ul{margin-top:12px}.cyh-pie{margin-top:12px}.cyh-cred{margin-top:8px;line-height:1.42}}
-@media (min-width:375px) and (max-width:620px){.cyh-retos ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.cyh-retos li a{flex-direction:column;justify-content:center;text-align:center;min-height:70px;gap:4px;padding:8px 0;font-size:14px}}
-@media (max-width:374px){.cyh-retos li a{flex-direction:column;justify-content:center;text-align:center;min-height:68px;gap:3px;padding:8px 3px;font-size:14.5px}}
-@media print{.cyh-tj button,.cyh-video,.cyh-testi button,.cien{display:none}.cyh-testi[hidden]{display:block}}
-/* Acceso a "Ciencias y Humanidades", bajo la cabecera de la portada */
-.cien{display:block;background:var(--rojo-osc);color:#F6E7D2;text-decoration:none;padding:16px 0}
-.cien:hover{background:#571610;color:#F6E7D2}
+/* Tableta: dos y dos */
+@media (max-width:1000px){.cyh-tjs{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
+.cyh-tjs>*{grid-row:auto!important;margin-top:0}
+.cyh-retos ul{grid-template-columns:repeat(3,minmax(0,1fr))}.cyh-retos li a{min-height:84px}}
+@media (min-width:621px) and (max-width:1000px){.cyh-tjs>.cyh-tj{order:1}.cyh-tjs>#cyh-video,.cyh-tjs>.cyh-testi{order:2}.cyh-tjs>.cyh-esc{order:3}.cyh-tjs>#cyh-video-e{order:4}}
+/* Móvil: la foto pequeña a la izquierda y el texto a su lado */
+@media (max-width:620px){.cyh{margin-top:34px}.cyh-ent{font-size:17px;line-height:1.45}
+.cyh-tjs{grid-template-columns:minmax(0,1fr);gap:10px;margin-top:14px}
+.cyh-tj{padding:12px;display:grid;grid-template-columns:80px minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:12px}
+.cyh-tj>.cyh-foto{display:contents}.cyh-foto picture{grid-column:1;grid-row:1 / span 3}
+.cyh-foto img{width:80px;height:80px;aspect-ratio:1}
+.cyh-foto figcaption{grid-column:2;grid-row:3;padding:0;font-size:13px;align-self:start}
+.cyh-tj>.cyh-mat{grid-column:2;grid-row:1;font-size:17px;letter-spacing:.06em}
+.cyh-tj h4{grid-column:2;grid-row:2;font-size:23px;margin-bottom:3px}
+.cyh-tj>p:not(.cyh-mat){grid-column:1 / -1;margin:7px 0 0;font-size:15.5px;line-height:1.42}
+.cyh-tj>.btn,.cyh-tj>.cyh-pie-tj{grid-column:1 / -1}
+.cyh-tj .btn{margin-top:9px;font-size:15.5px;min-height:44px;padding:9px 8px}
+.cyh-pie-tj{margin-top:7px;font-size:13.5px;line-height:1.4}.cyh-tj .cyh-pie-tj p{display:inline}.cyh-tj .cyh-pie-tj p+p::before{content:" · "}
+.cyh-esc{display:block;padding:12px}.cyh-esc .cyh-mat{font-size:17px;letter-spacing:.06em}.cyh-esc h4{font-size:23px}.cyh-esc p:not(.cyh-mat):not(.cyh-pie-tj){font-size:15.5px;line-height:1.42}.cyh-esc .btn{margin-top:9px;min-height:44px;padding:9px 8px;font-size:15.5px}
+.cyh-esc .cyh-pie-tj{margin-top:7px}.cyh-esc-b{text-align:left}
+.cyh-testi{padding:18px 16px}
+.cyh-retos{margin:20px 6px 18px;padding:14px 12px}.cyh-retos p{font-size:16.5px;line-height:1.42}.cyh-retos ul{gap:6px;margin-top:12px}.cyh-retos li a{min-height:70px;gap:4px;padding:8px 0;font-size:14px}.cyh-retos svg{width:26px;height:26px;flex:none}
+.cyh-pie{margin-top:12px}.cyh-cred{margin-top:8px;line-height:1.42}}
+@media (max-width:374px){.cyh-tj{grid-template-columns:76px minmax(0,1fr);column-gap:10px}.cyh-foto img{width:76px;height:76px}.cyh-retos ul{grid-template-columns:repeat(2,minmax(0,1fr))}.cyh-retos li a{min-height:62px;font-size:14.5px}}
+@media print{.cyh-tj button,.cyh-esc button,.cyh-video,.cyh-testi button,.cien{display:none}.cyh-testi[hidden]{display:block}}
+/* Acceso a "Ciencias y Humanidades" y a los retos, con dos botones */
+.cien{background:var(--rojo-osc);color:#F6E7D2;padding:16px 0}
 .cien .wrap{display:flex;align-items:center;gap:12px 24px}
 .cien-fotos{display:flex;flex:none}
 .cien-fotos img{width:66px;height:66px;border-radius:50%;box-shadow:0 0 0 2px var(--rojo-osc),0 0 0 3.5px #D9A650}
 .cien-fotos img+img{margin-left:-14px}
-.cien-txt{flex:1;font-size:18px;line-height:1.4}
+.cien-txt{flex:1;margin:0;font-size:18px;line-height:1.4}
 .cien-txt b{display:block;font-family:var(--serif);font-size:clamp(25px,2.6vw,31px);font-weight:600;line-height:1.15;color:#fff}
-.cien-ir{flex:none;background:var(--ocre);color:var(--negro);font-weight:600;font-size:16px;padding:11px 18px;border-radius:2px}
-.cien:hover .cien-ir{background:#E0AA52}
-.cien:focus-visible{outline:3px solid #F0C98A;outline-offset:-6px}
-@media (max-width:359px){.cyh-tj{grid-template-columns:88px minmax(0,1fr);column-gap:12px}.cyh-foto img{width:88px;height:88px}.cyh-tj>.cyh-mat{font-size:17px;letter-spacing:.06em}}
-@media (max-width:900px){.cien-fotos img{width:54px;height:54px}.cien-txt{font-size:17px}.cien-ir{white-space:nowrap}}
-@media (max-width:760px){.cien .wrap{flex-wrap:wrap;gap:12px 16px}.cien-txt{flex:1 1 100%;order:-1}.cien-fotos img{width:46px;height:46px}.cien-ir{flex:1;text-align:center;padding:11px 10px}}
+.cien-bts{flex:none;display:flex;gap:10px;margin:0}
+.cien-ir{display:flex;align-items:center;justify-content:center;min-height:46px;background:var(--ocre);color:var(--negro);font-weight:600;font-size:16px;line-height:1.25;text-align:center;text-decoration:none;padding:9px 18px;border:1.5px solid var(--ocre);border-radius:2px}
+.cien-ir:hover{background:#E0AA52;color:var(--negro)}
+.cien-reto{background:transparent;color:#FFF8EC}
+.cien-ir:focus-visible{outline:3px solid #FFF8EC;outline-offset:2px}
+@media (max-width:1100px){.cien .wrap{flex-wrap:wrap}.cien-txt{flex:1 1 300px}.cien-bts{flex:1 1 100%}.cien-ir{flex:1}.cien-fotos img{width:54px;height:54px}}
+@media (max-width:620px){.cien .wrap{gap:10px 14px}.cien-fotos img{width:40px;height:40px}.cien-txt{flex:1 1 100%;order:-1;font-size:16.5px;line-height:1.35}.cien-fotos{display:none}.cien-ir{padding:7px 8px;font-size:15.5px}}
+/* Novedades, actividades y noticias, en un solo bloque */
+.noticias.ah{padding:48px 0 44px}
+.ah-dos{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px;margin-top:22px}
+.ah-gran{background:#182C4A;color:#F4EBDC;border:1px solid var(--ocre);display:flex;flex-direction:column}
+.ah-gran img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;border-bottom:4px solid var(--ocre)}
+.ah-c{padding:16px 20px 20px}
+.ah-et{font-family:var(--sc);letter-spacing:.08em;color:#E7B864;font-size:17px;line-height:1.3;margin:0}
+.ah-gran h3{font-size:30px;line-height:1.1;color:#FFF8EC;margin:3px 0 6px}
+.ah-gran .ah-c>p:not(.ah-et){font-size:16.5px;line-height:1.48}
+.ah-gran .btn{display:inline-block;margin-top:14px}
+.ah-gran a:focus-visible{outline:3px solid #FFF8EC;outline-offset:2px}
+.ah-lista{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.ah-lista li{margin:0;flex:1;display:flex}
+.ah-lista li a{flex:1;display:flex;align-items:center;gap:14px;padding:10px 14px 10px 10px;background:#FBF6EE;border:1px solid var(--ocre);color:var(--tinta);text-decoration:none}
+.ah-lista li a:hover{background:#fff}.ah-lista li a:hover b{text-decoration:underline;text-underline-offset:3px}
+.ah-lista img{flex:none;width:120px;height:80px;object-fit:cover}
+.ah-lista small{display:block;font-size:13px;line-height:1.35;color:#5A4A35}
+.ah-lista b{display:block;font-family:var(--serif);font-weight:600;font-size:22px;line-height:1.12;color:var(--rojo-osc);margin:1px 0 3px}
+.ah-d{display:block;font-size:15px;line-height:1.38}
+.ah-lista .ah-todas{flex:none}.ah-lista .ah-todas a{justify-content:center;min-height:46px;font-weight:600;color:var(--rojo)}
+.ah-act{margin-top:16px;border:1px solid var(--ocre);background:#FBF6EE}
+.ah-act>summary{cursor:pointer;padding:13px 18px;font-weight:600;color:var(--rojo)}
+.ah-act>summary span{font-weight:400;color:#5A4A35}
+.ah-act>summary:focus-visible{outline:3px solid var(--rojo);outline-offset:2px}
+.ah-act .aula-fotos{margin:4px 18px 0}
+.ah-act .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px;margin:22px 18px 20px}
+.ah-act .tarjeta h3{font-size:26px}
+@media (max-width:860px){.ah-dos{grid-template-columns:minmax(0,1fr);gap:12px}}
+@media (max-width:620px){.noticias.ah{padding:36px 0 32px}.ah-c{padding:12px 14px 16px}.ah-gran h3{font-size:27px}.ah-gran .btn{display:block;text-align:center}.ah-lista li a{gap:12px;padding:8px 10px 8px 8px}.ah-lista img{width:84px;height:70px}.ah-lista b{font-size:20px}.ah-d{font-size:14.5px}.ah-act>summary{padding:12px 14px}.ah-act .aula-fotos,.ah-act .grid{margin-left:12px;margin-right:12px}}
+/* Móvil: la elección de curso, más junta */
+@media (max-width:620px){.elige .familia-banda{margin-top:18px}}
+@media (max-width:374px){.elige .cursos{grid-template-columns:repeat(2,minmax(0,1fr))}.elige .curso-tab{padding-left:8px;padding-right:6px;gap:8px}.elige .ct-t{font-size:14px;overflow-wrap:anywhere}.alumnos-banda{gap:12px}.alumnos-banda .ab-buho{width:64px;height:64px}.alumnos-banda .ab-buho img{height:54px}}
 /* Fichas por curso: estas dos imágenes van más altas, para que se vea bien el motivo */
 .pc-img.entera img{height:clamp(220px,32vw,400px)}
 </style>
@@ -237,53 +277,11 @@
   <div class="greca zocalo" aria-hidden="true"></div>
 </section>
 
-<a class="cien" href="#ciencias-y-clasicas"><span class="wrap">
-  <span class="cien-fotos" aria-hidden="true"><img src="ciencias-gianotti-336.webp" width="66" height="66" loading="lazy" decoding="async" alt=""><img src="ciencias-figalli-336.webp" width="66" height="66" loading="lazy" decoding="async" alt=""><img src="ciencias-medicina-336.webp" width="66" height="66" loading="lazy" decoding="async" alt=""><img src="ciencias-barcia-480.webp" width="66" height="66" loading="lazy" decoding="async" alt=""></span>
-  <span class="cien-txt"><b>¿Quieres estudiar Ciencias?</b> Descubre qué pueden aportarte el latín y el griego.</span>
-  <span class="cien-ir">Ver historias <span aria-hidden="true">→</span></span>
-</span></a>
-
-<aside class="aviso-f" id="fechas" aria-label="Próxima fecha importante">
-  <div class="wrap">
-    <span class="af-et" id="af-et">Fechas para apuntarte</span>
-    <p class="af-txt"><span id="af-txt"><b>En marzo</b> se pide plaza si vienes de otro centro, <b>antes de acabar el curso</b> eliges materias en tu instituto y <b>del 1 al 10 de julio</b> es la matrícula.</span><span class="af-mas">Son las fechas habituales de cada curso. <a href="familias/#cuando">Ver todas las fechas</a></span></p>
-    <p class="af-cd" id="af-cd" hidden aria-live="off"><b id="af-n"></b><small id="af-u"></small></p>
-    <a class="af-btn" id="af-btn" href="bachillerato/#elegir">Cómo apuntarte</a>
-  </div>
-</aside>
-<script>
-(function(){var h=new Date(),f=(h.getMonth()+1)*100+h.getDate(),q=/[?&]fecha=(\d{3,4})/.exec(location.search);if(q)f=+q[1];
-var a;
-if(f>=901&&f<=1031)a=['Ahora: matrícula de personas adultas','Sigue abierto el <b>plazo extraordinario de matrícula</b> del Bachillerato semipresencial para personas adultas, mientras queden plazas.','adultos/','Bachillerato para adultos'];
-else if(f>=1101||f<=229)a=['Próxima fecha: marzo','<b>Del 1 al 31 de marzo</b> se pide plaza para hacer el Bachillerato de Humanidades en el IES Sabinar si vienes de otro centro. Si ya estudias aquí, elegirás tus materias antes de acabar el curso.','bachillerato/#elegir','Cómo apuntarte'];
-else if(f<=331)a=['Este mes: pide tu plaza','<b>Hasta el 31 de marzo</b> se pide plaza para hacer el Bachillerato de Humanidades en el IES Sabinar si vienes de otro centro. Si ya estudias aquí, elegirás tus materias antes de acabar el curso.','bachillerato/#elegir','Cómo apuntarte'];
-else if(f<=630)a=['Ahora: elige tus materias','Antes de acabar el curso te preguntarán qué quieres estudiar el año que viene: marca <b>Latín</b> en 4.º de ESO o el <b>itinerario de Humanidades</b> en Bachillerato. La matrícula es del 1 al 10 de julio.'+(f<=615?' <b>¿Eres adulto?</b> La plaza del Bachillerato semipresencial se pide del 1 al 15 de junio.':''),'#alumnos','¿Qué puedo elegir?'];
-else if(f<=710)a=['Ahora: matrícula abierta','<b>Del 1 al 10 de julio</b> es la matrícula, también la del Bachillerato para personas adultas. Marca Latín en 4.º de ESO o el itinerario de Humanidades en Bachillerato.','bachillerato/#elegir','Cómo apuntarte'];
-else a=['Próxima fecha: 1 de septiembre','El <b>1 de septiembre</b> se abre el plazo extraordinario de matrícula del Bachillerato semipresencial para personas adultas, solo si quedan plazas.','adultos/','Bachillerato para adultos'];
-var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;function dias(Y,M,D){return Math.round((Date.UTC(Y,M-1,D)-hoy)/864e5)}if(f>=1101)c=[dias(y+1,3,1),'para pedir plaza'];else if(f<=229)c=[dias(y,3,1),'para pedir plaza'];else if(f<=331)c=[dias(y,3,31)+1,'para pedir plaza'];else if(f<=630)c=[dias(y,7,1),'para la matrícula'];else if(f<=710)c=[dias(y,7,10)+1,'para matricularte'];if(c&&c[0]>0){var e=document.getElementById('af-cd'),ul=(f>=301&&f<=331||f>=701&&f<=710)&&c[0]==1;document.getElementById('af-n').textContent=ul?'Hoy':c[0];document.getElementById('af-u').textContent=ul?'último día '+c[1]:(c[0]==1?'día ':'días ')+c[1];e.setAttribute('aria-label',e.textContent);e.hidden=false}document.getElementById('af-et').textContent=a[0];document.getElementById('af-txt').innerHTML=a[1];var b=document.getElementById('af-btn');b.href=a[2];b.textContent=a[3];})();
-</script>
-<section class="clasicos" id="clasicos-del-futuro" aria-labelledby="clasicos-t">
-  <div class="wrap">
-    <div class="cl-cab"><h2 id="clasicos-t">Clásicos del futuro</h2><p>Biblioteca digital</p></div>
-    <div class="cl-tres">
-      <a class="cl-tj" href="pau/literatura/"><img src="clasicos-literatura-240.jpg" width="240" height="240" loading="lazy" decoding="async" alt=""><div><p class="cl-et">Griego II · Latín II</p><h3>Literatura clásica</h3><p>Doce libros ilustrados con audio, lecturas y ejercicios.</p><span class="cl-ir">Explorar los libros <span aria-hidden="true">→</span></span></div></a>
-      <a class="cl-tj" id="homero" href="homero/"><img src="clasicos-homero-240.jpg" width="240" height="240" loading="lazy" decoding="async" alt=""><div><p class="cl-et">El viaje de Ulises</p><h3>El mundo de Homero</h3><p>Héroes, arte y relatos de los regresos de Troya.</p><span class="cl-ir">Seguir el viaje <span aria-hidden="true">→</span></span></div></a>
-      <a class="cl-tj" href="pau/literatura/bestiario-de-esopo/"><img src="clasicos-esopo-240.jpg" width="240" height="240" loading="lazy" decoding="async" alt=""><div><p class="cl-et">Bestiario interactivo</p><h3>El monetario de Esopo</h3><p>Dieciocho animales y 55&nbsp;fábulas dramatizadas.</p><span class="cl-ir">Escuchar las fábulas <span aria-hidden="true">→</span></span></div></a>
-    </div>
-    <p class="cl-cred cred">Imágenes, recortadas: maestro con una tablilla, copa de Duris, h. 480 a. C. (Berlín), foto de <a href="https://commons.wikimedia.org/wiki/File:Douris_Man_with_wax_tablet.jpg" target="_blank" rel="noopener">Pottery Fan<span class="vh"> (se abre en una pestaña nueva)</span></a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es" target="_blank" rel="noopener">CC BY-SA 3.0<span class="vh"> (se abre en una pestaña nueva)</span></a>, igual que el recorte. Odiseo ante las sirenas, estamnos ático, h. 480-470 a. C. (Museo Británico), foto de <a href="https://commons.wikimedia.org/wiki/File:Odysseus_Sirens_BM_E440_n2.jpg" target="_blank" rel="noopener">Jastrow<span class="vh"> (se abre en una pestaña nueva)</span></a>, dominio público. Moneda de la zorra: recreación artística actual, hecha con inteligencia artificial (ChatGPT), no es una pieza antigua, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-NC-SA<span class="vh"> (se abre en una pestaña nueva)</span></a>.</p>
-  </div>
-</section>
 <section id="elige" class="elige">
   <div class="wrap">
     <p class="eyebrow">Empieza por aquí</p>
     <h2>¿Qué puedes elegir con nosotros?</h2>
     <p class="elige-intro">Información clara para las familias y para los alumnos, en un minuto.</p>
-
-    <a class="familia-banda" href="familias/">
-      <span class="fb-icono" aria-hidden="true"><svg viewBox="0 0 48 48" width="48" height="48"><circle cx="17" cy="13" r="6"/><circle cx="33" cy="15" r="5"/><path d="M5 40c0-8 5.5-14 12-14s12 6 12 14z"/><path d="M27 40c.5-6 3-11 6-11s8.5 4 9.5 11z"/></svg></span>
-      <span class="fb-txt"><span class="fb-eti">Madres, padres y familias</span><b>Información para las familias: qué puede elegir su hijo o hija, cuándo y por qué le conviene</b><span class="fb-sub">Optativas de la ESO, Bachillerato de Humanidades, matrícula y PAU, explicado sin tecnicismos.</span></span>
-      <span class="fb-ir" aria-hidden="true">Ver la información →</span>
-    </a>
 
     <div class="alumnos-banda" id="alumnos">
       <span class="ab-buho"><picture><source type="image/webp" srcset="mochuelo-romano-240.webp"><img src="mochuelo-romano-240.png" width="186" height="240" alt="El mochuelo del instituto vestido de romano"></picture></span>
@@ -327,7 +325,7 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
         <div class="pc-cab"><span class="pc-de">Estoy en 4.º de ESO</span><span class="pc-flecha" aria-hidden="true">→</span><span class="pc-a">Elige el <b>Bachillerato de Humanidades</b></span></div>
         <div class="pc-cuerpo">
           <div><h4>Qué es</h4><p>El itinerario de Humanidades, con <b>Latín I y Griego I</b> en 1.º. Las dos empiezan desde cero: no hace falta haber cursado Latín en 4.º. Leerás a los autores que inventaron la historia, la filosofía, el teatro y la democracia.</p></div>
-          <div><h4>Por qué te conviene</h4><ul><li>No te cierra ninguna puerta: con el Bachillerato y la PAU puedes estudiar cualquier grado.</li><li>Latín II o Griego II suben la nota de admisión en 120 grados y dobles grados de Andalucía: Derecho, Educación, Periodismo, Historia, ADE, Turismo…</li><li>En la PAU de 2026 nuestro alumnado sacó de media un <b>8,58 en Griego II</b> y un <b>8,14 en Latín II</b>.</li></ul></div>
+          <div><h4>Por qué te conviene</h4><ul><li>Con el Bachillerato y la PAU puedes pedir plaza en cualquier grado. Si piensas en uno de Ciencias o de Salud, mira antes qué materias ponderan en él.</li><li>Latín II o Griego II pueden subir tu nota de admisión en 120 grados y dobles grados de Andalucía, según las ponderaciones aprobadas para 2027-2028: Derecho, Educación, Periodismo, Historia, ADE, Turismo…</li><li>En la PAU de 2026 nuestro alumnado sacó de media un <b>8,58 en Griego II</b> y un <b>8,14 en Latín II</b>.</li></ul></div>
           <div class="pc-hacer"><h4>Qué tienes que hacer</h4><p>Antes de acabar 4.º, <b>marca el itinerario de Humanidades</b>. Si estudias en otro centro y quieres venir al IES Sabinar, pide plaza del 1 al 31 de marzo. La matrícula es del 1 al 10 de julio.</p></div>
         </div>
         <p class="pc-despues"><span>Y después:</span> Latín II y Griego II en 2.º, la PAU y la universidad</p>
@@ -358,44 +356,12 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
         <div class="pc-botones"><a class="btn btn-rojo" href="adultos/">Todo sobre el Bachillerato para adultos</a><a class="btn btn-borde" href="/descargas/alumnado-5-soy-adulto.pdf" target="_blank" rel="noopener">Ficha (PDF)<span class="vh"> (se abre en una pestaña nueva)</span></a></div>
       </div>
     </div>
+    <a class="familia-banda" href="familias/">
+      <span class="fb-icono" aria-hidden="true"><svg viewBox="0 0 48 48" width="48" height="48"><circle cx="17" cy="13" r="6"/><circle cx="33" cy="15" r="5"/><path d="M5 40c0-8 5.5-14 12-14s12 6 12 14z"/><path d="M27 40c.5-6 3-11 6-11s8.5 4 9.5 11z"/></svg></span>
+      <span class="fb-txt"><span class="fb-eti">Madres, padres y familias</span><b>Información para las familias: qué puede elegir su hijo o hija, cuándo y por qué le conviene</b><span class="fb-sub">Optativas de la ESO, Bachillerato de Humanidades, matrícula y PAU, explicado sin tecnicismos.</span></span>
+      <span class="fb-ir" aria-hidden="true">Ver la información →</span>
+    </a>
     <p class="elige-dudas">¿Dudas? Escríbenos a <a href="mailto:marcelolorente@correo.ies-sabinar.com">marcelolorente@correo.ies-sabinar.com</a> o a <a href="mailto:almudenarodriguez@correo.ies-sabinar.com">almudenarodriguez@correo.ies-sabinar.com</a>, llama al <a href="tel:+34950156783">950 156 783</a> o pregunta a tu tutor o tutora y al Departamento de Orientación.</p>
-  </div>
-</section>
-
-<aside class="destaca" id="novedad" aria-label="Novedades">
-  <div class="wrap">
-    <a href="odisea-en-el-cine/" tabindex="-1" aria-hidden="true"><img class="dc-img" src="banda-cine-800.jpg" width="800" height="400" decoding="async" alt=""></a>
-    <p class="dc-txt"><span class="dc-et">Novedad · Crónica de la salida</span><span class="dc-tit">Fuimos al cine con Ulises</span>Casi cien alumnos del IES Sabinar y del IES Turaniana vimos <i>La Odisea</i> de Christopher Nolan. Mira las fotos y el vídeo de la salida, y descubre quién fue Homero, cómo es Odiseo y qué ha hecho la película con el poema.</p>
-    <a class="dc-btn" href="odisea-en-el-cine/">📷 Ver las fotos y el vídeo</a>
-  </div>
-  <div class="wrap">
-    <img class="dc-img" src="antes-de-la-flecha/banda-vaso-800.jpg" width="800" height="400" loading="lazy" decoding="async" alt="">
-    <p class="dc-txt"><span class="dc-et">Novedad · Música del departamento</span><span class="dc-tit">Antes de la flecha · <span class="dc-g" lang="grc">Πρὶν βαλεῖν</span></span>El canto del arco de Odiseo, en una pieza breve para piano y cuerda inspirada en la <i>Odisea</i>. Llévatela gratis al móvil como tono de llamada, de notificación o de despertador.</p>
-    <a class="dc-btn" href="antes-de-la-flecha/">🎵 Escúchala y descárgala</a>
-  </div>
-</aside>
-
-<!-- Copia de los dos paneles laterales de la portada: solo se ve en el móvil (debajo de "¿Qué puedes elegir?"). Si se cambia un panel, cambiar también el otro. -->
-<section class="pared pared-movil" aria-label="Las palabras tienen historia">
-  <div class="wrap">
-    <div class="lateral juan">
-      <span class="palabra" lang="grc">Ἐν ἀρχῇ ἦν ὁ λόγος</span>
-      <span class="palabra latina" lang="la">In principio erat Verbum</span>
-      <hr>
-      <small class="trad">"En el principio era la Palabra"</small>
-      <small>(Jn 1, 1)</small>
-      <figure class="lat-img"><img src="arte-pez-lucina.jpg" width="900" height="565" loading="lazy" alt="Un pez que lleva sobre el lomo una cesta de panes, pintura de la cripta de Lucina en las catacumbas de San Calixto">
-        <figcaption>El pez y los panes: cripta de Lucina, catacumbas de San Calixto (Roma), s. II. <span lang="grc">ΙΧΘΥΣ</span>, "pez": Jesucristo, Hijo de Dios, Salvador. Copia de J. Wilpert, <a href="https://commons.wikimedia.org/wiki/File:Loaves_and_fish,_Crypt_of_Lucina,_Catacomb_of_Callistus,_2nd_century_AD,_from_the_from_the_book_Die_Malereien_der_Katakomben_Roms,_plate_28.jpg" target="_blank" rel="noopener" style="color:inherit">dominio público<span class="vh"> (se abre en una pestaña nueva)</span></a>.</figcaption>
-      </figure>
-    </div>
-    <div class="lateral escuela">
-      <span class="palabra">historia</span><small><span lang="grc">ἱστορία</span>, investigación</small>
-      <hr>
-      <span class="palabra" lang="la">schola</span><small><span lang="grc">σχολή</span>, tiempo libre</small>
-      <figure class="lat-img"><img src="arte-escuela-duris.jpg" width="446" height="460" loading="lazy" alt="Un maestro corrige una tablilla de cera ante su alumno: copa de Duris, hacia 480 a. C.">
-        <figcaption>En la escuela: copa de Duris, h. 480 a. C. (Berlín). Foto: <a href="https://commons.wikimedia.org/wiki/File:Douris_Man_with_wax_tablet.jpg" target="_blank" rel="noopener" style="color:inherit">Pottery Fan<span class="vh"> (se abre en una pestaña nueva)</span></a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 3.0<span class="vh"> (se abre en una pestaña nueva)</span></a>.</figcaption>
-      </figure>
-    </div>
   </div>
 </section>
 
@@ -410,9 +376,49 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
   });
   var h=location.hash.slice(1);
   if(h.indexOf('estoy-')===0&&document.getElementById(h)){abrir(h);document.getElementById('elige').scrollIntoView();}
+  /* En el móvil no se abre ninguna ficha hasta que se elige curso: así no hay que atravesarla para seguir. */
+  else if(matchMedia('(max-width:860px)').matches){tabs.forEach(function(t,i){t.setAttribute('aria-selected',false);t.tabIndex=i?-1:0;document.getElementById(t.getAttribute('aria-controls')).hidden=true;});}
   else abrir('estoy-4eso');
 })();
 </script>
+
+<div class="cien" role="group" aria-labelledby="cien-t"><div class="wrap">
+  <span class="cien-fotos" aria-hidden="true"><img src="ciencias-gianotti-336.webp" width="66" height="66" loading="lazy" decoding="async" alt=""><img src="ciencias-figalli-336.webp" width="66" height="66" loading="lazy" decoding="async" alt=""><img src="ciencias-medicina-336.webp" width="66" height="66" loading="lazy" decoding="async" alt=""><img src="ciencias-barcia-480.webp" width="66" height="66" loading="lazy" decoding="async" alt=""></span>
+  <p class="cien-txt"><b id="cien-t">¿Quieres estudiar Ciencias?</b> Descubre qué pueden aportarte el latín y el griego.</p>
+  <p class="cien-bts"><a class="cien-ir" href="#ciencias-y-clasicas">Conoce sus historias</a><a class="cien-ir cien-reto" href="retos/">Prueba uno de los seis retos</a></p>
+</div></div>
+
+<aside class="aviso-f" id="fechas" aria-label="Próxima fecha importante">
+  <div class="wrap">
+    <span class="af-et" id="af-et">Fechas para apuntarte</span>
+    <p class="af-txt"><span id="af-txt"><b>En marzo</b> se pide plaza si vienes de otro centro, <b>antes de acabar el curso</b> eliges materias en tu instituto y <b>del 1 al 10 de julio</b> es la matrícula.</span><span class="af-mas">Son las fechas habituales de cada curso. <a href="familias/#cuando">Ver todas las fechas</a></span></p>
+    <p class="af-cd" id="af-cd" hidden aria-live="off"><b id="af-n"></b><small id="af-u"></small></p>
+    <a class="af-btn" id="af-btn" href="bachillerato/#elegir">Cómo apuntarte</a>
+  </div>
+</aside>
+<script>
+(function(){var h=new Date(),f=(h.getMonth()+1)*100+h.getDate(),q=/[?&]fecha=(\d{3,4})/.exec(location.search);if(q)f=+q[1];
+var a;
+if(f>=901&&f<=1031)a=['Ahora: matrícula de personas adultas','Sigue abierto el <b>plazo extraordinario de matrícula</b> del Bachillerato semipresencial para personas adultas, mientras queden plazas.','adultos/','Bachillerato para adultos'];
+else if(f>=1101||f<=229)a=['Próxima fecha: marzo','<b>Del 1 al 31 de marzo</b> se pide plaza para hacer el Bachillerato de Humanidades en el IES Sabinar si vienes de otro centro. Si ya estudias aquí, elegirás tus materias antes de acabar el curso.','bachillerato/#elegir','Cómo apuntarte'];
+else if(f<=331)a=['Este mes: pide tu plaza','<b>Hasta el 31 de marzo</b> se pide plaza para hacer el Bachillerato de Humanidades en el IES Sabinar si vienes de otro centro. Si ya estudias aquí, elegirás tus materias antes de acabar el curso.','bachillerato/#elegir','Cómo apuntarte'];
+else if(f<=630)a=['Ahora: elige tus materias','Antes de acabar el curso te preguntarán qué quieres estudiar el año que viene: marca <b>Latín</b> en 4.º de ESO o el <b>itinerario de Humanidades</b> en Bachillerato. La matrícula es del 1 al 10 de julio.'+(f<=615?' <b>¿Eres adulto?</b> La plaza del Bachillerato semipresencial se pide del 1 al 15 de junio.':''),'#alumnos','¿Qué puedo elegir?'];
+else if(f<=710)a=['Ahora: matrícula abierta','<b>Del 1 al 10 de julio</b> es la matrícula, también la del Bachillerato para personas adultas. Marca Latín en 4.º de ESO o el itinerario de Humanidades en Bachillerato.','bachillerato/#elegir','Cómo apuntarte'];
+else a=['Próxima fecha: 1 de septiembre','El <b>1 de septiembre</b> se abre el plazo extraordinario de matrícula del Bachillerato semipresencial para personas adultas, solo si quedan plazas.','adultos/','Bachillerato para adultos'];
+var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;function dias(Y,M,D){return Math.round((Date.UTC(Y,M-1,D)-hoy)/864e5)}if(f>=1101)c=[dias(y+1,3,1),'para pedir plaza'];else if(f<=229)c=[dias(y,3,1),'para pedir plaza'];else if(f<=331)c=[dias(y,3,31)+1,'para pedir plaza'];else if(f<=630)c=[dias(y,7,1),'para la matrícula'];else if(f<=710)c=[dias(y,7,10)+1,'para matricularte'];if(c&&c[0]>0){var e=document.getElementById('af-cd'),ul=(f>=301&&f<=331||f>=701&&f<=710)&&c[0]==1;document.getElementById('af-n').textContent=ul?'Hoy':c[0];document.getElementById('af-u').textContent=ul?'último día '+c[1]:(c[0]==1?'día ':'días ')+c[1];e.setAttribute('aria-label',e.textContent);e.hidden=false}document.getElementById('af-et').textContent=a[0];document.getElementById('af-txt').innerHTML=a[1];var b=document.getElementById('af-btn');b.href=a[2];b.textContent=a[3];})();
+</script>
+
+<section class="clasicos" id="clasicos-del-futuro" aria-labelledby="clasicos-t">
+  <div class="wrap">
+    <div class="cl-cab"><h2 id="clasicos-t">Clásicos del futuro</h2><p>Biblioteca digital</p></div>
+    <div class="cl-tres">
+      <a class="cl-tj" href="pau/literatura/"><img src="clasicos-literatura-240.jpg" width="240" height="240" loading="lazy" decoding="async" alt=""><div><p class="cl-et">Griego II · Latín II</p><h3>Literatura clásica</h3><p>Doce libros ilustrados con audio, lecturas y ejercicios.</p><span class="cl-ir">Explorar los libros <span aria-hidden="true">→</span></span></div></a>
+      <a class="cl-tj" id="homero" href="homero/"><img src="clasicos-homero-240.jpg" width="240" height="240" loading="lazy" decoding="async" alt=""><div><p class="cl-et">El viaje de Ulises</p><h3>El mundo de Homero</h3><p>Héroes, arte y relatos de los regresos de Troya.</p><span class="cl-ir">Seguir el viaje <span aria-hidden="true">→</span></span></div></a>
+      <a class="cl-tj" href="pau/literatura/bestiario-de-esopo/"><img src="clasicos-esopo-240.jpg" width="240" height="240" loading="lazy" decoding="async" alt=""><div><p class="cl-et">Bestiario interactivo</p><h3>El monetario de Esopo</h3><p>Dieciocho animales y 55&nbsp;fábulas dramatizadas.</p><span class="cl-ir">Escuchar las fábulas <span aria-hidden="true">→</span></span></div></a>
+    </div>
+    <p class="cl-cred cred">Imágenes, recortadas: maestro con una tablilla, copa de Duris, h. 480 a. C. (Berlín), foto de <a href="https://commons.wikimedia.org/wiki/File:Douris_Man_with_wax_tablet.jpg" target="_blank" rel="noopener">Pottery Fan<span class="vh"> (se abre en una pestaña nueva)</span></a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es" target="_blank" rel="noopener">CC BY-SA 3.0<span class="vh"> (se abre en una pestaña nueva)</span></a>, igual que el recorte. Odiseo ante las sirenas, estamnos ático, h. 480-470 a. C. (Museo Británico), foto de <a href="https://commons.wikimedia.org/wiki/File:Odysseus_Sirens_BM_E440_n2.jpg" target="_blank" rel="noopener">Jastrow<span class="vh"> (se abre en una pestaña nueva)</span></a>, dominio público. Moneda de la zorra: recreación artística actual, hecha con inteligencia artificial (ChatGPT), no es una pieza antigua, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-NC-SA<span class="vh"> (se abre en una pestaña nueva)</span></a>.</p>
+  </div>
+</section>
 <section id="porque" class="porque">
   <div class="wrap">
     <p class="eyebrow">Cuatro razones</p>
@@ -432,34 +438,34 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
           <figure class="cyh-foto"><picture><source media="(max-width:620px)" type="image/webp" srcset="ciencias-gianotti-336.webp" width="336" height="336"><img src="ciencias-gianotti-720.webp" width="720" height="480" style="object-position:84% 50%" loading="lazy" decoding="async" alt="Fabiola Gianotti sonríe, con casco blanco y bufanda naranja, junto a los grandes discos dorados de un detector de partículas"></picture><figcaption>En 2011, cuando era portavoz del experimento ATLAS del CERN.</figcaption></figure>
           <p class="cyh-mat">Física</p>
           <h4>Fabiola Gianotti</h4>
-          <p>Fue la primera mujer en dirigir el CERN, el centro europeo de investigación en física de partículas. Nuccio Ordine cuenta por qué Gianotti valoraba tanto sus años de latín, griego y piano.</p>
-          <button type="button" class="btn btn-rojo" id="cyh-abrir" aria-expanded="false" aria-controls="cyh-video" hidden>Escuchar a Nuccio Ordine · 54 s</button>
-          <div class="cyh-pie-tj"><p><a href="https://www.youtube.com/watch?v=co_F_zYqnEQ&amp;t=4395s" target="_blank" rel="noopener">Abrir en YouTube en el 1:13:15<span class="vh"> (se abre en una pestaña nueva)</span></a> · <span class="cyh-nw">Pausa en 1:14:09</span></p><p>Aprendemos Juntos 2030 · BBVA</p></div>
+          <p>Fue la primera mujer en dirigir el CERN. Nuccio Ordine cuenta por qué valoraba tanto sus años de latín, griego y piano.</p>
+          <button type="button" class="btn btn-rojo" id="cyh-abrir" aria-expanded="false" aria-controls="cyh-video" hidden>Escuchar a Ordine · 54 s</button>
+          <div class="cyh-pie-tj"><p><a href="https://www.youtube.com/watch?v=co_F_zYqnEQ&amp;t=4395s" target="_blank" rel="noopener">Ver en YouTube desde 1:13:15<span class="vh"> (se abre en una pestaña nueva)</span></a> · <span class="cyh-nw">Pausa en 1:14:09</span></p><p>Aprendemos Juntos 2030 · BBVA</p></div>
         </div>
         <div class="cyh-video" id="cyh-video" hidden>
           <button type="button" class="btn btn-borde cyh-cerrar" id="cyh-cerrar">Cerrar el vídeo</button>
           <div class="video-caja"></div>
-          <p class="video-cred">Habla Nuccio Ordine, en una charla publicada en marzo de 2019. Gianotti dirigía entonces el CERN.</p>
+          <p class="video-cred">Habla Nuccio Ordine, en una charla publicada en marzo de 2019. Gianotti dirigía entonces el CERN, el centro europeo de investigación en física de partículas.</p>
         </div>
         <div class="cyh-tj">
           <figure class="cyh-foto"><picture><source media="(max-width:620px)" type="image/webp" srcset="ciencias-figalli-336.webp" width="336" height="336"><img src="ciencias-figalli-720.webp" width="720" height="480" style="object-position:50% 50%" loading="lazy" decoding="async" alt="Alessio Figalli, con gafas, traje y corbata, sonríe delante de una pizarra verde"></picture><figcaption>En la École polytechnique, cerca de París, en 2019.</figcaption></figure>
           <p class="cyh-mat">Matemáticas</p>
           <h4>Alessio Figalli</h4>
-          <p>Antes de recibir la medalla Fields, en 2018, estudió latín y griego en el liceo clásico Vivona de Roma. Él mismo dice que el liceo le transmitió motivación, conocimientos y un método de estudio.</p>
-          <a class="btn btn-rojo" href="noticias/#figalli">Leer la historia de Alessio Figalli</a>
+          <p>Medalla Fields en 2018. Dice que el liceo clásico, donde estudió latín y griego, le transmitió motivación, conocimientos y un método de estudio.</p>
+          <a class="btn btn-rojo" href="noticias/#figalli">Leer su historia<span class="vh">: Alessio Figalli</span></a>
           <div class="cyh-pie-tj"><p>Noticias del Departamento · IES Sabinar</p></div>
         </div>
-        <div class="cyh-tj cyh-f2">
+        <div class="cyh-tj">
           <figure class="cyh-foto"><picture><source media="(max-width:620px)" type="image/webp" srcset="ciencias-medicina-336.webp" width="336" height="336"><img src="ciencias-medicina-720.webp" width="720" height="480" style="object-position:52% 50%" loading="lazy" decoding="async" alt="Pintura de un vaso griego: un médico acerca la mano al brazo de un paciente con barba"></picture><figcaption><b>Imagen ilustrativa:</b> un médico griego atiende a un paciente. Vaso ático, h. 480-470 a. C.</figcaption></figure>
           <p class="cyh-mat">Medicina</p>
           <h4>Ashish George</h4>
-          <p>Antes de estudiar Medicina, se graduó en Estudios Clásicos. George cuenta que el latín y el griego le facilitaron parte de la carrera. De su formación clásica destaca sobre todo lo que aprendió sobre las emociones humanas y cómo le ayudó a conectar con sus pacientes.</p>
-          <button type="button" class="btn btn-rojo" id="cyh-leer" aria-expanded="true" aria-controls="cyh-testi" hidden>Leer el testimonio de Ashish George</button>
+          <p>Se graduó en Estudios Clásicos antes de estudiar Medicina. Cuenta que el latín y el griego le facilitaron parte de la carrera.</p>
+          <button type="button" class="btn btn-rojo" id="cyh-leer" aria-expanded="true" aria-controls="cyh-testi" hidden>Leer su testimonio<span class="vh">: Ashish George</span></button>
           <div class="cyh-pie-tj"><p>Estudios universitarios en Estados Unidos</p></div>
         </div>
         <div class="cyh-testi" id="cyh-testi" role="group" aria-labelledby="cyh-testi-t">
           <h5 id="cyh-testi-t">¿Qué tiene que ver estudiar a los clásicos con atender a un paciente?</h5>
-          <p>Cuando estudiaba Medicina, Ashish George explicó que comprender mejor las emociones le ayudaba a ponerse en el lugar de las personas a las que atendía.</p>
+          <p>De su formación clásica, George destaca sobre todo lo que aprendió sobre las emociones humanas y cómo le ayudó a conectar con sus pacientes. Cuando estudiaba Medicina, explicó que comprender mejor las emociones le ayudaba a ponerse en el lugar de las personas a las que atendía.</p>
           <p>Hoy es neumólogo pediátrico, especialista en las enfermedades respiratorias de los niños.</p>
           <ul>
             <li><a href="https://classics.umd.edu/beyond-the-classroom/careers/undergraduate-alumni-careers" target="_blank" rel="noopener">Testimonio original en inglés · Universidad de Maryland<span class="vh"> (se abre en una pestaña nueva)</span></a>. Busca Ashish George en la página y pulsa en su nombre.</li>
@@ -467,17 +473,17 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
           </ul>
           <button type="button" class="btn btn-borde cyh-cerrar" id="cyh-plegar" hidden>Cerrar el testimonio</button>
         </div>
-        <div class="cyh-tj cyh-f2">
+        <div class="cyh-tj">
           <figure class="cyh-foto"><picture><source media="(max-width:620px)" type="image/webp" srcset="ciencias-barcia-480.webp" width="480" height="480"><source media="(min-width:1001px)" type="image/webp" srcset="ciencias-barcia-480.webp" width="480" height="480"><img src="ciencias-barcia-720.webp" width="720" height="480" loading="lazy" decoding="async" alt="Juan José Barcia Goyanes, anciano, con gafas de montura oscura, mira a la cámara delante de unos retratos enmarcados"></picture><figcaption>En 1999. Había nacido en 1901.</figcaption></figure>
           <p class="cyh-mat">Anatomía · España</p>
           <h4>Juan José Barcia Goyanes</h4>
-          <p>¿De dónde vienen los nombres de las partes del cuerpo? Para investigar su historia, este médico gallego repasó, ya jubilado, el latín y el griego que había estudiado años atrás. También el árabe y el hebreo, y reunió microfilmes de manuscritos de bibliotecas de todo el mundo.</p>
-          <button type="button" class="btn btn-rojo" id="cyh-leer-b" aria-expanded="true" aria-controls="cyh-barcia" hidden>Leer cómo lo investigó</button>
+          <p>¿De dónde vienen los nombres de las partes del cuerpo? Ya jubilado, este médico gallego repasó su latín y su griego para investigarlo.</p>
+          <button type="button" class="btn btn-rojo" id="cyh-leer-b" aria-expanded="true" aria-controls="cyh-barcia" hidden>Leer cómo lo hizo<span class="vh">: Juan José Barcia Goyanes</span></button>
           <div class="cyh-pie-tj"><p>Catedrático y rector en la Universitat de València</p></div>
         </div>
         <div class="cyh-testi" id="cyh-barcia" role="group" aria-labelledby="cyh-barcia-t">
           <h5 id="cyh-barcia-t">Diez volúmenes sobre las palabras de la anatomía</h5>
-          <p>Al jubilarse, Barcia Goyanes emprendió una historia del lenguaje anatómico, <i lang="la">Onomatologia anatomica nova</i>. Calculaba que tardaría cuatro o cinco años, pero le llevó mucho más y llegó a diez volúmenes. Así recordaba los preparativos:</p>
+          <p>Al jubilarse, Barcia Goyanes emprendió una historia del lenguaje anatómico, <i lang="la">Onomatologia anatomica nova</i>. Repasó el latín y el griego que había estudiado años atrás, también el árabe y el hebreo, y reunió microfilmes de manuscritos de bibliotecas de todo el mundo. Calculaba que tardaría cuatro o cinco años, pero le llevó mucho más y llegó a diez volúmenes. Así recordaba los preparativos:</p>
           <blockquote>"Tuve que refrescar muchos idiomas que había estudiado: latín, árabe, hebreo, griego [...]".<cite>Juan José Barcia Goyanes, entrevistado por Jaime Prats. El País, 5 de agosto de 1999.</cite></blockquote>
           <p>Aprendió además paleografía, que enseña a leer escrituras antiguas. A los 97 años seguía trabajando: preparaba otra obra, sobre los términos anatómicos de la Biblia.</p>
           <ul>
@@ -487,6 +493,19 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
           </ul>
           <p class="cyh-juega"><a href="retos/#medicina">Juega con seis palabras de la medicina</a></p>
           <button type="button" class="btn btn-borde cyh-cerrar" id="cyh-plegar-b" hidden>Cerrar el texto</button>
+        </div>
+        <div class="cyh-esc" role="group" aria-labelledby="cyh-esc-t">
+          <div><p class="cyh-mat">También en Medicina</p>
+          <h4 id="cyh-esc-t">¿Qué hace la <i>Ilíada</i> en un hospital?</h4>
+          <p>El médico Carlos Escobar cuenta qué aprenden los médicos jóvenes con Homero: por ejemplo, por qué un paciente puede tener más miedo que otro.</p></div>
+          <div class="cyh-esc-b"><button type="button" class="btn btn-rojo" id="cyh-abrir-e" aria-expanded="false" aria-controls="cyh-video-e" hidden>Escuchar a Carlos Escobar · 54 s</button>
+          <p class="cyh-pie-tj"><a href="https://www.youtube.com/watch?v=krG52pza1Gg&amp;t=1356s" target="_blank" rel="noopener">Ver en YouTube desde 22:36<span class="vh"> (se abre en una pestaña nueva)</span></a> · <span class="cyh-nw">Pausa en 23:30</span></p></div>
+          <p class="cyh-pie-tj cyh-esc-cr">Doctor en Medicina y Cirugía y profesor asociado de la Universidad de Murcia. Conferencia "Importancia del Mundo Antiguo en la Medicina", Sociedad Española de Estudios Clásicos, sección de Murcia, 30 de abril de 2026.</p>
+        </div>
+        <div class="cyh-video" id="cyh-video-e" hidden>
+          <button type="button" class="btn btn-borde cyh-cerrar" id="cyh-cerrar-e">Cerrar el vídeo</button>
+          <div class="video-caja"></div>
+          <p class="video-cred">Habla Carlos Escobar, en un seminario de la Sociedad Española de Estudios Clásicos, sección de Murcia.</p>
         </div>
       </div>
       <div class="cyh-retos" role="group" aria-labelledby="cyh-retos-t">
@@ -503,20 +522,23 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
     <script>
     /* El vídeo se pide a YouTube solo al pulsar. Al cerrarlo se quita, se detiene y el foco vuelve al botón. */
     (function(){
-      var b=document.getElementById('cyh-abrir'),v=document.getElementById('cyh-video'),c=document.getElementById('cyh-cerrar'),k=v.querySelector('.video-caja');
-      function abrir(){
-        var i=document.createElement('iframe');
-        i.src='https://www.youtube-nocookie.com/embed/co_F_zYqnEQ?start=4395&end=4449&rel=0';
-        i.title='Nuccio Ordine habla de Fabiola Gianotti, el latín y el griego (vídeo de YouTube, 54 segundos)';
-        i.allow='encrypted-media; picture-in-picture; fullscreen';
-        i.referrerPolicy='strict-origin-when-cross-origin';i.allowFullscreen=true;
-        k.appendChild(i);v.hidden=false;b.setAttribute('aria-expanded','true');c.focus({preventScroll:true});v.scrollIntoView({block:'nearest'});
-      }
-      function cerrar(){ k.textContent='';v.hidden=true;b.setAttribute('aria-expanded','false');b.focus(); }
-      b.addEventListener('click',function(){ if(v.hidden) abrir(); else cerrar(); });
-      c.addEventListener('click',cerrar);
-      v.addEventListener('keydown',function(e){ if(e.key==='Escape') cerrar(); });
-      b.hidden=false;
+      [['cyh-abrir','cyh-video','cyh-cerrar','co_F_zYqnEQ?start=4395&end=4449','Nuccio Ordine habla de Fabiola Gianotti, el latín y el griego (vídeo de YouTube, 54 segundos)'],
+       ['cyh-abrir-e','cyh-video-e','cyh-cerrar-e','krG52pza1Gg?start=1356&end=1410','Carlos Escobar habla de la Ilíada en la formación de los médicos jóvenes (vídeo de YouTube, 54 segundos)']].forEach(function(d){
+        var b=document.getElementById(d[0]),v=document.getElementById(d[1]),c=document.getElementById(d[2]),k=v.querySelector('.video-caja');
+        function abrir(){
+          var i=document.createElement('iframe');
+          i.src='https://www.youtube-nocookie.com/embed/'+d[3]+'&rel=0';
+          i.title=d[4];
+          i.allow='encrypted-media; picture-in-picture; fullscreen';
+          i.referrerPolicy='strict-origin-when-cross-origin';i.allowFullscreen=true;
+          k.appendChild(i);v.hidden=false;b.setAttribute('aria-expanded','true');c.focus({preventScroll:true});v.scrollIntoView({block:'nearest'});
+        }
+        function cerrar(){ k.textContent='';v.hidden=true;b.setAttribute('aria-expanded','false');b.focus(); }
+        b.addEventListener('click',function(){ if(v.hidden) abrir(); else cerrar(); });
+        c.addEventListener('click',cerrar);
+        v.addEventListener('keydown',function(e){ if(e.key==='Escape') cerrar(); });
+        b.hidden=false;
+      });
       /* Los textos desplegables están escritos en la página: sin JavaScript se leen enteros; con él, se pliegan y se abren desde su botón. */
       [['cyh-leer','cyh-testi','cyh-plegar'],['cyh-leer-b','cyh-barcia','cyh-plegar-b']].forEach(function(n){
         var l=document.getElementById(n[0]),t=document.getElementById(n[1]),x=document.getElementById(n[2]);
@@ -552,7 +574,7 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
 <section id="itinerario" class="itin">
   <div class="wrap">
     <p class="eyebrow">Bachillerato de Humanidades</p>
-    <h2>Latín y Griego suben tu nota</h2>
+    <h2>Latín y Griego pueden subir tu nota de admisión</h2>
     <div class="pevau">
       <div class="dato"><div class="num">+4</div><div class="txt">puntos como máximo en tu nota de admisión a la universidad</div></div>
       <div class="dato"><div class="num">0,2</div><div class="txt">la ponderación máxima de Latín II y Griego II en Magisterio, Periodismo, Traducción, Filologías, Historia o Filosofía</div></div>
@@ -601,8 +623,8 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
     <div class="lista">
       <details><summary>¿Tengo que haber estudiado Latín en 4.º de ESO para hacer el Bachillerato de Humanidades?</summary><div class="resp"><p>No. En 1.º de Bachillerato, Latín I y Griego I empiezan desde cero. Y el alfabeto griego no es un obstáculo: <a href="aprende/#alfabeto">mira cómo se aprende en cuatro minutos</a>. Si has cursado Latín en 4.º, llegas con ventaja, pero no es imprescindible.</p></div></details>
       <details><summary>¿Es muy difícil?</summary><div class="resp"><p>Exige constancia, como cualquier materia, pero se aprende paso a paso y con mucho acompañamiento. En la PAU de 2026, el alumnado del IES Sabinar obtuvo una media de 8,58 en Griego II (7 presentados) y de 8,14 en Latín II (8 presentados), entre las más altas del centro.</p></div></details>
-      <details><summary>¿Me cierra puertas si luego quiero estudiar otra cosa?</summary><div class="resp"><p>No. Con el Bachillerato y la PAU puedes acceder a cualquier grado universitario. Las ponderaciones solo suman: en algunos grados, Latín II y Griego II te dan puntos extra; en los demás, cuentan las otras materias.</p></div></details>
-      <details><summary>¿Sirve el latín si voy a estudiar Ciencias o Medicina?</summary><div class="resp"><p>Sí. El griego es la lengua de la Medicina: cardiología, anestesia, diagnóstico, hemorragia, pediatría… Quien lo conoce entiende los términos en lugar de memorizarlos. Para entrar en los grados de Ciencias de la Salud ponderan las materias científicas, así que tu camino es el Bachillerato de Ciencias, y el Latín de 4.º de ESO es compatible con él: es la mejor forma de llevarte esa ventaja. Además, traducir entrena lo que piden todas las carreras: comprender, analizar y expresarse con precisión.</p><p><a href="#ciencias-y-clasicas">Descubre cuatro historias de la física, las matemáticas y la medicina</a></p></div></details>
+      <details><summary>¿Me cierra puertas si luego quiero estudiar otra cosa?</summary><div class="resp"><p>Con el Bachillerato de Humanidades y la PAU puedes pedir plaza en cualquier grado universitario. Pero conviene elegir bien las materias, porque la nota de admisión depende también de las ponderaciones: cada grado da puntos extra por unas materias y no por otras.</p><p>Latín II y Griego II ponderan en muchos grados de Artes y Humanidades y de Ciencias Sociales y Jurídicas. En Medicina y los demás grados de Ciencias de la Salud ponderan otras, sobre todo las científicas, y donde hay mucha demanda esos puntos pueden decidir la plaza.</p><p>Antes de elegir, piensa qué te gustaría estudiar, mira <a href="bachillerato/#salidas">qué grados tienen en cuenta el Latín y el Griego</a>, comprueba las ponderaciones vigentes y consulta en Orientación.</p></div></details>
+      <details><summary>¿Sirve el latín si voy a estudiar Ciencias o Medicina?</summary><div class="resp"><p>Sí. El griego y el latín están en la raíz de buena parte del vocabulario médico: cardiología, anestesia, diagnóstico, hemorragia, pediatría… Quien conoce esas raíces entiende los términos en lugar de memorizarlos. Para entrar en los grados de Ciencias de la Salud ponderan las materias científicas, así que tu camino es el Bachillerato de Ciencias, y el Latín de 4.º de ESO es compatible con él: es la mejor forma de llevarte esa ventaja. Además, traducir entrena lo que piden todas las carreras: comprender, analizar y expresarse con precisión.</p><p><a href="#ciencias-y-clasicas">Descubre cuatro historias de la física, las matemáticas y la medicina</a></p></div></details>
       <details><summary>¿Por qué es tan importante marcar Latín y Griego cuando me pregunten?</summary><div class="resp"><p>Porque las materias se imparten cuando hay alumnado que las pide. Si te interesan, márcalas cuando el instituto pregunte por las materias del curso siguiente. Tienes todas las fechas en el <a href="/descargas/calendario-de-matricula.pdf" target="_blank" rel="noopener">calendario de matrícula (PDF)<span class="vh"> (se abre en una pestaña nueva)</span></a>.</p></div></details>
       <details><summary>¿Dónde puedo preguntar?</summary><div class="resp"><p>En el Departamento de Orientación, en el Departamento de Latín y Griego o llamando al instituto al <a href="tel:+34950156783">950 156 783</a>. Te atenderemos encantados.</p></div></details>
     </div>
@@ -611,10 +633,24 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
   </div>
 </section>
 
-<section id="actividades" class="activ">
+
+<section id="noticias" class="noticias ah">
   <div class="wrap">
-    <p class="eyebrow">Curso 2026-2027</p>
-    <h2>Actividades</h2>
+    <p class="eyebrow">Novedades, actividades y noticias</p>
+    <h2>El departamento en marcha</h2>
+    <div class="ah-dos">
+      <article class="ah-gran" id="novedad">
+        <a href="odisea-en-el-cine/" tabindex="-1" aria-hidden="true"><img src="odisea-en-el-cine/la-sala-llena.jpg" width="600" height="400" loading="lazy" decoding="async" alt="La sala de los Yelmo Cines de Roquetas, llena de alumnos del IES Sabinar y del IES Turaniana, antes de ver La Odisea"></a>
+        <div class="ah-c"><p class="ah-et">Lo más reciente · <time datetime="2026-12-19">19 de diciembre de 2026</time></p><h3>Fuimos al cine con Ulises</h3><p>Casi cien alumnos del IES Sabinar y del IES Turaniana vimos <i>La Odisea</i> de Christopher Nolan. Mira las fotos y el vídeo, y descubre quién fue Homero, cómo es Odiseo y qué ha hecho la película con el poema.</p><a class="btn btn-ocre" href="odisea-en-el-cine/">Ver las fotos y el vídeo</a></div>
+      </article>
+      <ul class="ah-lista">
+        <li><a href="antes-de-la-flecha/"><img src="antes-de-la-flecha/arte-skyphos-odiseo-detalle.jpg" width="120" height="80" loading="lazy" decoding="async" alt=""><span><small>Música · 19 de diciembre de 2026</small><b>Antes de la flecha</b><span class="ah-d">El canto del arco de Odiseo, gratis para tu móvil.</span></span></a></li>
+        <li><a href="noticias/#pau-2026"><img src="noticia-pau-2026.jpg" width="120" height="80" loading="lazy" decoding="async" alt=""><span><small>Noticia · 28 de noviembre de 2026</small><b>Latín y Griego, entre las notas más altas de la PAU</b><span class="ah-d">8,58 en Griego II y 8,14 en Latín II en el IES Sabinar.</span></span></a></li>
+        <li><a href="noticias/#galeria"><img src="aula-latin-griego-800.jpg" width="120" height="80" loading="lazy" decoding="async" alt=""><span><small>Galería</small><b>Así es nuestra aula</b><span class="ah-d">El alfabeto griego y los papiros del alumnado.</span></span></a></li>
+        <li class="ah-todas"><a href="noticias/">Todas las noticias <span aria-hidden="true">→</span></a></li>
+      </ul>
+    </div>
+    <details class="ah-act" id="actividades"><summary>Actividades del curso 2026-2027<span> Taller de papiros, cine, charlas en 4.º de ESO y fotos del aula</span></summary>
     <div class="aula-fotos">
       <figure><img src="aula-latin-griego-800.jpg" srcset="aula-latin-griego-800.jpg 800w, aula-latin-griego.jpg 1600w" sizes="(max-width:860px) 100vw, 560px" width="1600" height="1200" loading="lazy" decoding="async" alt="Pared del aula de Latín y Griego: el alfabeto griego en letras rojas, doradas y plateadas, papiros escritos por el alumnado y árboles de palabras"><figcaption>Nuestra aula: el alfabeto griego, los papiros del taller y los árboles de palabras del alumnado.</figcaption></figure>
       <figure><img src="papiros-pared-800.jpg" srcset="papiros-pared-800.jpg 800w, papiros-pared.jpg 1600w" sizes="(max-width:860px) 100vw, 560px" width="1600" height="1200" loading="lazy" decoding="async" alt="Papiros con el comienzo de la Ilíada y de la Odisea en griego y la frase de Hipócrates &quot;La vida es breve, pero el arte es duradero&quot;"><figcaption>Homero en griego, escrito a mano: el comienzo de la <i>Ilíada</i> y de la <i>Odisea</i>.</figcaption></figure>
@@ -624,32 +660,9 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
       <article class="tarjeta"><div class="foto motivo"><span class="g" lang="grc">Ὀδύσσεια</span><small>la Odisea</small></div><div class="cuerpo"><span class="fecha">18 de diciembre de 2026</span><h3>"La Odisea" en el cine</h3><p>Casi cien alumnos del IES Sabinar y del IES Turaniana vimos la adaptación del poema de Homero, que terminó con un aplauso de toda la sala. <a href="odisea-en-el-cine/">Ver las fotos y el vídeo</a></p></div></article>
       <article class="tarjeta"><div class="foto motivo rojo"><span class="g" lang="la">Humanitas</span><small>humanidad, cultura</small></div><div class="cuerpo"><span class="fecha">Segundo trimestre</span><h3>Charlas en 4.º de ESO</h3><p>Con el Departamento de Orientación, presentamos el Bachillerato de Humanidades al alumnado que está a punto de elegir.</p></div></article>
     </div>
-    <p class="nota" style="margin-top:22px"><a class="enlace-doc" href="noticias/#galeria">Ver la galería del aula →</a></p>
+    </details>
   </div>
 </section>
-
-<section id="noticias" class="noticias">
-  <div class="wrap">
-    <p class="eyebrow">Noticias</p>
-    <h2>El departamento en marcha</h2>
-    <div class="not-grid">
-      <article class="noticia">
-        <a href="odisea-en-el-cine/" tabindex="-1" aria-hidden="true"><img src="odisea-en-el-cine/la-sala-llena.jpg" width="600" height="400" loading="lazy" decoding="async" alt="La sala de los Yelmo Cines de Roquetas, llena de alumnos del IES Sabinar y del IES Turaniana, antes de ver La Odisea"></a>
-        <div class="not-c"><time datetime="2026-12-19">19 de diciembre de 2026</time><h3>Fuimos al cine con Ulises</h3><p>El viernes 18 de diciembre, casi cien alumnos del IES Sabinar y del IES Turaniana vimos <i>La Odisea</i> de Christopher Nolan en los Yelmo Cines de Roquetas. La película terminó con un aplauso de toda la sala: casi tres mil años después, Homero sigue emocionando. Ahora, en clase, la compararemos con el poema.</p><p class="not-enl"><a href="odisea-en-el-cine/">Ver las fotos y el vídeo →</a></p></div>
-      </article>
-      <article class="noticia">
-        <img src="antes-de-la-flecha/arte-skyphos-odiseo-detalle.jpg" width="600" height="400" loading="lazy" decoding="async" alt="Odiseo, en una vasija griega de figuras rojas, tensa el arco y dispara una flecha">
-        <div class="not-c"><time datetime="2026-12-19">19 de diciembre de 2026</time><h3>Antes de la flecha: música para tu móvil</h3><p>Una pieza breve para piano y cuerda de arco, inspirada en el verso de la <i>Odisea</i> en que la cuerda del arco de Odiseo "canta" antes de disparar. Es la música del vídeo de nuestra salida al cine, y puedes llevártela gratis al móvil.</p><p class="not-enl"><a href="antes-de-la-flecha/">Escúchala y descárgala →</a></p></div>
-      </article>
-      <article class="noticia">
-        <img src="noticia-pau-2026.jpg" width="600" height="400" loading="lazy" decoding="async" alt="Cartel con las notas medias de la PAU 2026 en Andalucía: Latín II, 7,47; Griego II, 7,30">
-        <div class="not-c"><time datetime="2026-11-28">28 de noviembre de 2026</time><h3>Latín y Griego, entre las notas más altas de la PAU en Andalucía</h3><p>En la PAU de junio de 2026, Latín II obtuvo en Andalucía una nota media de 7,47 y Griego II, de 7,30, por encima de Lengua (6,62) o Historia de España (6,98). En el IES Sabinar, nuestro alumnado sacó 8,58 en Griego II y 8,14 en Latín II.</p><p class="not-enl"><a href="noticias/#pau-2026">Leer la noticia →</a></p></div>
-      </article>
-    </div>
-    <p class="not-todas"><a href="noticias/">Todas las noticias →</a></p>
-  </div>
-</section>
-
 
 <section class="pasarela" aria-label="Más en esta web">
   <div class="wrap">

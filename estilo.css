@@ -836,11 +836,9 @@ header.top nav .nv-sep{width:1px;height:22px;background:rgba(201,146,58,.45);fle
   header.top.js-menu nav a:last-child{margin-right:0;padding-right:15px}
   header.top.js-menu nav a.nv-pill{order:0;justify-content:center;padding:11px 15px;margin:5px 0;border:1.5px solid var(--ocre)}
   header.top.js-menu nav .nv-sep{display:none}
-  /* Portada: los paneles laterales bajan debajo de "¿Qué puedes elegir?" */
+  /* Portada: los paneles de citas solo se ven en pantallas anchas */
   #inicio .lateral{display:none}
-  .pared.pared-movil{display:block;padding:26px 0}
 }
-.pared-movil{display:none}
 /* Pie con accesos */
 footer .pie-nav ul{list-style:none;margin:0;padding:0;columns:2;column-gap:36px;line-height:1.9}
 footer .pie-nav li{break-inside:avoid}
@@ -925,3 +923,24 @@ header.top nav .nv-lista a:hover{text-decoration:underline;text-underline-offset
   header.top.js-menu.abierto .nv-lista{position:static;flex:0 0 100%;box-shadow:none;margin-bottom:10px}
 }
 @media (prefers-reduced-motion:reduce){.nv-flecha svg{transition:none}}
+/* Móviles pequeños: cabecera más baja, con los mismos accesos (dic 2026) */
+@media (max-width:480px){
+  header.top.js-menu .wrap,header.top.con-bib.js-menu .wrap{padding-top:6px;padding-left:16px;padding-right:16px}
+  header.top.js-menu .marca{gap:8px}
+  header.top.js-menu .marca-logo{width:40px;height:40px;border-width:2px}
+  header.top.js-menu .marca-logo img{height:32px}
+  header.top.js-menu .marca b{font-size:21px;line-height:1.05;white-space:nowrap}
+  header.top.js-menu .marca .marca-txt span{font-size:11.5px;letter-spacing:.02em;white-space:nowrap}
+  header.top.js-menu .nv-btn{padding:9px 12px}
+  header.top.js-menu:not(.abierto) nav{margin-top:0;padding-top:6px;gap:6px}
+  header.top.con-bib.js-menu:not(.abierto) nav{gap:0 6px}
+  header.top.js-menu:not(.abierto) nav>a.nv-fam,header.top.js-menu:not(.abierto) nav>a.nv-alu{padding:4px 6px;line-height:1.15}
+}
+@media (max-width:359px){
+  header.top.js-menu .marca b{font-size:19px}
+  header.top.js-menu .marca .marca-txt span{font-size:10.5px;letter-spacing:0}
+  header.top.js-menu .nv-btn{padding:9px 10px;gap:6px;font-size:14px}
+  header.top.js-menu .wrap,header.top.con-bib.js-menu .wrap{padding-left:12px;padding-right:12px;gap:0 8px}
+  header.top.js-menu:not(.abierto) nav>a.nv-fam,header.top.js-menu:not(.abierto) nav>a.nv-alu{font-size:13px}
+}
+@media (max-width:480px){main[id],main section[id]{scroll-margin-top:112px!important}main :not(section)[id]{scroll-margin-top:122px!important}}
