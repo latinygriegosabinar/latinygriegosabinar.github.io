@@ -5,7 +5,7 @@
 (function(){
   'use strict';
   var RAIZ=new URL('../',location.href).href, BASE='https://latinygriegosabinar.github.io/';
-  var MAX_RELEER=12, DE_UNA_VEZ=10;
+  var MAX_RELEER=12, DE_UNA_VEZ=10, TARDA=15000;
   var $=function(id){ return document.getElementById(id); };
   var form=$('bus-form'), caja=$('bus-q'), estado=$('bus-estado'), lista=$('bus-lista'), mas=$('bus-mas'),
       inicio=$('bus-inicio'), nada=$('bus-nada'), filtros=$('bus-filtros'), otra=$('bus-parecida');
@@ -165,6 +165,24 @@
   }
 
   /* ---------- Carga ---------- */
+  /* Una ficha a la que le falta algo se completa y se queda sin fecha, para que ponerAlDia() lea su página de nuevo.
+     Si no tiene dirección, título o apartados, se descarta. Así una ficha defectuosa no afecta a las demás. */
+  function deTexto(x){ return typeof x==='string'; }
+  function filas(x,n){ return Array.isArray(x)?x.filter(function(a){ return Array.isArray(a)&&a.length===n&&a.every(deTexto); }):[]; }
+  function sanear(x){
+    var vistas={}, malas=[], buenas=[];
+    x.forEach(function(p,i){
+      var s=p&&filas(p.s,3), f=p&&filas(p.f,2);
+      if(!p||!deTexto(p.u)||!deTexto(p.t)||!p.t||!s.length||vistas['/'+p.u]){ malas.push(p&&deTexto(p.u)?p.u:'n.º '+(i+1)); return; }
+      vistas['/'+p.u]=1;
+      var bien=deTexto(p.d)&&deTexto(p.m)&&Array.isArray(p.f)&&s.length===p.s.length&&f.length===p.f.length;
+      if(!bien) malas.push(p.u);
+      var y={u:p.u, t:p.t, d:deTexto(p.d)?p.d:'', s:s, f:f, m:bien?p.m:''}; if(p.r) y.r=1;
+      try{ buenas.push(preparar(y)); }catch(e){ malas.push(p.u); }
+    });
+    if(malas.length&&window.console) console.warn('Buscador: fichas defectuosas en indice.json: '+malas.map(function(u){ return u||'(portada)'; }).join(', '));
+    return buenas;
+  }
   function preparar(p){
     var z=zona(p.u); p.zona=z[0]; p.rotulo=z[1];
     p.nt=llano(p.t); p.largo=utiles(p.nt).length||1; p.nr=llano(z[1]); p.nd=llano(p.d);
@@ -179,9 +197,9 @@
       if(x.textos.indexOf(f[1])<0) x.textos.push(f[1]);
     }); });
     documentos.forEach(function(x){
-      var f=fichasDoc.hasOwnProperty(x.u)?fichasDoc[x.u]:['',''], turno=/(diurno|nocturno)/.exec(x.u);
+      var f=fichasDoc.hasOwnProperty(x.u)&&filas([fichasDoc[x.u]],2)[0]||['',''], turno=/(diurno|nocturno)/.exec(x.u);
       var frases=x.textos.map(function(t){ return limpio(t.replace(/ *\((pdf|word)[^)]*\)/i,' ')); }).sort(function(a,b){ return b.length-a.length; });
-      x.t=f[0]||frases[0].replace(/^descargar? (el |la |los |las |nuestro )?/i,'');
+      x.t=f[0]||frases[0].replace(/^descargar? (el |la |los |las |nuestro )?/i,'')||x.u;
       if(turno&&llano(x.t).indexOf(turno[0])<0) x.t+=' · '+turno[0];
       x.t=x.t.charAt(0).toUpperCase()+x.t.slice(1);
       x.d=f[0]&&frases[0].split(' ').length>3?frases[0]:'';
@@ -193,12 +211,15 @@
   }
   function cargar(){
     estado.textContent='Preparando el buscador…';
+    var aviso=setTimeout(function(){ estado.textContent='El buscador está tardando más de lo normal. Puedes esperar o entrar por el menú.'; },TARDA);
     return traer('buscar/indice.json').then(function(r){ return r.json(); }).then(function(x){
-      fichasDoc=x.documentos; paginas=x.paginas.map(preparar); reunirDocumentos();
-      estado.textContent=''; pintar();
+      fichasDoc=x.documentos||{}; paginas=sanear(x.paginas); if(!paginas.length) throw new Error('índice sin fichas');
+      reunirDocumentos();
+      clearTimeout(aviso); estado.textContent=''; pintar();
       return ponerAlDia();
-    }).catch(function(){
-      if(!paginas) estado.textContent='No se ha podido cargar el buscador. Comprueba la conexión y recarga la página, o entra por el menú.';
+    }).catch(function(e){
+      clearTimeout(aviso); paginas=null; if(window.console) console.error('Buscador:',e);
+      estado.textContent='No se ha podido cargar el buscador. Comprueba la conexión y recarga la página, o entra por el menú.';
     });
   }
   /* Compara el índice con el mapa del sitio: quita lo retirado y relee lo nuevo o cambiado. */
