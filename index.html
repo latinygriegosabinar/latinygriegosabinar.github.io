@@ -75,25 +75,37 @@
 @media (max-width:359px){.cl-tj{gap:12px;padding:16px 10px}.cl-tj img{width:72px}.cl-et{letter-spacing:.05em}}
 .destaca .wrap+.wrap{margin-top:18px;padding-top:18px;border-top:1px solid rgba(201,146,58,.55)}
 @media (max-width:620px){.destaca .dc-img{width:100%}.destaca .dc-tit{font-size:26px}.destaca .dc-txt{font-size:16px;flex-basis:100%}}
-/* Bloque "Ciencias y Humanidades": Fabiola Gianotti, Alessio Figalli y Ashish George */
+/* Bloque "Ciencias y Humanidades": Fabiola Gianotti, Alessio Figalli, Ashish George y Juan José Barcia Goyanes */
 .cyh{margin-top:44px}
 .cyh>h3{font-size:clamp(27px,3vw,34px);color:var(--rojo-osc)}
 .cyh-ent{margin-top:8px;font-size:18px}
-.cyh-tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 22px;margin-top:20px}
-.cyh-tj{background:#FBF6EE;border:1px solid var(--ocre);border-top:4px solid var(--rojo);padding:18px 24px 20px;display:grid;grid-row:1 / span 5;grid-template-rows:auto auto 1fr auto auto;grid-template-rows:subgrid;row-gap:0;justify-items:start}
+.cyh-tjs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px;margin-top:20px}
+/* En escritorio, dos filas de dos y, bajo cada una, sitio para sus desplegables */
+.cyh-tj{background:#FBF6EE;border:1px solid var(--ocre);border-top:4px solid var(--rojo);padding:20px 24px;display:grid;grid-row:1;grid-template-columns:210px minmax(0,1fr);grid-template-rows:auto auto 1fr auto auto;gap:0 22px;justify-items:start;overflow-wrap:anywhere}
+.cyh-f2{grid-row:3;margin-top:22px}
+.cyh-tj>*{grid-column:2}
+.cyh-tj>.cyh-foto{grid-column:1;grid-row:1 / span 3;width:100%;margin:0}
+.cyh-tj>.btn,.cyh-tj>.cyh-pie-tj{grid-column:1 / -1}
+.cyh-foto img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:1px solid var(--ocre)}
+.cyh-foto figcaption{padding:8px 0 0;font-size:14px;line-height:1.4;color:#5A4A35}
 .cyh-tj>.cyh-mat{font-family:var(--sc);font-size:21px;line-height:1.3;letter-spacing:.12em;color:var(--ocre-osc);margin:0 0 2px}
 .cyh-tj h4{font-family:var(--serif);font-weight:600;font-size:27px;line-height:1.1;color:var(--rojo-osc);margin:0 0 8px}
-.cyh-tj>p{font-size:16.5px;line-height:1.6}
-.cyh-tj .btn{border:0;cursor:pointer;font-family:var(--sans);line-height:1.35;margin-top:18px;width:100%;padding:12px 10px;font-size:15.5px;display:flex;align-items:center;justify-content:center;text-align:center}
+.cyh-tj>p{font-size:16.5px;line-height:1.55}
+.cyh-tj .btn{border:0;cursor:pointer;font-family:var(--sans);line-height:1.35;margin-top:18px;width:100%;padding:12px 10px;font-size:16px;display:flex;align-items:center;justify-content:center;text-align:center}
 .cyh-tj .btn[hidden],.cyh-video[hidden],.cyh-testi[hidden],.cyh-cerrar[hidden]{display:none}
 .cyh-pie-tj{margin-top:12px;font-size:15px;line-height:1.5;color:#5A4A35}
-.cyh-video{grid-column:1 / -1;grid-row:6;width:100%;max-width:800px;margin:22px auto 0;scroll-margin-bottom:16px}
+.cyh-tj:not(.cyh-f2) .cyh-pie-tj{min-height:3em}
+.cyh-video,.cyh-testi{grid-column:1 / -1;width:100%;max-width:800px;margin:22px auto 0;scroll-margin-bottom:16px}
+.cyh-video{grid-row:2}
+.cyh-testi{grid-row:4;background:#FBF6EE;border:1px solid var(--ocre);border-left:5px solid var(--rojo);padding:20px 26px 22px}
+#cyh-barcia{grid-row:5}
 .cyh-video .video-caja{margin:12px 0 0;max-width:none;aspect-ratio:auto}
 .cyh-video iframe{position:static;display:block;height:auto;aspect-ratio:16/9}
 .cyh-video .video-cred{margin-top:8px}
-.cyh-testi{grid-column:1 / -1;grid-row:7;width:100%;max-width:800px;margin:22px auto 0;background:#FBF6EE;border:1px solid var(--ocre);border-left:5px solid var(--rojo);padding:20px 26px 22px;scroll-margin-bottom:16px}
 .cyh-testi h5{font-family:var(--serif);font-weight:600;font-size:24px;line-height:1.15;color:var(--rojo-osc);margin:0 0 8px}
 .cyh-testi p+p{margin-top:10px}
+.cyh-testi blockquote{margin:14px 0;padding:2px 0 2px 16px;border-left:3px solid var(--ocre);font-family:var(--serif);font-weight:500;font-size:22px;line-height:1.35}
+.cyh-testi blockquote cite{display:block;margin-top:6px;font-family:var(--sans);font-weight:400;font-style:normal;font-size:14.5px;line-height:1.5;color:#5A4A35}
 .cyh-testi ul{margin:12px 0 16px;padding-left:20px;font-size:16px;line-height:1.5}
 .cyh-testi li+li{margin-top:6px}
 .cyh-nw{white-space:nowrap}
@@ -104,9 +116,45 @@
 .cyh-pie details[open]{flex-basis:100%}
 .cyh-pie details p{margin:4px 0 6px;font-size:16px;max-width:900px}
 .cyh-pie>a{padding:4px 0}
-@media (max-width:1000px){.cyh-tres{grid-template-columns:1fr;gap:16px}.cyh-video,.cyh-testi{margin-top:0}.cyh-tj .btn{width:auto;padding:13px 20px;font-size:16px}.cyh-tj,.cyh-video,.cyh-testi{grid-row:auto;grid-template-rows:none}}
-@media (max-width:620px){.cyh{margin-top:34px}.cyh-tj{padding:16px 18px 18px}.cyh-tj .btn{width:100%;padding:13px 8px;font-size:15.5px}.cyh-testi{padding:18px 16px 18px}}
-@media print{.cyh-tj button,.cyh-video,.cyh-testi button{display:none}.cyh-testi[hidden]{display:block}}
+.cyh-cred{margin-top:12px;font-size:13px;line-height:1.5;color:#5A4A35}
+.cyh-cred a{color:inherit}
+/* Acceso a los seis retos */
+.cyh-retos{margin:30px 6px 24px;background:var(--rojo);color:#F6E7D2;border:1.5px solid var(--ocre);outline:6px solid var(--rojo);padding:22px 24px 24px}
+.cyh-retos h4{font-family:var(--serif);font-weight:600;font-size:clamp(26px,2.8vw,33px);line-height:1.12;color:#FFF8EC;margin:0 0 6px}
+.cyh-retos p{font-size:17.5px;line-height:1.45;max-width:none}
+.cyh-retos ul{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.cyh-retos li{margin:0;display:flex;min-width:0}
+.cyh-retos li a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:104px;padding:12px 6px;background:var(--marfil);border:1.5px solid var(--ocre);color:var(--rojo-osc);font-weight:600;font-size:16.5px;line-height:1.2;text-align:center;text-decoration:none;overflow-wrap:anywhere}
+.cyh-retos svg{width:38px;height:38px;color:var(--rojo)}
+.cyh-retos li a:hover{background:#fff}
+.cyh .cyh-retos li a:focus-visible{outline:3px solid #FFF8EC;outline-offset:2px}
+.cyh-juega{font-weight:600}.cyh-testi .cyh-juega{margin:0 0 14px}
+.cyh{padding:0 0 1px}
+@media (max-width:1000px){.cyh-tj:not(.cyh-f2) .cyh-pie-tj{min-height:0}.cyh-tjs{grid-template-columns:minmax(0,1fr);gap:16px}.cyh-tj,.cyh-video,.cyh-testi,#cyh-barcia{grid-row:auto;margin-top:0}
+.cyh-tj{grid-template-columns:230px minmax(0,1fr);column-gap:24px;grid-template-rows:none}.cyh-tj>.cyh-foto{grid-row:1 / span 6}.cyh-foto img{aspect-ratio:3/2}.cyh-tj>.btn,.cyh-tj>.cyh-pie-tj{grid-column:2}.cyh-tj .btn{width:auto;padding:13px 20px}}
+@media (max-width:620px){.cyh{margin-top:34px}.cyh-tj{padding:16px 18px 18px;grid-template-columns:112px minmax(0,1fr);column-gap:16px;grid-template-rows:auto auto 1fr}.cyh-tj>.cyh-foto{display:contents}.cyh-foto picture{grid-column:1;grid-row:1 / span 3}.cyh-foto img{width:112px;height:112px;aspect-ratio:1}.cyh-foto figcaption{grid-column:2;grid-row:3;padding:0;font-size:13.5px;align-self:start}.cyh-tj>.cyh-mat{grid-row:1;font-size:19px}.cyh-tj>.cyh-mat,.cyh-tj h4{overflow-wrap:anywhere}.cyh-tj h4{grid-row:2;font-size:25px;margin-bottom:4px}.cyh-tj>p:not(.cyh-mat),.cyh-tj>.btn,.cyh-tj>.cyh-pie-tj{grid-column:1 / -1}.cyh-tj>p:not(.cyh-mat){margin-top:12px}.cyh-tj .btn{width:100%;padding:13px 8px;font-size:15.5px}.cyh-testi{padding:18px 16px 18px}}
+@media (max-width:1000px){.cyh-retos ul{grid-template-columns:repeat(3,minmax(0,1fr))}.cyh-retos li a{min-height:84px}}
+@media (max-width:620px){.cyh-retos{padding:18px 12px}.cyh-retos ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}.cyh-retos li a{flex-direction:row;justify-content:flex-start;min-width:0;min-height:56px;padding:8px;gap:8px;font-size:15.5px;text-align:left}.cyh-retos svg{width:26px;height:26px;flex:none}}
+/* Móvil: menos aire entre líneas y márgenes, con el mismo contenido */
+@media (max-width:620px){.cyh-ent{font-size:17px;line-height:1.45}.cyh-tjs{gap:12px;margin-top:16px}.cyh-tj{padding:14px 14px 15px}.cyh-tj>.cyh-mat{font-size:18px;letter-spacing:.07em}.cyh-tj>p:not(.cyh-mat){font-size:16px;line-height:1.5;margin-top:10px}.cyh-tj .btn{margin-top:13px}.cyh-pie-tj{margin-top:9px;font-size:14.5px;line-height:1.45}.cyh-retos{margin:24px 6px 20px;padding:16px 12px}.cyh-retos p{font-size:16.5px;line-height:1.42}.cyh-retos ul{margin-top:12px}.cyh-pie{margin-top:12px}.cyh-cred{margin-top:8px;line-height:1.42}}
+@media (min-width:375px) and (max-width:620px){.cyh-retos ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.cyh-retos li a{flex-direction:column;justify-content:center;text-align:center;min-height:70px;gap:4px;padding:8px 0;font-size:14px}}
+@media (max-width:374px){.cyh-retos li a{flex-direction:column;justify-content:center;text-align:center;min-height:68px;gap:3px;padding:8px 3px;font-size:14.5px}}
+@media print{.cyh-tj button,.cyh-video,.cyh-testi button,.cien{display:none}.cyh-testi[hidden]{display:block}}
+/* Acceso a "Ciencias y Humanidades", bajo la cabecera de la portada */
+.cien{display:block;background:var(--rojo-osc);color:#F6E7D2;text-decoration:none;padding:16px 0}
+.cien:hover{background:#571610;color:#F6E7D2}
+.cien .wrap{display:flex;align-items:center;gap:12px 24px}
+.cien-fotos{display:flex;flex:none}
+.cien-fotos img{width:66px;height:66px;border-radius:50%;box-shadow:0 0 0 2px var(--rojo-osc),0 0 0 3.5px #D9A650}
+.cien-fotos img+img{margin-left:-14px}
+.cien-txt{flex:1;font-size:18px;line-height:1.4}
+.cien-txt b{display:block;font-family:var(--serif);font-size:clamp(25px,2.6vw,31px);font-weight:600;line-height:1.15;color:#fff}
+.cien-ir{flex:none;background:var(--ocre);color:var(--negro);font-weight:600;font-size:16px;padding:11px 18px;border-radius:2px}
+.cien:hover .cien-ir{background:#E0AA52}
+.cien:focus-visible{outline:3px solid #F0C98A;outline-offset:-6px}
+@media (max-width:359px){.cyh-tj{grid-template-columns:88px minmax(0,1fr);column-gap:12px}.cyh-foto img{width:88px;height:88px}.cyh-tj>.cyh-mat{font-size:17px;letter-spacing:.06em}}
+@media (max-width:900px){.cien-fotos img{width:54px;height:54px}.cien-txt{font-size:17px}.cien-ir{white-space:nowrap}}
+@media (max-width:760px){.cien .wrap{flex-wrap:wrap;gap:12px 16px}.cien-txt{flex:1 1 100%;order:-1}.cien-fotos img{width:46px;height:46px}.cien-ir{flex:1;text-align:center;padding:11px 10px}}
 /* Fichas por curso: estas dos imágenes van más altas, para que se vea bien el motivo */
 .pc-img.entera img{height:clamp(220px,32vw,400px)}
 </style>
@@ -188,6 +236,12 @@
   </div>
   <div class="greca zocalo" aria-hidden="true"></div>
 </section>
+
+<a class="cien" href="#ciencias-y-clasicas"><span class="wrap">
+  <span class="cien-fotos" aria-hidden="true"><img src="ciencias-gianotti-336.webp" width="66" height="66" loading="lazy" decoding="async" alt=""><img src="ciencias-figalli-336.webp" width="66" height="66" loading="lazy" decoding="async" alt=""><img src="ciencias-medicina-336.webp" width="66" height="66" loading="lazy" decoding="async" alt=""><img src="ciencias-barcia-480.webp" width="66" height="66" loading="lazy" decoding="async" alt=""></span>
+  <span class="cien-txt"><b>¿Quieres estudiar Ciencias?</b> Descubre qué pueden aportarte el latín y el griego.</span>
+  <span class="cien-ir">Ver historias <span aria-hidden="true">→</span></span>
+</span></a>
 
 <aside class="aviso-f" id="fechas" aria-label="Próxima fecha importante">
   <div class="wrap">
@@ -372,9 +426,10 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
     <div class="cyh" id="ciencias-y-clasicas" role="group" aria-labelledby="cyh-t">
       <p class="eyebrow">Ciencias y Humanidades</p>
       <h3 id="cyh-t">¿Para qué le sirven el latín y el griego a quien quiere estudiar Ciencias?</h3>
-      <p class="cyh-ent">Una física, un matemático y un médico siguieron caminos distintos. Los tres estudiaron latín y griego.</p>
-      <div class="cyh-tres">
+      <p class="cyh-ent">Una física, un matemático y dos médicos estudiaron latín y griego. ¿Qué papel tuvieron esas lenguas en sus vidas?</p>
+      <div class="cyh-tjs">
         <div class="cyh-tj">
+          <figure class="cyh-foto"><picture><source media="(max-width:620px)" type="image/webp" srcset="ciencias-gianotti-336.webp" width="336" height="336"><img src="ciencias-gianotti-720.webp" width="720" height="480" style="object-position:84% 50%" loading="lazy" decoding="async" alt="Fabiola Gianotti sonríe, con casco blanco y bufanda naranja, junto a los grandes discos dorados de un detector de partículas"></picture><figcaption>En 2011, cuando era portavoz del experimento ATLAS del CERN.</figcaption></figure>
           <p class="cyh-mat">Física</p>
           <h4>Fabiola Gianotti</h4>
           <p>Fue la primera mujer en dirigir el CERN, el centro europeo de investigación en física de partículas. Nuccio Ordine cuenta por qué Gianotti valoraba tanto sus años de latín, griego y piano.</p>
@@ -387,13 +442,15 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
           <p class="video-cred">Habla Nuccio Ordine, en una charla publicada en marzo de 2019. Gianotti dirigía entonces el CERN.</p>
         </div>
         <div class="cyh-tj">
+          <figure class="cyh-foto"><picture><source media="(max-width:620px)" type="image/webp" srcset="ciencias-figalli-336.webp" width="336" height="336"><img src="ciencias-figalli-720.webp" width="720" height="480" style="object-position:50% 50%" loading="lazy" decoding="async" alt="Alessio Figalli, con gafas, traje y corbata, sonríe delante de una pizarra verde"></picture><figcaption>En la École polytechnique, cerca de París, en 2019.</figcaption></figure>
           <p class="cyh-mat">Matemáticas</p>
           <h4>Alessio Figalli</h4>
-          <p>Estudió latín y griego en el liceo clásico Vivona de Roma. En las olimpiadas matemáticas descubrió que quería dedicarse a las matemáticas. En 2018 recibió la medalla Fields.</p>
+          <p>Antes de recibir la medalla Fields, en 2018, estudió latín y griego en el liceo clásico Vivona de Roma. Él mismo dice que el liceo le transmitió motivación, conocimientos y un método de estudio.</p>
           <a class="btn btn-rojo" href="noticias/#figalli">Leer la historia de Alessio Figalli</a>
           <div class="cyh-pie-tj"><p>Noticias del Departamento · IES Sabinar</p></div>
         </div>
-        <div class="cyh-tj">
+        <div class="cyh-tj cyh-f2">
+          <figure class="cyh-foto"><picture><source media="(max-width:620px)" type="image/webp" srcset="ciencias-medicina-336.webp" width="336" height="336"><img src="ciencias-medicina-720.webp" width="720" height="480" style="object-position:52% 50%" loading="lazy" decoding="async" alt="Pintura de un vaso griego: un médico acerca la mano al brazo de un paciente con barba"></picture><figcaption><b>Imagen ilustrativa:</b> un médico griego atiende a un paciente. Vaso ático, h. 480-470 a. C.</figcaption></figure>
           <p class="cyh-mat">Medicina</p>
           <h4>Ashish George</h4>
           <p>Antes de estudiar Medicina, se graduó en Estudios Clásicos. George cuenta que el latín y el griego le facilitaron parte de la carrera. De su formación clásica destaca sobre todo lo que aprendió sobre las emociones humanas y cómo le ayudó a conectar con sus pacientes.</p>
@@ -410,11 +467,38 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
           </ul>
           <button type="button" class="btn btn-borde cyh-cerrar" id="cyh-plegar" hidden>Cerrar el testimonio</button>
         </div>
+        <div class="cyh-tj cyh-f2">
+          <figure class="cyh-foto"><picture><source media="(max-width:620px)" type="image/webp" srcset="ciencias-barcia-480.webp" width="480" height="480"><source media="(min-width:1001px)" type="image/webp" srcset="ciencias-barcia-480.webp" width="480" height="480"><img src="ciencias-barcia-720.webp" width="720" height="480" loading="lazy" decoding="async" alt="Juan José Barcia Goyanes, anciano, con gafas de montura oscura, mira a la cámara delante de unos retratos enmarcados"></picture><figcaption>En 1999. Había nacido en 1901.</figcaption></figure>
+          <p class="cyh-mat">Anatomía · España</p>
+          <h4>Juan José Barcia Goyanes</h4>
+          <p>¿De dónde vienen los nombres de las partes del cuerpo? Para investigar su historia, este médico gallego repasó, ya jubilado, el latín y el griego que había estudiado años atrás. También el árabe y el hebreo, y reunió microfilmes de manuscritos de bibliotecas de todo el mundo.</p>
+          <button type="button" class="btn btn-rojo" id="cyh-leer-b" aria-expanded="true" aria-controls="cyh-barcia" hidden>Leer cómo lo investigó</button>
+          <div class="cyh-pie-tj"><p>Catedrático y rector en la Universitat de València</p></div>
+        </div>
+        <div class="cyh-testi" id="cyh-barcia" role="group" aria-labelledby="cyh-barcia-t">
+          <h5 id="cyh-barcia-t">Diez volúmenes sobre las palabras de la anatomía</h5>
+          <p>Al jubilarse, Barcia Goyanes emprendió una historia del lenguaje anatómico, <i lang="la">Onomatologia anatomica nova</i>. Calculaba que tardaría cuatro o cinco años, pero le llevó mucho más y llegó a diez volúmenes. Así recordaba los preparativos:</p>
+          <blockquote>"Tuve que refrescar muchos idiomas que había estudiado: latín, árabe, hebreo, griego [...]".<cite>Juan José Barcia Goyanes, entrevistado por Jaime Prats. El País, 5 de agosto de 1999.</cite></blockquote>
+          <p>Aprendió además paleografía, que enseña a leer escrituras antiguas. A los 97 años seguía trabajando: preparaba otra obra, sobre los términos anatómicos de la Biblia.</p>
+          <ul>
+            <li><a href="https://elpais.com/diario/1999/08/05/cvalenciana/933880680_850215.html" target="_blank" rel="noopener">Entrevista de Jaime Prats · El País, 5 de agosto de 1999<span class="vh"> (se abre en una pestaña nueva)</span></a>. Completa solo para suscriptores.</li>
+            <li><a href="https://barciagoyanes.blogspot.com/2016/08/catedra-barcia-goyanes-en-la-ucv.html" target="_blank" rel="noopener">Sus recuerdos sobre cómo se preparó · Blog Barcia<span class="vh"> (se abre en una pestaña nueva)</span></a></li>
+            <li><a href="https://www.uv.es/uvweb/rectorado/es/premios-distinciones/medalla-uv/medalla-uv-siglo-xx/fecha-entrega/entrega-medalla-uv-al-dr-juan-jose-barcia-goyanes-1285873353809/Medalla.html?id=1285878568547" target="_blank" rel="noopener">Biografía y obras · Universitat de València<span class="vh"> (se abre en una pestaña nueva)</span></a></li>
+          </ul>
+          <p class="cyh-juega"><a href="retos/#medicina">Juega con seis palabras de la medicina</a></p>
+          <button type="button" class="btn btn-borde cyh-cerrar" id="cyh-plegar-b" hidden>Cerrar el texto</button>
+        </div>
+      </div>
+      <div class="cyh-retos" role="group" aria-labelledby="cyh-retos-t">
+        <div class="cyh-retos-c"><h4 id="cyh-retos-t">Sabes más griego y latín de lo que imaginas</h4>
+        <p>¿Qué animal se esconde en un músculo? ¿Y qué alimento en una galaxia? Elige un tema y ponte a prueba con seis preguntas.</p></div>
+        <ul><li><a href="retos/#movil"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M10 3H30V37H10ZM17 7H23M18 33H22"/></svg>Tu móvil</a></li><li><a href="retos/#medicina"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 35Q-5 16 8 7Q15 3 20 12Q25 3 32 7Q45 16 20 35M2 20H14L17 15L21 25L24 20H38"/></svg>Medicina</a></li><li><a href="retos/#matematicas"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 35L20 4L37 35ZM11 21H29L20 35ZM7 28H11V35"/></svg>Matemáticas</a></li><li><a href="retos/#derecho"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 3V35M9 36H31M5 10H35M9 10L2 25H16ZM31 10L24 25H38ZM2 25Q9 34 16 25M24 25Q31 34 38 25"/></svg>Derecho</a></li><li><a href="retos/#psicologia"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 20Q20 -5 38 20Q20 45 2 20ZM27 20A7 7 0 1 1 13 20A7 7 0 1 1 27 20"/></svg>Psicología</a></li><li><a href="retos/#astronomia"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M33 20A13 13 0 1 1 7 20A13 13 0 1 1 33 20M7 21C-14 40 30 25 37 13Q40 7 31 12M6 4V10M3 7H9"/></svg>Astronomía</a></li></ul>
       </div>
       <div class="cyh-pie">
         <details><summary>Qué cuenta Ordine, en pocas líneas</summary><p>Ordine pone a Fabiola Gianotti como ejemplo de para qué sirve una lengua antigua: estudió latín y griego en el instituto y diez años de piano. Cuando los periodistas le preguntan de qué le sirvió todo eso a una física, ella responde que, si hoy es una buena física, es también por aquella formación.</p></details>
         <a href="noticias/#liceo-clasico">Qué dicen los datos del liceo clásico italiano</a>
       </div>
+      <p class="cyh-cred">Imágenes, recortadas y reducidas. Fabiola Gianotti: foto de <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Fabiola_Gianotti.jpg" target="_blank" rel="noopener">Claudia Marcelloni De Oliveira<span class="vh"> (se abre en una pestaña nueva)</span></a>, ATLAS Experiment © 2011 CERN, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0<span class="vh"> (se abre en una pestaña nueva)</span></a>. Alessio Figalli: foto de <a href="https://commons.wikimedia.org/wiki/File:Centre_de_math%C3%A9matiques_Laurent_Schwartz_%C3%89cole_polytechnique_(48241085792).jpg" target="_blank" rel="noopener">Jérémy Barande<span class="vh"> (se abre en una pestaña nueva)</span></a>, École polytechnique, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.es" target="_blank" rel="noopener">CC BY-SA 2.0<span class="vh"> (se abre en una pestaña nueva)</span></a>. Esos dos recortes llevan la misma licencia que cada foto. Medicina: aríbalo del Pintor de la Clínica (Museo del Louvre), foto de <a href="https://commons.wikimedia.org/wiki/File:Medicine_aryballos_Louvre_CA1989-2183.jpg" target="_blank" rel="noopener">Bibi Saint-Pol<span class="vh"> (se abre en una pestaña nueva)</span></a>, dominio público. Juan José Barcia Goyanes: foto de <a href="https://commons.wikimedia.org/wiki/File:Doctor_Barcia_Goyanes.jpg" target="_blank" rel="noopener">CRESPO-AZORIN<span class="vh"> (se abre en una pestaña nueva)</span></a>, dominio público.</p>
     </div>
     <script>
     /* El vídeo se pide a YouTube solo al pulsar. Al cerrarlo se quita, se detiene y el foco vuelve al botón. */
@@ -433,14 +517,16 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
       c.addEventListener('click',cerrar);
       v.addEventListener('keydown',function(e){ if(e.key==='Escape') cerrar(); });
       b.hidden=false;
-      /* El testimonio está escrito en la página: sin JavaScript se lee entero; con él, se pliega y se abre desde su botón. */
-      var l=document.getElementById('cyh-leer'),t=document.getElementById('cyh-testi'),x=document.getElementById('cyh-plegar');
-      function ver(si){ t.hidden=!si;l.setAttribute('aria-expanded',si?'true':'false'); }
-      function plegar(){ ver(false);l.focus(); }
-      l.addEventListener('click',function(){ ver(t.hidden); if(!t.hidden) t.scrollIntoView({block:'nearest'}); });
-      x.addEventListener('click',plegar);
-      [l,t].forEach(function(e){ e.addEventListener('keydown',function(k){ if(k.key==='Escape'&&!t.hidden) plegar(); }); });
-      ver(false);l.hidden=x.hidden=false;
+      /* Los textos desplegables están escritos en la página: sin JavaScript se leen enteros; con él, se pliegan y se abren desde su botón. */
+      [['cyh-leer','cyh-testi','cyh-plegar'],['cyh-leer-b','cyh-barcia','cyh-plegar-b']].forEach(function(n){
+        var l=document.getElementById(n[0]),t=document.getElementById(n[1]),x=document.getElementById(n[2]);
+        function ver(si){ t.hidden=!si;l.setAttribute('aria-expanded',si?'true':'false'); }
+        function plegar(){ ver(false);l.focus(); }
+        l.addEventListener('click',function(){ ver(t.hidden); if(!t.hidden) t.scrollIntoView({block:'nearest'}); });
+        x.addEventListener('click',plegar);
+        [l,t].forEach(function(e){ e.addEventListener('keydown',function(k){ if(k.key==='Escape'&&!t.hidden) plegar(); }); });
+        ver(false);l.hidden=x.hidden=false;
+      });
       /* Quien llega desde Familias: cuando termina de cargar la página, se recoloca aquí si aún no ha tocado nada. */
       if(location.hash==='#ciencias-y-clasicas'){
         var quieto=true;
@@ -516,7 +602,7 @@ var y=h.getFullYear(),m=Math.floor(f/100),d=f%100,hoy=Date.UTC(y,m-1,d),c=null;f
       <details><summary>¿Tengo que haber estudiado Latín en 4.º de ESO para hacer el Bachillerato de Humanidades?</summary><div class="resp"><p>No. En 1.º de Bachillerato, Latín I y Griego I empiezan desde cero. Y el alfabeto griego no es un obstáculo: <a href="aprende/#alfabeto">mira cómo se aprende en cuatro minutos</a>. Si has cursado Latín en 4.º, llegas con ventaja, pero no es imprescindible.</p></div></details>
       <details><summary>¿Es muy difícil?</summary><div class="resp"><p>Exige constancia, como cualquier materia, pero se aprende paso a paso y con mucho acompañamiento. En la PAU de 2026, el alumnado del IES Sabinar obtuvo una media de 8,58 en Griego II (7 presentados) y de 8,14 en Latín II (8 presentados), entre las más altas del centro.</p></div></details>
       <details><summary>¿Me cierra puertas si luego quiero estudiar otra cosa?</summary><div class="resp"><p>No. Con el Bachillerato y la PAU puedes acceder a cualquier grado universitario. Las ponderaciones solo suman: en algunos grados, Latín II y Griego II te dan puntos extra; en los demás, cuentan las otras materias.</p></div></details>
-      <details><summary>¿Sirve el latín si voy a estudiar Ciencias o Medicina?</summary><div class="resp"><p>Sí. El griego es la lengua de la Medicina: cardiología, anestesia, diagnóstico, hemorragia, pediatría… Quien lo conoce entiende los términos en lugar de memorizarlos. Para entrar en los grados de Ciencias de la Salud ponderan las materias científicas, así que tu camino es el Bachillerato de Ciencias, y el Latín de 4.º de ESO es compatible con él: es la mejor forma de llevarte esa ventaja. Además, traducir entrena lo que piden todas las carreras: comprender, analizar y expresarse con precisión.</p><p><a href="#ciencias-y-clasicas">Descubre tres historias de la física, las matemáticas y la medicina</a></p></div></details>
+      <details><summary>¿Sirve el latín si voy a estudiar Ciencias o Medicina?</summary><div class="resp"><p>Sí. El griego es la lengua de la Medicina: cardiología, anestesia, diagnóstico, hemorragia, pediatría… Quien lo conoce entiende los términos en lugar de memorizarlos. Para entrar en los grados de Ciencias de la Salud ponderan las materias científicas, así que tu camino es el Bachillerato de Ciencias, y el Latín de 4.º de ESO es compatible con él: es la mejor forma de llevarte esa ventaja. Además, traducir entrena lo que piden todas las carreras: comprender, analizar y expresarse con precisión.</p><p><a href="#ciencias-y-clasicas">Descubre cuatro historias de la física, las matemáticas y la medicina</a></p></div></details>
       <details><summary>¿Por qué es tan importante marcar Latín y Griego cuando me pregunten?</summary><div class="resp"><p>Porque las materias se imparten cuando hay alumnado que las pide. Si te interesan, márcalas cuando el instituto pregunte por las materias del curso siguiente. Tienes todas las fechas en el <a href="/descargas/calendario-de-matricula.pdf" target="_blank" rel="noopener">calendario de matrícula (PDF)<span class="vh"> (se abre en una pestaña nueva)</span></a>.</p></div></details>
       <details><summary>¿Dónde puedo preguntar?</summary><div class="resp"><p>En el Departamento de Orientación, en el Departamento de Latín y Griego o llamando al instituto al <a href="tel:+34950156783">950 156 783</a>. Te atenderemos encantados.</p></div></details>
     </div>

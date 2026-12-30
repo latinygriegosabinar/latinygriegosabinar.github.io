@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sabes más griego y latín de lo que imaginas: seis retos · Latín y Griego · IES Sabinar</title>
+<meta name="description" content="Seis retos de etimología griega y latina: el móvil, la medicina, las matemáticas, el derecho, la psicología y la astronomía. Seis preguntas y una sorpresa en cada uno.">
+<link rel="canonical" href="https://latinygriegosabinar.github.io/retos/">
+<meta name="theme-color" content="#1B1714">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Latín y Griego · IES Sabinar">
+<meta property="og:title" content="Sabes más griego y latín de lo que imaginas · Latín y Griego · IES Sabinar">
+<meta property="og:description" content="Seis retos de etimología griega y latina: el móvil, la medicina, las matemáticas, el derecho, la psicología y la astronomía. Seis preguntas y una sorpresa en cada uno.">
+<meta property="og:url" content="https://latinygriegosabinar.github.io/retos/">
+<meta property="og:image" content="https://latinygriegosabinar.github.io/tarjeta-aprende.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Latín y Griego, IES Sabinar: Aprende y juega. Prueba cuánto latín y griego sabes ya.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://latinygriegosabinar.github.io/tarjeta-aprende.jpg">
+<link rel="preload" href="../fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo.css?v=20261205">
+<style>
+/* Seis retos: colección de preguntas */
+.rt{padding:40px 0 56px;overflow-wrap:anywhere}
+.rt-volver{display:inline-block;padding:8px 0;font-weight:600;color:var(--rojo)}
+.rt h2{font-family:var(--serif);font-weight:600;font-size:clamp(30px,4vw,40px);line-height:1.1;color:var(--rojo-osc);margin:0}
+.rt h2:focus,#rt-exp:focus{outline:none}
+.rt-cont{margin-top:8px;font-size:17px;color:#5A4A35}
+.rt-temas{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rt-temas li{margin:0;display:flex}
+.rt-temas a{flex:1;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto 1fr;gap:6px 14px;background:#FBF6EE;border:1px solid var(--ocre);border-top:4px solid var(--rojo);padding:18px 20px 20px;color:var(--tinta);text-decoration:none}
+.rt-temas a:hover{background:#fff}
+.rt-temas svg{width:42px;height:42px;color:var(--rojo);grid-row:1 / span 2}
+.rt-temas b{font-family:var(--serif);font-weight:600;font-size:28px;line-height:1.1;color:var(--rojo-osc)}
+.rt-temas small{display:block;font-family:var(--sans);font-weight:600;font-size:14px;line-height:1.4;color:var(--ocre-osc);margin-top:2px}
+.rt-temas span{grid-column:2;font-size:16.5px;line-height:1.45}
+.rt-juego{max-width:760px;margin:0 auto;scroll-margin-top:16px}
+.rt-caja{background:#FBF6EE;border:1px solid var(--ocre);border-top:4px solid var(--rojo);padding:24px 28px 28px;margin-top:8px}
+.rt-paso{font-weight:600;font-size:15px;color:var(--ocre-osc);margin:0}
+.rt-barra{display:flex;gap:6px;margin:10px 0 18px}
+.rt-barra i{flex:1;height:5px;background:var(--marfil-2)}
+.rt-barra .ya{background:var(--ocre)}.rt-barra .si{background:#41704A}.rt-barra .no{background:var(--rojo)}
+.rt-cab{display:flex;align-items:center;gap:14px}
+.rt-ico{flex:none;width:46px;height:46px;padding:7px;color:#FFF8EC;background:var(--rojo);border-radius:50%}
+.rt-caja h2+p,#rt-preg{margin-top:12px;font-size:18.5px;line-height:1.5}
+.rt em,.rt i[lang]{font-family:var(--serif);font-size:1.15em;line-height:1;font-style:italic}
+.rt em[lang="grc"],.rt i[lang="grc"]{font-style:normal;font-size:1.1em}
+.rt em[lang="ar"]{font-family:serif;font-style:normal}
+.rt-ops{display:grid;gap:10px;margin-top:18px}
+.rt-ops button{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:12px 16px;font:500 17px/1.35 var(--sans);text-align:left;background:#fff;color:var(--tinta);border:1.5px solid var(--ocre);border-radius:2px;cursor:pointer;touch-action:manipulation}
+.rt-ops button:hover:not(:disabled){background:var(--marfil)}
+.rt-ops button:disabled{cursor:default;color:#5A4A35;border-color:#D9C7A6;opacity:1}
+.rt-ops button.bien{background:#E4EEDF;color:#1E4530;border-color:#41704A;font-weight:600}
+.rt-ops button.mal{background:#F8E3D9;color:#6A1D17;border-color:var(--rojo)}
+.rt-l{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--marfil-2);color:var(--rojo-osc);font-weight:700;font-size:15px}
+.rt-ops button:hover:not(:disabled) .rt-l{background:var(--rojo);color:#FFF8EC}
+.rt-ops button.bien::after,.rt-ops button.mal::after{margin-left:auto;font-weight:700}
+.rt-ops button.bien::after{content:"✓"}
+.rt-ops button.mal::after{content:"✗"}
+#rt-exp{margin-top:18px;border-left:3px solid var(--ocre);padding-left:16px;font-size:17px;line-height:1.55;scroll-margin-bottom:16px}
+#rt-exp:empty{display:none}
+.rt-caja b{color:var(--rojo-osc)}
+.rt #rt-exp svg,.rt-extra svg,.rt-glos svg{display:block;margin:12px auto;max-width:100%}
+.rt-caja p+p{margin-top:10px}
+.rt .btn{border:0;cursor:pointer;font-family:var(--sans);line-height:1.35;margin-top:18px;width:100%;min-height:52px;touch-action:manipulation}
+.rt .btn+.btn{margin-top:10px}
+.rt .btn-borde{background:transparent;border:1.5px solid var(--rojo)}
+.rt .btn-borde:hover{background:var(--rojo)}
+.rt-extra{font-size:17px;line-height:1.55}
+.rt summary{cursor:pointer;font-weight:600;color:var(--rojo);padding:10px 0}
+.rt summary:focus-visible{outline:3px solid var(--rojo);outline-offset:2px}
+.rt details p,.rt-extra p{margin:0 0 8px}
+/* Las piezas de cada palabra: forma antigua, significado y suma */
+.rt-pz{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px 8px;margin:10px 0 12px;padding:0;list-style:none}
+.rt-pz li{display:flex;flex-direction:column;justify-content:center;background:var(--marfil);border:1px solid var(--ocre);padding:7px 14px 9px;text-align:center;min-width:92px}
+.rt-pz li+li{position:relative;margin-left:16px}
+.rt-pz li+li::before{content:"+";position:absolute;left:-21px;top:50%;transform:translateY(-50%);font-weight:700;font-size:20px;color:var(--ocre-osc)}
+.rt-pz.va li+li::before{content:"→";left:-23px;font-size:18px}
+.rt-pz em{font-size:25px;line-height:1.25;color:var(--rojo-osc);font-weight:600}
+.rt-pz span{font-size:14.5px;line-height:1.3;color:#5A4A35}
+.rt-res{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid #D9C7A6;font-size:16px;line-height:1.4}
+.rt-res li{padding:7px 0 7px 26px;border-bottom:1px solid #D9C7A6;position:relative}
+.rt-res li::before{content:"✓";position:absolute;left:2px;font-weight:700;color:#2F5C39}
+.rt-res .no::before{content:"✗";color:var(--rojo)}
+.rt-extra{margin-top:18px;background:var(--marfil);border-left:4px solid var(--ocre);padding:14px 18px}
+.rt-extra h4,.rt-glos h4{font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.15;color:var(--rojo-osc);margin:0 0 6px}
+.rt-fin{display:grid;gap:10px;margin-top:18px}.rt .rt-fin .btn{margin:0;display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none}
+.rt-voc{font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.35}
+.rt-lex{margin-top:36px;max-width:900px}
+.rt-juego:not([hidden])~.rt-lex{max-width:760px;margin:18px auto 0}
+.rt-juego:not([hidden])~.rt-lex .rt-lex-t{display:none}
+
+.rt-juego:not([hidden])~.rt-mas{max-width:760px;margin-left:auto;margin-right:auto}
+.rt-lex h2{font-size:28px}
+.rt-glos{border-bottom:1px solid var(--ocre)}
+.rt-glos h3{font-family:var(--serif);font-weight:600;font-size:23px;color:var(--rojo-osc);margin:16px 0 2px}
+.rt-glos>div{padding-bottom:4px}
+.rt-glos>summary{padding:13px 0}
+.rt-mas{margin-top:34px;border-top:1px solid var(--ocre);padding-top:18px;max-width:900px;font-size:16.5px;line-height:1.6}
+.rt-mas a{color:var(--rojo)}
+.rt-mas p+p,.rt-mas details{margin-top:8px}
+.rt-mas ul{margin:4px 0 0;padding-left:20px}
+.rt-mas li+li{margin-top:6px}
+.rt [hidden]{display:none}
+@media (max-width:900px){.rt-temas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.rt{padding:24px 0 40px}.rt-temas{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:16px}.rt-temas a{padding:14px 16px 16px}.rt-temas b{font-size:26px}.rt-caja{padding:18px 16px 20px}.rt-caja h2{font-size:29px}.rt-pz{margin:6px 0 8px}.rt-pz li{padding:3px 10px 5px;min-width:72px}.rt-pz em{font-size:21.5px;line-height:1.2}#rt-exp{margin-top:14px;font-size:16.5px;line-height:1.5}.rt-ops{gap:8px;margin-top:14px}.rt .btn{margin-top:14px}.rt-extra{padding:12px 14px}}
+/* Aviso de que la explicación sigue: solo aparece si el botón "Siguiente" queda fuera de la pantalla */
+.rt-baja{position:fixed;right:14px;bottom:10px;z-index:5;min-height:44px;padding:9px 18px;font:600 15.5px/1.3 var(--sans);color:#1B1714;background:var(--ocre);border:2px solid var(--rojo-osc);border-radius:24px;box-shadow:0 2px 8px rgba(27,23,20,.35);white-space:nowrap;cursor:pointer;touch-action:manipulation}
+@media (max-width:350px){.rt{padding-top:12px}.rt-caja{padding:12px 12px 16px}.rt-barra{margin:6px 0 10px}.rt-ico{width:36px;height:36px;padding:6px}.rt-caja h2{font-size:26px}.rt-caja h2+p,#rt-preg{font-size:17px;line-height:1.4;margin-top:8px}.rt-ops{gap:6px;margin-top:10px}.rt-ops button{min-height:46px;padding:7px 10px;gap:10px;font-size:16px}#rt-exp{padding-left:11px;line-height:1.45}}
+@media print{.rt-baja,.rt-lista,.rt-juego,.rt .btn{display:none}}
+.rt-nw{white-space:nowrap}
+#rt-sig{scroll-margin-bottom:16px}
+</style>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="marca" href="../"><span class="marca-logo"><picture><source type="image/webp" srcset="../mochuelo-romano-240.webp"><img src="../mochuelo-romano-240.png" width="186" height="240" alt=""></picture></span><span class="marca-txt"><b>Latín y Griego</b><span>IES Sabinar · Roquetas de Mar</span></span></a>
+    <nav aria-label="Secciones">
+      <a href="../familias/" class="nv-pill nv-fam"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.5" cy="6.5" r="3"/><circle cx="16.5" cy="7.5" r="2.5"/><path d="M2.5 20c0-4 2.7-7 6-7s6 3 6 7z"/><path d="M13.5 20c.3-3 1.5-5.5 3-5.5s4.2 2 4.7 5.5z"/></svg>Información para familias</a>
+      <a href="../#alumnos" class="nv-pill nv-alu">Información para alumnos</a>
+      <span class="nv-sep" aria-hidden="true"></span>
+      <a href="../4eso/">Latín 4.º ESO</a>
+      <a href="../griego/">Griego</a>
+      <a href="../bachillerato/">Bachillerato</a>
+      <a href="../adultos/">Adultos</a>
+      <a href="../aprende/">Aprende y juega</a>
+      <a href="../galeria/">Arte antiguo</a>
+      <a href="../noticias/">Noticias</a>
+      <a href="../programaciones/">Programaciones</a>
+      <a href="../pau/" class="nv-pill nv-pau">PAU</a>
+      <a href="../#contacto" class="nv-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zm2 2v.5l7 4.5 7-4.5V7zm14 2.9-7 4.5-7-4.5V17h14z"/></svg>Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="cab-pag">
+  <div class="wrap">
+    <p class="eyebrow"><a href="../#ciencias-y-clasicas">← Ciencias y Humanidades</a></p>
+    <h1>Sabes más griego y latín de lo que imaginas</h1>
+    <p class="intro">Cada reto tiene seis palabras que ya conoces y una sorpresa al final. Todas esconden latín o griego.</p>
+  </div>
+</section>
+
+<section class="rt" id="temas" aria-label="Retos de etimología">
+  <div class="wrap">
+    <div id="rt-lista" class="rt-lista">
+      <h2 id="rt-t" tabindex="-1">Elige un reto</h2>
+      <p class="rt-cont" id="rt-cuenta">Para jugar hace falta JavaScript. Sin él, puedes leer las palabras y sus respuestas en el glosario.</p>
+      <ul class="rt-temas" hidden>
+        <li><a href="#movil"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M10 3H30V37H10ZM17 7H23M18 33H22"/></svg><b>Tu móvil<small>Reto 1</small></b><span>¿Qué diría un romano al escuchar un audio?</span></a></li>
+        <li><a href="#medicina"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 35Q-5 16 8 7Q15 3 20 12Q25 3 32 7Q45 16 20 35M2 20H14L17 15L21 25L24 20H38"/></svg><b>Medicina<small>Reto 2</small></b><span>¿Qué animal se esconde en un músculo?</span></a></li>
+        <li><a href="#matematicas"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 35L20 4L37 35ZM11 21H29L20 35ZM7 28H11V35"/></svg><b>Matemáticas<small>Reto 3</small></b><span>¿Qué extraño nombre recibió en latín la raíz de dos?</span></a></li>
+        <li><a href="#derecho"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 3V35M9 36H31M5 10H35M9 10L2 25H16ZM31 10L24 25H38ZM2 25Q9 34 16 25M24 25Q31 34 38 25"/></svg><b>Derecho<small>Reto 4</small></b><span>¿Qué objeto dio nombre al dinero público de Roma?</span></a></li>
+        <li><a href="#psicologia"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 20Q20 -5 38 20Q20 45 2 20ZM27 20A7 7 0 1 1 13 20A7 7 0 1 1 27 20"/></svg><b>Psicología<small>Reto 5</small></b><span>¿A qué teme quien tiene acrofobia?</span></a></li>
+        <li><a href="#astronomia"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M33 20A13 13 0 1 1 7 20A13 13 0 1 1 33 20M7 21C-14 40 30 25 37 13Q40 7 31 12M6 4V10M3 7H9"/></svg><b>Astronomía<small>Reto 6</small></b><span>¿Qué alimento se esconde en una galaxia?</span></a></li>
+      </ul>
+    </div>
+    <div class="rt-juego" id="rt-juego" hidden>
+      <a class="rt-volver" id="rt-volver" href="#temas">← Todos los retos</a>
+      <div id="rt-zona"></div>
+    </div>
+    <div class="rt-lex" id="glosario">
+      <div class="rt-lex-t"><h2>Glosario</h2>
+      <p class="rt-cont">Aquí están las respuestas. Mejor, después de jugar.</p></div>
+      <details class="rt-glos" id="glosario-movil"><summary>Tu móvil: las seis palabras y el reto final, con las respuestas</summary><h3>Teléfono</h3><div id="g-movil-0"><ul class="rt-pz"><li><em lang="grc">τῆλε</em><span>lejos</span></li><li><em lang="grc">φωνή</em><span>voz, sonido</span></li></ul><p>Con dos piezas antiguas se creó una palabra moderna. Guarda la primera para el reto final.</p></div><h3>Móvil</h3><div id="g-movil-1"><ul class="rt-pz"><li><em lang="la">mobilis</em><span>que puede moverse</span></li></ul><p>Piensa en un teléfono fijo y en uno móvil. ¿Ves por qué se eligió ese adjetivo?</p></div><h3>Icono</h3><div id="g-movil-2"><ul class="rt-pz"><li><em lang="grc">εἰκών</em><span>imagen</span></li></ul><p>La palabra dio un buen rodeo antes de llegar a tu pantalla: del griego bizantino pasó al ruso, del ruso al francés y del francés al español. ¿Qué imagen elegirías para representar a tu instituto?</p></div><h3>Fotografía</h3><div id="g-movil-3"><ul class="rt-pz"><li><em lang="grc">φῶς, φωτός</em><span>luz</span></li><li><em lang="grc">γράφω</em><span>escribo, dibujo</span></li></ul><p>¿De dónde sale la t de "foto"? De la segunda forma, <em lang="grc">φωτός</em>, que enseña la raíz <em lang="grc">φωτ-</em>. También está en "fotosíntesis".</p></div><h3>Audio</h3><div id="g-movil-4"><ul class="rt-pz"><li><em lang="la">audio</em><span>yo oigo</span></li></ul><p>Es una forma del verbo <em lang="la">audire</em>, "oír", como en "audición" y "auditorio". Pero reconocer el latín no basta para saber por dónde ha viajado una palabra: "audio" nos llegó a través del inglés.</p></div><h3>Vídeo</h3><div id="g-movil-5"><ul class="rt-pz"><li><em lang="la">video</em><span>yo veo</span></li></ul><p>Es una forma del verbo <em lang="la">videre</em>, "ver", y también vino por el inglés. Con <em lang="la">audio</em> y <em lang="la">video</em> ya sabes decir en latín dos cosas que haces al ver una película.</p></div><h3>Reto final</h3><div id="g-movil-x"><h4>Una palabra con dos lenguas</h4><p>Separa "televisión" en dos piezas. ¿De qué lengua viene cada una? ¿Y las dos de "telescopio"?</p><details><summary>Comprobar mi respuesta</summary><p>"Televisión" une el griego <em lang="grc">τῆλε</em>, "lejos", con "visión", del latín <em lang="la">visio</em>: visión a distancia. Es una palabra híbrida. En "telescopio", en cambio, las dos piezas son griegas.</p></details></div></details>
+      <details class="rt-glos" id="glosario-medicina"><summary>Medicina: las seis palabras y el reto final, con las respuestas</summary><h3>Cardiología</h3><div id="g-medicina-0"><ul class="rt-pz"><li><em lang="grc">καρδία</em><span>corazón</span></li><li><em lang="grc">-λογία</em><span>estudio</span></li></ul><p>También está en "taquicardia". El final <span class="rt-nw">-logía</span> lo encontrarás en muchas otras ciencias.</p></div><h3>Dental</h3><div id="g-medicina-1"><ul class="rt-pz"><li><em lang="la">dens, dentis</em><span>diente</span></li></ul><p>¿Por qué en latín se aprenden dos formas? Porque la segunda enseña la raíz: <em lang="la">dentis</em> sin la terminación deja <em>dent-</em>, como en "dentista", "dentadura" y "dental".</p></div><h3>Pediatría</h3><div id="g-medicina-2"><ul class="rt-pz"><li><em lang="grc">παῖς, παιδός</em><span>niño, niña</span></li><li><em lang="grc">ἰατρεία</em><span>tratamiento médico</span></li></ul><p>Los médicos del siglo XIX formaron el término con piezas griegas. Cuidado con los parecidos: "pedicura" viene del latín <em lang="la">pes, pedis</em>, "pie".</p></div><h3>Hematología</h3><div id="g-medicina-3"><ul class="rt-pz"><li><em lang="grc">αἷμα, αἵματος</em><span>sangre</span></li><li><em lang="grc">-λογία</em><span>estudio</span></li></ul><p>La raíz aparece como hemat- en "hematoma" y como hemo- en "hemoglobina" y "hemorragia".</p></div><h3>Neurología</h3><div id="g-medicina-4"><ul class="rt-pz"><li><em lang="grc">νεῦρον</em><span>tendón; más tarde, nervio</span></li><li><em lang="grc">-λογία</em><span>estudio</span></li></ul><p>Los tendones son fuertes y con ellos se hacían cuerdas de arco. Los médicos griegos aplicaron después el mismo nombre a los nervios. Las palabras también cambian de oficio.</p></div><h3>Músculo</h3><div id="g-medicina-5"><ul class="rt-pz"><li><em lang="la">mus, muris</em><span>ratón</span></li><li><em lang="la">-culus</em><span>pequeño</span></li></ul><p><em lang="la">Musculus</em> significaba "ratoncito" y también "músculo". Dobla el brazo y mira cómo se mueve el bíceps: así puedes imaginar la comparación. "Muscular" es un derivado posterior.</p></div><h3>Reto final</h3><div id="g-medicina-x"><h4>En la consulta</h4><p>Un paciente te pregunta qué es la neurocardiología. Explícaselo sin usar <em>neuro-</em> ni <em>cardio-</em>.</p><details><summary>Comprobar mi respuesta</summary><p>Por ejemplo: "Estudia cómo se relacionan el sistema nervioso y el corazón".</p></details><p>Para ampliar, en línea: <a href="https://www.youtube.com/watch?v=NmPoN1lb9zA" target="_blank" rel="noopener">entrevista a Bertha Gutiérrez Rodilla, doctora en Medicina y en Filología Hispánica, sobre el lenguaje de la medicina (UIMP, YouTube)<span class="vh"> (se abre en una pestaña nueva)</span></a>.</p></div></details>
+      <details class="rt-glos" id="glosario-matematicas"><summary>Matemáticas: las seis palabras y el reto final, con las respuestas</summary><h3>Cálculo</h3><div id="g-matematicas-0"><ul class="rt-pz"><li><em lang="la">calculus</em><span>piedrecita</span></li></ul><p>Moviendo piedras se podían hacer cuentas. Y cuando se habla de un "cálculo renal", la palabra conserva la imagen de una piedra.</p></div><h3>Dígito</h3><div id="g-matematicas-1"><ul class="rt-pz"><li><em lang="la">digitus</em><span>dedo</span></li></ul><p>Prueba a contar con las dos manos. La misma palabra latina nos ha dado "dedo" y "dígito".</p></div><h3>Geometría</h3><div id="g-matematicas-2"><ul class="rt-pz"><li><em lang="grc">γῆ</em><span>tierra</span></li><li><em lang="grc">μέτρον</em><span>medida</span></li></ul><p>Medir una parcela es hacer geometría.</p></div><h3>Pentágono</h3><div id="g-matematicas-3"><ul class="rt-pz"><li><em lang="grc">πέντε</em><span>cinco</span></li><li><em lang="grc">γωνία</em><span>ángulo</span></li></ul><p>Aquí contar no basta. Un pentágono convexo tiene cinco ángulos, cinco lados y cinco diagonales, y solo el griego te dice cuáles le dan nombre.</p><svg viewBox="0 0 160 110" width="160" style="display:block;margin:10px auto;max-width:100%" role="img" aria-label="Pentágono con sus cinco vértices destacados y sus cinco diagonales en ocre" fill="none" stroke="#81281d" stroke-width="2"><path stroke="#bfa678" d="M80 7L110 94L32 40H128L50 94Z"/><path d="M80 7L128 40L110 94H50L32 40Z"/><circle cx="80" cy="7" r="4" fill="#94291f"/><circle cx="128" cy="40" r="4" fill="#94291f"/><circle cx="110" cy="94" r="4" fill="#94291f"/><circle cx="50" cy="94" r="4" fill="#94291f"/><circle cx="32" cy="40" r="4" fill="#94291f"/></svg></div><h3>Radio</h3><div id="g-matematicas-4"><ul class="rt-pz"><li><em lang="la">radius</em><span>varilla, radio de una rueda</span></li></ul><p>En la rueda, el radio es una varilla. En geometría, es el segmento que une el centro con un punto de la circunferencia. Dos radios alineados y en sentidos opuestos forman un diámetro.</p><svg viewBox="0 0 160 110" width="160" style="display:block;margin:10px auto;max-width:100%" role="img" aria-label="Rueda con un radio destacado" fill="none" stroke="#81281d" stroke-width="2"><circle cx="80" cy="55" r="48"/><path stroke="#bfa678" transform="rotate(30 80 55)" d="M80 55h48"/><path stroke="#bfa678" transform="rotate(60 80 55)" d="M80 55h48"/><path stroke="#bfa678" transform="rotate(90 80 55)" d="M80 55h48"/><path stroke="#bfa678" transform="rotate(120 80 55)" d="M80 55h48"/><path stroke="#bfa678" transform="rotate(150 80 55)" d="M80 55h48"/><path stroke="#bfa678" transform="rotate(180 80 55)" d="M80 55h48"/><path stroke="#bfa678" transform="rotate(210 80 55)" d="M80 55h48"/><path stroke="#bfa678" transform="rotate(240 80 55)" d="M80 55h48"/><path stroke="#bfa678" transform="rotate(270 80 55)" d="M80 55h48"/><path stroke="#bfa678" transform="rotate(300 80 55)" d="M80 55h48"/><path stroke="#bfa678" transform="rotate(330 80 55)" d="M80 55h48"/><path stroke-width="5" d="M80 55h48"/></svg></div><h3>La raíz de dos</h3><div id="g-matematicas-5"><ul class="rt-pz va"><li><em lang="grc">ἄλογος</em><span>irracional; sin palabra</span></li><li><em lang="ar" dir="rtl">أصمّ</em><span>sordo</span></li><li><em lang="la">surdus</em><span>sordo</span></li></ul><p>√2 es irracional porque no puede escribirse como fracción de dos enteros con denominador distinto de cero. En inglés, estas raíces todavía se llaman <em lang="en">surds</em>.</p></div><h3>Reto final</h3><div id="g-matematicas-x"><h4>El número sordo</h4><p>Imagina un cuadrado de lado 1. ¿Dónde se esconde el "número sordo" que acabas de conocer? ¿Y mide exactamente 1,414?</p><svg viewBox="0 0 160 110" width="160" style="display:block;margin:10px auto;max-width:100%" role="img" aria-label="Cuadrado de lado uno con una diagonal marcada" fill="none" stroke="#81281d" stroke-width="2"><path d="M32 10h88v88H32Z"/><path stroke-dasharray="5 3" d="M32 98L120 10"/><text x="128" y="58" stroke="none" fill="#31241b">1</text><text x="72" y="52" stroke="none" fill="#31241b">?</text></svg><details><summary>Comprobar mi respuesta</summary><p>En la diagonal. Por el teorema de Pitágoras, su longitud al cuadrado es 1² + 1² = 2, así que mide √2. No es exactamente 1,414, porque 1,414² = 1,999396. Pitágoras da la longitud. Que √2 es irracional hay que demostrarlo aparte.</p></details><p>Para ampliar, en línea: <a href="https://www.youtube.com/watch?v=71kJf9pubuI" target="_blank" rel="noopener">conferencia completa de Bertha Gutiérrez Rodilla sobre lenguaje y ciencia (YouTube)<span class="vh"> (se abre en una pestaña nueva)</span></a>.</p></div></details>
+      <details class="rt-glos" id="glosario-derecho"><summary>Derecho: las seis palabras y el reto final, con las respuestas</summary><h3>Abogado</h3><div id="g-derecho-0"><ul class="rt-pz"><li><em lang="la">ad</em><span>hacia</span></li><li><em lang="la">vocare</em><span>llamar</span></li></ul><p>En "abogado" se esconde la misma familia de "voz" y "convocar".</p></div><h3>Ley</h3><div id="g-derecho-1"><ul class="rt-pz"><li><em lang="la">lex, legis</em><span>ley</span></li></ul><p>La raíz <em>leg-</em> se ve bien en "legal" y "legislar". Nuestra "ley" viene de otra forma de la misma palabra, el acusativo <em lang="la">legem</em>.</p></div><h3>Fiscal</h3><div id="g-derecho-2"><ul class="rt-pz"><li><em lang="la">fiscus</em><span>cesta; más tarde, tesoro público</span></li></ul><p>Columela, nacido en la actual Cádiz, llama así a las cestas de la almazara. Cicerón, a las que llevaban dinero. El nombre pasó de la cesta a los fondos y de ahí nos llegan "fisco" y "fiscal".</p></div><h3>Jurado</h3><div id="g-derecho-3"><ul class="rt-pz"><li><em lang="la">iurare</em><span>jurar</span></li></ul><p>El nombre conserva el compromiso solemne de quienes forman parte de él.</p></div><h3>Democracia</h3><div id="g-derecho-4"><ul class="rt-pz"><li><em lang="grc">δῆμος</em><span>pueblo</span></li><li><em lang="grc">κράτος</em><span>poder</span></li></ul><p>¿Reconoces la segunda raíz en "aristocracia"?</p></div><h3>Amnistía</h3><div id="g-derecho-5"><ul class="rt-pz"><li><em lang="grc">ἀμνηστία</em><span>olvido</span></li></ul><p>El parentesco entre las palabras es lingüístico. Sus usos actuales son distintos.</p></div><h3>Reto final</h3><div id="g-derecho-x"><h4>Vuestras propias normas</h4><p>En griego, <em lang="grc">αὐτός</em> significa "uno mismo" y <em lang="grc">νόμος</em>, "ley". ¿Qué idea encierra "autonomía"?</p><details><summary>Comprobar mi respuesta</summary><p>La de darse a uno mismo sus propias normas. Ahora, en clase: pensad una norma que el grupo pueda acordar por su cuenta y otra que no dependa de vosotros.</p></details></div></details>
+      <details class="rt-glos" id="glosario-psicologia"><summary>Psicología: las seis palabras y el reto final, con las respuestas</summary><h3>Psicología</h3><div id="g-psicologia-0"><ul class="rt-pz"><li><em lang="grc">ψυχή</em><span>aliento, alma</span></li><li><em lang="grc">-λογία</em><span>estudio</span></li></ul><p>Hoy la psicología estudia la conducta y los procesos mentales.</p></div><h3>Fobia</h3><div id="g-psicologia-1"><ul class="rt-pz"><li><em lang="grc">ἀράχνη</em><span>araña</span></li><li><em lang="grc">φόβος</em><span>miedo</span></li></ul><p>Cambia la primera pieza y tendrás otro miedo.</p></div><h3>Hipnosis</h3><div id="g-psicologia-2"><ul class="rt-pz"><li><em lang="grc">ὕπνος</em><span>sueño</span></li></ul><p>El término moderno se formó en el siglo XIX a partir de la palabra griega. Aun así, estar hipnotizado y dormir son cosas distintas.</p></div><h3>Atención</h3><div id="g-psicologia-3"><ul class="rt-pz"><li><em lang="la">ad</em><span>hacia</span></li><li><em lang="la">tendere</em><span>tender</span></li></ul><p>Al atender diriges la mente hacia algo, como cuando sigues una voz entre muchas.</p></div><h3>Memoria</h3><div id="g-psicologia-4"><ul class="rt-pz"><li><em lang="la">memoria</em><span>recuerdo</span></li></ul><p>Al conmemorar un acontecimiento, lo traemos a la memoria. Un memorial también mantiene vivo un recuerdo.</p></div><h3>Introspección</h3><div id="g-psicologia-5"><ul class="rt-pz"><li><em lang="la">intro</em><span>hacia dentro</span></li><li><em lang="la">specere</em><span>mirar</span></li></ul><p>Mirar hacia dentro es una metáfora. Al preguntarte por qué te ha molestado una frase, diriges la mirada hacia tu propia experiencia.</p></div><h3>Reto final</h3><div id="g-psicologia-x"><h4>Desde lo alto</h4><p>Una acrópolis es la parte alta de una ciudad griega. Con esa pista y lo que sabes de <em>-fobia</em>, ¿a qué teme alguien con acrofobia?</p><details><summary>Comprobar mi respuesta</summary><p>A las alturas. Las dos palabras llevan el griego <em lang="grc">ἄκρος</em>, "lo más alto", "extremo".</p></details></div></details>
+      <details class="rt-glos" id="glosario-astronomia"><summary>Astronomía: las seis palabras y el reto final, con las respuestas</summary><h3>Planeta</h3><div id="g-astronomia-0"><ul class="rt-pz"><li><em lang="grc">πλανήτης</em><span>errante</span></li></ul><p>Si dibujas la posición de Marte junto a las mismas estrellas en distintas fechas, verás su recorrido.</p></div><h3>Cometa</h3><div id="g-astronomia-1"><ul class="rt-pz"><li><em lang="grc">κομήτης</em><span>de larga cabellera</span></li></ul><p>No confundas cabellera y cola. La cabellera, o coma, es la nube que rodea el núcleo. La cola es el material que se aleja de ella en sentido opuesto al Sol.</p></div><h3>Galaxia</h3><div id="g-astronomia-2"><ul class="rt-pz"><li><em lang="grc">γάλα, γάλακτος</em><span>leche</span></li><li><em lang="la">lac, lactis</em><span>leche</span></li></ul><p>Una palabra es griega y la otra, latina. Nuestra galaxia se llama Vía Láctea. Desde la Tierra vemos parte de ella como una franja blanquecina.</p></div><h3>Satélite</h3><div id="g-astronomia-3"><ul class="rt-pz"><li><em lang="la">satelles, satellitis</em><span>acompañante, escolta</span></li></ul><p>La Luna acompaña a la Tierra en su viaje alrededor del Sol.</p></div><h3>Telescopio</h3><div id="g-astronomia-4"><ul class="rt-pz"><li><em lang="grc">τῆλε</em><span>lejos</span></li><li><em lang="grc">σκοπεῖν</em><span>observar</span></li></ul><p>Los griegos no tuvieron telescopios, pero sí un adjetivo, <em lang="grc">τηλεσκόπος</em>, "que ve de lejos".</p></div><h3>Constelación</h3><div id="g-astronomia-5"><ul class="rt-pz"><li><em lang="la">stella</em><span>estrella</span></li></ul><p>Hoy una constelación es una región del cielo. Las líneas que dibujamos entre estrellas ayudan a localizarla, aunque esas estrellas estén a distancias muy distintas de nosotros.</p></div><h3>Reto final</h3><div id="g-astronomia-x"><h4>La pieza que permanece</h4><p>Cambia <em>tele-</em> por <em>micro-</em>, del griego <em lang="grc">μικρός</em>, "pequeño". ¿Qué instrumento obtienes? ¿Qué pieza no se ha movido?</p><details><summary>Comprobar mi respuesta</summary><p>El microscopio. Se conserva <em>-scopio</em>, "observar". Con una sola pieza distinta pasas de mirar galaxias a mirar células.</p></details></div></details>
+    </div>
+    <div class="rt-mas">
+      <p class="rt-voc">¿Te ha picado la curiosidad? Descubre qué se hace en <a href="../4eso/">Latín de 4.º de ESO</a> y en <a href="../griego/">Griego de Bachillerato</a>.</p>
+      <p>Para seguir jugando: <a href="../etimologia/">Hablas latín sin saberlo</a>, con palabras hermanas y familias.</p>
+      <p><a href="../descargas/seis-retos-sin-conexion.html" download>Descargar los seis retos para jugar sin conexión</a>. Es un solo archivo: ábrelo con el navegador.</p>
+      <p>Tus resultados solo se guardan mientras tengas abierta esta página. No se piden ni se envían datos personales.</p>
+      <details><summary>Fuentes para saber más</summary><ul><li><a href="https://dle.rae.es/icono" target="_blank" rel="noopener">Diccionario de la lengua española: "icono", "audio", "video" y las demás<span class="vh"> (se abre en una pestaña nueva)</span></a></li><li><a href="https://dicciomed.usal.es/palabra/musculo" target="_blank" rel="noopener">Dicciomed, diccionario médico-biológico, histórico y etimológico: "músculo" y las demás<span class="vh"> (se abre en una pestaña nueva)</span></a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6935745" target="_blank" rel="noopener">Historia de la palabra griega que dio "neurona", en la revista Brain (en inglés)<span class="vh"> (se abre en una pestaña nueva)</span></a></li><li><a href="https://mathshistory.st-andrews.ac.uk/Miller/mathword/s/" target="_blank" rel="noopener">MacTutor, entrada "Surd" (en inglés)<span class="vh"> (se abre en una pestaña nueva)</span></a></li><li><a href="https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionary-entries.atlas_v1%3Alat.ls.perseus-eng2-n18232/" target="_blank" rel="noopener">Diccionario latino de Lewis y Short, <i lang="la">fiscus</i> (en inglés)<span class="vh"> (se abre en una pestaña nueva)</span></a></li><li><a href="https://dicciomed.usal.es/palabra/hipnosis" target="_blank" rel="noopener">Dicciomed: "hipnosis"<span class="vh"> (se abre en una pestaña nueva)</span></a></li><li><a href="https://www.sea-astronomia.es/glosario/constelacion" target="_blank" rel="noopener">Sociedad Española de Astronomía: "constelación"<span class="vh"> (se abre en una pestaña nueva)</span></a></li><li><a href="https://www.sea-astronomia.es/glosario/cometa" target="_blank" rel="noopener">Sociedad Española de Astronomía: "cometa"<span class="vh"> (se abre en una pestaña nueva)</span></a></li></ul></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<script>
+(function(){
+  /* Las explicaciones se leen del glosario escrito en la página: el texto está una sola vez. */
+  var T=[{"id":"movil","t":"Tu móvil","i":"M10 3H30V37H10ZM17 7H23M18 33H22","k":[2,0,1,1,0,2],"p":[["Teléfono","Si tradujeras las dos piezas griegas de \"teléfono\", ¿qué leerías?",["Una voz muy fuerte","Una voz escrita","Una voz a distancia"],"<em lang=\"grc\">τῆλε<\/em>, lejos + <em lang=\"grc\">φωνή<\/em>, voz, sonido","M6 3H3Q2 18 20 21L21 16L15 14L13 16Q8 14 7 10L10 8Z"],["Móvil","Si en Roma hubieras llamado <em lang=\"la\">mobilis<\/em> a un objeto, ¿qué habrías dicho de él?",["Que podía moverse","Que cabía en la mano","Que era muy caro"],"<em lang=\"la\">mobilis<\/em>, que puede moverse","M6 2H18V22H6ZM10 19H14M10 5H14"],["Icono","Tocas el dibujo de un sobre para abrir el correo. ¿Qué significa el griego <em lang=\"grc\">εἰκών<\/em>, del que viene \"icono\"?",["Mensaje","Imagen","Puerta"],"<em lang=\"grc\">εἰκών<\/em>, imagen","M3 3H10V10H3ZM14 3H21V10H14ZM3 14H10V21H3ZM14 14H21V21H14Z"],["Fotografía","En \"fotografía\", la segunda parte alude a escribir o dibujar. ¿Con qué dibuja la cámara?",["Con tinta","Con luz","Con sombras"],"<em lang=\"grc\">φῶς, φωτός<\/em>, luz + <em lang=\"grc\">γράφω<\/em>, escribo, dibujo","M2 7H7L9 4H15L17 7H22V20H2ZM16 13A4 4 0 1 1 8 13A4 4 0 1 1 16 13"],["Audio","Te llega un mensaje de voz. Si un romano dijera <em lang=\"la\">audio<\/em>, ¿cómo lo traducirías?",["Yo oigo","Yo hablo","Yo envío"],"<em lang=\"la\">audio<\/em>, yo oigo","M2 10V14M6 6V18M10 2V22M14 7V17M18 5V19M22 10V14"],["Vídeo","También <em lang=\"la\">video<\/em> es una forma verbal latina. ¿Qué diría en castellano quien la pronunciase?",["Yo recuerdo","Yo grabo","Yo veo"],"<em lang=\"la\">video<\/em>, yo veo","M2 5H16V19H2ZM16 10L22 6V18L16 14"]]},{"id":"medicina","t":"Medicina","i":"M20 35Q-5 16 8 7Q15 3 20 12Q25 3 32 7Q45 16 20 35M2 20H14L17 15L21 25L24 20H38","k":[1,2,0,2,1,0],"p":[["Cardiología","Si reconoces la raíz de \"cardiología\", ¿qué órgano identificas en \"electrocardiograma\"?",["El pulmón","El corazón","El cerebro"],"<em lang=\"grc\">καρδία<\/em>, corazón + <em lang=\"grc\">-λογία<\/em>, estudio"],["Dental","¿Qué sustantivo latino significa \"diente\" y permite reconocer la raíz de \"dental\"?",["<em lang=\"la\">digitus, digiti<\/em>","<em lang=\"la\">dorsum, dorsi<\/em>","<em lang=\"la\">dens, dentis<\/em>"],"<em lang=\"la\">dens, dentis<\/em>, diente"],["Pediatría","¿Qué tienen en común la pediatría y la pedagogía?",["La infancia","El cuidado de los pies","El estudio de la piel"],"<em lang=\"grc\">παῖς, παιδός<\/em>, niño, niña + <em lang=\"grc\">ἰατρεία<\/em>, tratamiento médico"],["Hematología","La hemoglobina da su color rojo a unas células. ¿Qué significa la raíz griega de \"hematología\"?",["Hueso","Piel","Sangre"],"<em lang=\"grc\">αἷμα, αἵματος<\/em>, sangre + <em lang=\"grc\">-λογία<\/em>, estudio"],["Neurología","Hoy <em>neuro-<\/em> se refiere al sistema nervioso. ¿Qué designaba ya <em lang=\"grc\">νεῦρον<\/em> en los poemas de Homero?",["Un hueso","Un tendón","Una vena"],"<em lang=\"grc\">νεῦρον<\/em>, tendón; más tarde, nervio + <em lang=\"grc\">-λογία<\/em>, estudio"],["Músculo","¿Qué animal se esconde en la palabra latina que nos dio \"músculo\"?",["Un ratón","Un caracol","Una rana"],"<em lang=\"la\">mus, muris<\/em>, ratón + <em lang=\"la\">-culus<\/em>, pequeño"]]},{"id":"matematicas","t":"Matemáticas","i":"M3 35L20 4L37 35ZM11 21H29L20 35ZM7 28H11V35","k":[0,2,2,1,0,1],"p":[["Cálculo","Antes de las calculadoras, ¿qué objeto daba nombre al cálculo en latín?",["Una piedrecita","Una regla","Una moneda"],"<em lang=\"la\">calculus<\/em>, piedrecita"],["Dígito","Hay diez dígitos en el sistema decimal. ¿Qué significa en latín <em lang=\"la\">digitus<\/em>?",["Signo","Diez","Dedo"],"<em lang=\"la\">digitus<\/em>, dedo"],["Geometría","Piensa en la geografía y en el termómetro. ¿Qué se medía según el nombre griego de la geometría?",["El tiempo","El calor","La tierra"],"<em lang=\"grc\">γῆ<\/em>, tierra + <em lang=\"grc\">μέτρον<\/em>, medida"],["Pentágono","Dibuja un pentágono y todas sus diagonales. En griego, <em lang=\"grc\">πέντε<\/em> significa \"cinco\". ¿Qué cuenta la raíz <em lang=\"grc\">γωνία<\/em>?",["Los lados","Los ángulos","Las diagonales"],"<em lang=\"grc\">πέντε<\/em>, cinco + <em lang=\"grc\">γωνία<\/em>, ángulo"],["Radio","¿Qué pieza de una bicicleta te ayuda a visualizar el latín <em lang=\"la\">radius<\/em>?",["La varilla que va del centro al aro","La cadena que mueve la rueda","El manillar que marca la dirección"],"<em lang=\"la\">radius<\/em>, varilla, radio de una rueda"],["La raíz de dos","Las matemáticas griegas pasaron al árabe y del árabe al latín. ¿Qué adjetivo latino recibieron por el camino cantidades como √2?",["<em lang=\"la\">caecus<\/em>, \"ciego\"","<em lang=\"la\">surdus<\/em>, \"sordo\"","<em lang=\"la\">invisibilis<\/em>, \"invisible\""],"<em lang=\"grc\">ἄλογος<\/em>, irracional; sin palabra → <em lang=\"ar\" dir=\"rtl\">أصمّ<\/em>, sordo → <em lang=\"la\">surdus<\/em>, sordo"]]},{"id":"derecho","t":"Derecho","i":"M20 3V35M9 36H31M5 10H35M9 10L2 25H16ZM31 10L24 25H38ZM2 25Q9 34 16 25M24 25Q31 34 38 25","k":[1,1,2,0,2,0],"p":[["Abogado","¿Qué hacía un romano cuando buscaba un <em lang=\"la\">advocatus<\/em>?",["Escribir una nueva ley","Llamar a alguien en su ayuda","Pagar una multa"],"<em lang=\"la\">ad<\/em>, hacia + <em lang=\"la\">vocare<\/em>, llamar"],["Ley","Si leyeras <em lang=\"la\">lex, legis<\/em> en un texto romano, ¿qué palabra castellana reconocerías en <em lang=\"la\">legis<\/em>?",["Lejanía","Legislación","Legaña"],"<em lang=\"la\">lex, legis<\/em>, ley"],["Fiscal","Antes de dar nombre al dinero público, ¿qué objeto era un <em lang=\"la\">fiscus<\/em>?",["Un sello","Una balanza","Una cesta"],"<em lang=\"la\">fiscus<\/em>, cesta; más tarde, tesoro público"],["Jurado","¿Qué acción latina se esconde en \"jurado\"?",["Prestar juramento","Repartir los turnos","Tomar notas"],"<em lang=\"la\">iurare<\/em>, jurar"],["Democracia","¿Quién tiene el poder según las dos raíces griegas de \"democracia\"?",["Los jueces","Una sola persona","El pueblo"],"<em lang=\"grc\">δῆμος<\/em>, pueblo + <em lang=\"grc\">κράτος<\/em>, poder"],["Amnistía","¿Qué idea comparte \"amnistía\" con \"amnesia\"?",["El olvido","El castigo","La escritura"],"<em lang=\"grc\">ἀμνηστία<\/em>, olvido"]]},{"id":"psicologia","t":"Psicología","i":"M2 20Q20 -5 38 20Q20 45 2 20ZM27 20A7 7 0 1 1 13 20A7 7 0 1 1 27 20","k":[2,1,0,0,1,2],"p":[["Psicología","Antes de hablar de la mente, ¿qué podía significar la palabra griega <em lang=\"grc\">ψυχή<\/em>?",["Frente","Espejo","Aliento o alma"],"<em lang=\"grc\">ψυχή<\/em>, aliento, alma + <em lang=\"grc\">-λογία<\/em>, estudio"],["Fobia","Una persona con aracnofobia teme a las arañas. ¿Qué significa <em lang=\"grc\">φόβος<\/em>?",["Araña","Miedo","Red"],"<em lang=\"grc\">ἀράχνη<\/em>, araña + <em lang=\"grc\">φόβος<\/em>, miedo"],["Hipnosis","Los griegos personificaron el <em lang=\"grc\">ὕπνος<\/em> en un dios, Hipnos. ¿Qué significa esa palabra?",["Sueño","Silencio","Tiempo"],"<em lang=\"grc\">ὕπνος<\/em>, sueño"],["Atención","Al prestar atención, ¿qué gesto sugiere el latín <em lang=\"la\">attendere<\/em>?",["Tender hacia algo","Cerrar una puerta","Dar un rodeo"],"<em lang=\"la\">ad<\/em>, hacia + <em lang=\"la\">tendere<\/em>, tender"],["Memoria","¿Qué palabra procede de la misma familia latina que \"memoria\"?",["Meditar","Conmemorar","Medir"],"<em lang=\"la\">memoria<\/em>, recuerdo"],["Introspección","Si <em lang=\"la\">intro<\/em> indica \"hacia dentro\" y <em lang=\"la\">specere<\/em> significa \"mirar\", ¿qué haces al practicar la introspección?",["Imitas a otra persona","Anticipas el futuro","Observas tus propios pensamientos"],"<em lang=\"la\">intro<\/em>, hacia dentro + <em lang=\"la\">specere<\/em>, mirar"]]},{"id":"astronomia","t":"Astronomía","i":"M33 20A13 13 0 1 1 7 20A13 13 0 1 1 33 20M7 21C-14 40 30 25 37 13Q40 7 31 12M6 4V10M3 7H9","k":[0,1,0,2,1,2],"p":[["Planeta","Los griegos llamaron \"errantes\" a los planetas. Si los observas durante varias semanas, ¿qué hacen?",["Se mueven respecto a las estrellas de fondo","Desaparecen del cielo cada medianoche","Cambian de tamaño al amanecer"],"<em lang=\"grc\">πλανήτης<\/em>, errante"],["Cometa","¿Qué rasgo humano evoca el nombre griego de un cometa?",["Una sonrisa","Una larga cabellera","Una oreja"],"<em lang=\"grc\">κομήτης<\/em>, de larga cabellera"],["Galaxia","¿Qué alimento se esconde tanto en \"galaxia\" como en \"Vía Láctea\"?",["Leche","Miel","Harina"],"<em lang=\"grc\">γάλα, γάλακτος<\/em>, leche + <em lang=\"la\">lac, lactis<\/em>, leche"],["Satélite","Antes de mirar al cielo, ¿a quién podía llamar un romano <em lang=\"la\">satelles<\/em>?",["A un navegante","A un comerciante","A un acompañante"],"<em lang=\"la\">satelles, satellitis<\/em>, acompañante, escolta"],["Telescopio","Reconoces <em>tele-<\/em> en \"teléfono\". Si <em lang=\"grc\">σκοπεῖν<\/em> significa \"observar\", ¿qué promete el nombre de este instrumento?",["Medir el tiempo","Observar a distancia","Escuchar el cielo"],"<em lang=\"grc\">τῆλε<\/em>, lejos + <em lang=\"grc\">σκοπεῖν<\/em>, observar"],["Constelación","¿Qué palabra latina se reconoce en \"constelación\" y \"estelar\"?",["<em lang=\"la\">sol<\/em>, \"sol\"","<em lang=\"la\">luna<\/em>, \"luna\"","<em lang=\"la\">stella<\/em>, \"estrella\""],"<em lang=\"la\">stella<\/em>, estrella"]]}];
+  var $=function(i){return document.getElementById(i)},solo=T.length===1,mejor=[],actual=-1,n=0,ok=0,res=[],ultimo=-1,ojo=null;
+  var lista=$('rt-lista'),juego=$('rt-juego'),zona=$('rt-zona'),volver=$('rt-volver');
+  var tarj=document.querySelectorAll('.rt-temas a'),glos=document.querySelectorAll('.rt-glos'),L='ABC';
+  function alto(){ var h=document.querySelector('header.top'); return h&&getComputedStyle(h).position==='sticky'?h.offsetHeight:0; }
+  function arriba(el){ window.scrollTo({top:Math.max(0,el.getBoundingClientRect().top+window.scrollY-alto()-12),behavior:'instant'}); }
+  function glosario(i){ [].forEach.call(glos,function(g,j){ g.hidden=i>=0&&i!==j; g.open=false; }); }
+  function menu(foco){
+    quitaAviso();actual=-1;juego.hidden=true;lista.hidden=false;glosario(-1);
+    [].forEach.call(tarj,function(a,i){ a.querySelector('small').textContent=mejor[i]==null?'Reto '+(i+1):'Tu mejor resultado: '+mejor[i]+' de 6'; });
+    var h=mejor.filter(function(x){return x!=null}).length;
+    $('rt-cuenta').textContent=h?(h===6?'¡Has completado los seis retos!':'Has completado '+h+' de 6 retos.'):'Empieza por el que más te llame la atención.';
+    if(foco){ var a=ultimo>=0?tarj[ultimo]:$('rt-t'); a.focus({preventScroll:true}); arriba(ultimo>=0?a:lista); }
+  }
+  function empieza(i,quieto){
+    actual=ultimo=i;n=ok=0;res=[];if(lista) lista.hidden=true;juego.hidden=false;glosario(i);
+    pinta(quieto);
+  }
+  function icono(p,t,c){ var m=p[4]||t.i; return '<svg class="'+c+'" aria-hidden="true" viewBox="0 0 '+(p[4]?'24 24':'40 40')+'" fill="none" stroke="currentColor" stroke-width="'+(p[4]?1.3:1.8)+'" stroke-linejoin="round" stroke-linecap="round"><path d="'+m+'"/></svg>'; }
+  function final(t){
+    mejor[actual]=Math.max(mejor[actual]||0,ok);
+    var sig=-1; for(var k=1;k<T.length&&sig<0;k++) if(mejor[(actual+k)%T.length]==null) sig=(actual+k)%T.length;
+    var b='';
+    if(sig>=0) b+='<a class="btn btn-rojo" href="#'+T[sig].id+'">Siguiente reto: '+T[sig].t+' →</a>';
+    if(!solo) b+='<a class="btn '+(sig<0?'btn-rojo':'btn-borde')+'" href="#temas" id="rt-otro">Elegir otro reto</a>';
+    b+='<button type="button" class="btn btn-borde" id="rt-repite">Repetir este reto</button>';
+    zona.innerHTML='<div class="rt-caja"><p class="rt-paso">'+t.t+' · Reto completado</p><h2 tabindex="-1">Has acertado '+ok+' de 6</h2><p>'+(ok===6?'¡Pleno! Ya reconoces todas estas raíces.':ok>=4?'¡Muy bien! Mira qué escondía cada palabra.':'Lo importante es lo que te llevas: estas raíces te servirán para muchas otras palabras.')+'</p><ul class="rt-res">'+t.p.map(function(p,i){return '<li class="'+(res[i]?'si':'no')+'"><b>'+p[0]+':</b> <span>'+p[3]+'</span><span class="vh">'+(res[i]?' (acertada)':' (fallada)')+'</span></li>'}).join('')+'</ul><div class="rt-extra">'+$('g-'+t.id+'-x').innerHTML+'</div><div class="rt-fin">'+b+'</div></div>';
+    $('rt-repite').onclick=function(){ empieza(actual); };
+  }
+  /* Si el botón queda fuera de la pantalla, un aviso lo dice y lleva hasta él. El texto sigue entero y a su ritmo. */
+  function quitaAviso(){ var a=document.querySelector('.rt-baja'); if(a) a.remove(); if(ojo){ ojo.disconnect();ojo=null; } }
+  function aviso(s){
+    if(!('IntersectionObserver' in window)) return;
+    ojo=new IntersectionObserver(function(v){
+      var fuera=v[v.length-1].intersectionRatio<.35&&s.getBoundingClientRect().top>0,a=document.querySelector('.rt-baja');
+      if(fuera&&!a){
+        a=document.createElement('button');a.type='button';a.className='rt-baja';a.tabIndex=-1;a.setAttribute('aria-hidden','true');a.textContent='Sigue leyendo ↓';
+        a.onclick=function(){ s.scrollIntoView({block:'end',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'}); };
+        zona.appendChild(a);
+      }else if(!fuera&&a) a.remove();
+    },{threshold:.35});
+    ojo.observe(s);
+  }
+  function pinta(quieto){
+    quitaAviso();
+    var t=T[actual];
+    if(n===6) final(t);
+    else{
+      var d=t.p[n];
+      zona.innerHTML='<div class="rt-caja"><p class="rt-paso">'+t.t+' · Palabra '+(n+1)+' de 6</p><div class="rt-barra" aria-hidden="true">'+t.p.map(function(_,j){return '<i class="'+(j<n?(res[j]?'si':'no'):j===n?'ya':'')+'"></i>'}).join('')+'</div><div class="rt-cab">'+icono(d,t,'rt-ico')+'<h2 tabindex="-1">'+d[0]+'</h2></div><p id="rt-preg">'+d[1]+'</p><div class="rt-ops" role="group" aria-labelledby="rt-preg">'+d[2].map(function(o,j){return '<button type="button"><span class="rt-l" aria-hidden="true">'+L[j]+'</span><span>'+o+'</span></button>'}).join('')+'</div><div id="rt-exp" tabindex="-1"></div></div>';
+      var b=zona.querySelectorAll('.rt-ops button'),k=t.k[n];
+      [].forEach.call(b,function(x,j){ x.onclick=function(){
+        var bien=j===k; res[n]=bien; if(bien) ok++;
+        [].forEach.call(b,function(y){ y.disabled=true; });
+        b[k].className='bien'; b[k].insertAdjacentHTML('beforeend','<span class="vh">(correcta)</span>');
+        if(!bien){ x.className='mal'; x.insertAdjacentHTML('beforeend','<span class="vh">(tu respuesta)</span>'); }
+        var e=$('rt-exp');
+        e.innerHTML='<p><b>'+(bien?'¡Acierto!':'Esta vez no. Es la '+L[k]+': ')+'</b>'+(bien?'':d[2][k]+'.')+'</p>'+$('g-'+t.id+'-'+n).innerHTML;
+        var s=document.createElement('button');s.type='button';s.className='btn btn-rojo';s.id='rt-sig';s.textContent=n===5?'Ver el resultado':'Siguiente palabra →';
+        s.onclick=function(){ n++;pinta(); };
+        e.parentNode.appendChild(s);
+        e.focus({preventScroll:true});
+        /* Se baja lo justo para ver el botón, sin esconder el principio de la explicación bajo la cabecera. */
+        var tapa=alto()?document.querySelector('header.top').getBoundingClientRect().bottom:0;
+        var falta=s.getBoundingClientRect().bottom+16-window.innerHeight,hueco=e.getBoundingClientRect().top-tapa-12;
+        if(falta>0&&hueco>0) window.scrollBy(0,Math.min(falta,hueco));
+        aviso(s);
+      }; });
+    }
+    if(!quieto){ zona.querySelector('h2').focus({preventScroll:true});arriba(juego); }
+  }
+  if(solo){ empieza(0,true); return; }
+  /* Cada reto tiene su dirección (#medicina, por ejemplo): el botón Atrás del móvil vuelve a la lista. */
+  function ruta(e){
+    var h=location.hash.slice(1),i=T.map(function(t){return t.id}).indexOf(h);
+    if(i>=0) empieza(i); else if(h===''||h==='temas') menu(!!e);
+  }
+  window.addEventListener('hashchange',ruta);
+  lista.querySelector('.rt-temas').hidden=false;menu(false);ruta();
+})();
+</script>
+
+<div class="greca" aria-hidden="true"></div>
+<div class="greca" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <div><b>IES Sabinar</b><p>C/ Pío Baroja, 1 · 04740 Roquetas de Mar (Almería) · <a href="https://www.google.com/maps/search/?api=1&amp;query=IES+Sabinar+Roquetas+de+Mar" target="_blank" rel="noopener">Ver en el mapa<span class="vh"> (se abre en una pestaña nueva)</span></a><br><a href="https://www.ies-sabinar.com/" target="_blank" rel="noopener">www.ies-sabinar.com<span class="vh"> (se abre en una pestaña nueva)</span></a></p></div>
+    <div class="pie-nav"><b>En esta web</b><ul><li><a href="../familias/">Información para familias</a></li><li><a href="../#alumnos">Información para alumnos</a></li><li><a href="../4eso/">Latín en 4.º de ESO</a></li><li><a href="../bachillerato/">Bachillerato de Humanidades</a></li><li><a href="../adultos/">Bachillerato para personas adultas</a></li><li><a href="../pau/">Preparar la PAU</a></li><li><a href="../pau/literatura/">Literatura de 2.º de Bachillerato</a></li><li><a href="../aprende/">Aprende y juega</a></li><li><a href="../galeria/">Arte de Grecia y Roma</a></li><li><a href="../etimologia/">Etimología latina</a></li><li><a href="../noticias/">Noticias</a></li><li><a href="../programaciones/">Programaciones</a></li><li><a href="../profesorado/">Para el profesorado</a></li><li><a href="https://www.ies-sabinar.com/recursos/10/latin-y-griego" target="_blank" rel="noopener">Biblioteca de recursos del centro<span class="vh"> (se abre en una pestaña nueva)</span></a></li></ul></div>
+    <div><b>Contacto</b><p>Teléfono: <a href="tel:+34950156783">950 156 783</a><br><a href="mailto:tic@correo.ies-sabinar.com">tic@correo.ies-sabinar.com</a></p></div>
+    <p class="legal">Web del Departamento de Latín y Griego del IES Sabinar. No usa cookies: solo recoge estadísticas de visitas anónimas (GoatCounter). Actualizada en diciembre de 2026.</p>
+    <p class="hecho">Hecho <i lang="la">gratis et amore</i> en Roquetas de Mar</p>
+  </div>
+</footer>
+
+<script src="../anim.js?v=20261205" defer></script>
+<script data-goatcounter="https://latinygriegosabinar.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
