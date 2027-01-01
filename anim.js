@@ -174,12 +174,18 @@
   '.amp button{position:absolute;background:rgba(27,23,20,.75);color:#FFF8EC;border:1px solid #C9923A;border-radius:999px;width:46px;height:46px;font-size:24px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}'+
   '.amp button[hidden]{display:none}.amp button:hover{background:#8E2A22}.amp button:focus-visible{outline:3px solid #FFF8EC;outline-offset:2px}'+
   '.amp-x{top:12px;right:14px}.amp-a{left:12px;top:50%;transform:translateY(-50%)}.amp-s{right:12px;top:50%;transform:translateY(-50%)}'+
-  '@media (max-width:620px){.amp-c{padding:56px 8px 14px}.amp-a,.amp-s{top:auto;bottom:12px;transform:none}.amp-c img{max-height:calc(100vh - 190px)}}';
+  '.amp-c img{flex:0 999 auto;min-height:90px}.amp-p{flex:0 1 auto;overflow-y:auto;min-height:60px}'+
+  '.amp-p .amp-t{font-size:13.5px}.amp-p .amp-t a{display:inline-block;padding:4px 12px}.amp b.amp-n{display:inline-block;margin:0}'+
+  '.amp-b{position:absolute;width:1px;height:1px;margin:0;padding:0;border:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;background:none;color:#FFF8EC;font:600 15px/1.2 inherit;cursor:zoom-in}'+
+  '.amp-b:focus{clip-path:none;overflow:visible;outline:3px solid #8E2A22;outline-offset:3px;box-shadow:0 0 0 3px #FFF8EC}'+
+  '.amp-b:focus span{position:absolute;right:8px;bottom:8px;background:#1B1714;border:1px solid #C9923A;border-radius:999px;padding:10px 16px;white-space:nowrap}'+
+  '@media print{.amp-b{display:none}}'+
+  '@media (max-width:620px){.amp-p .amp-t a{padding:12px 14px}.amp .amp-c{padding-bottom:66px}.amp-c{padding:56px 8px 14px}.amp-a,.amp-s{top:auto;bottom:12px;transform:none}.amp-c img{max-height:calc(100vh - 190px)}}';
   document.head.appendChild(css);
   var lista=[], i=0, dlg, im, pp;
   function crear(){
     dlg=document.createElement('dialog'); dlg.className='amp'; dlg.setAttribute('aria-label','Imagen ampliada');
-    dlg.innerHTML='<div class="amp-c"><img alt=""><p class="amp-p"></p></div>'+
+    dlg.innerHTML='<div class="amp-c"><img alt=""><p class="amp-p" aria-live="polite"></p></div>'+
       '<button type="button" class="amp-x" aria-label="Cerrar" autofocus>✕</button>'+
       '<button type="button" class="amp-a" aria-label="Imagen anterior">‹</button>'+
       '<button type="button" class="amp-s" aria-label="Imagen siguiente">›</button>';
@@ -190,17 +196,22 @@
     dlg.querySelector('.amp-s').onclick=function(){ ver(i+1); };
     im.onclick=function(){ dlg.close(); };
     dlg.addEventListener('click',function(e){ if(e.target===dlg||e.target.classList.contains('amp-c')) dlg.close(); });
-    dlg.addEventListener('keydown',function(e){ if(e.key==='ArrowLeft') ver(i-1); if(e.key==='ArrowRight') ver(i+1); });
+    dlg.addEventListener('keydown',function(e){ if(e.key==='ArrowLeft') ver(i-1); if(e.key==='ArrowRight') ver(i+1);
+      if(/^Arrow/.test(e.key)) e.stopPropagation(); /* en los libros, las flechas cambiarían además de capítulo */
+      if(e.key==='ArrowDown'||e.key==='ArrowUp'){ pp.scrollTop+=e.key==='ArrowDown'?40:-40; e.preventDefault(); } });
     var x0=null;
-    dlg.addEventListener('touchstart',function(e){ x0=e.touches[0].clientX; },{passive:true});
+    dlg.addEventListener('touchstart',function(e){ x0=e.touches.length===1?e.touches[0].clientX:null; },{passive:true});
     dlg.addEventListener('touchend',function(e){ if(x0===null) return; var d=e.changedTouches[0].clientX-x0; if(Math.abs(d)>50) ver(d<0?i+1:i-1); x0=null; });
   }
   function ver(n){
     if(!lista.length) return;
     i=(n+lista.length)%lista.length;
-    var img=lista[i];
+    var img=lista[i], foco=pp.contains(document.activeElement);
     im.src=grande(img); im.alt=img.getAttribute('alt')||'';
-    pp.innerHTML=pie(img)+(lista.length>1?'<b class="amp-n">'+(i+1)+' de '+lista.length+'</b>':'');
+    pp.innerHTML=pie(img)+(lista.length>1?'<b class="amp-n">'+(i+1)+' de '+lista.length+'</b>':'')+
+      '<span class="amp-t"><a href="'+im.src.replace(/"/g,'%22')+'" target="_blank" rel="noopener">Ver a tamaño completo<span class="vh"> (se abre en una pestaña nueva)</span></a></span>';
+    pp.scrollTop=0;
+    if(foco) pp.querySelector('.amp-t a').focus(); /* el pie se rehace: si el foco estaba en un enlace suyo, no se pierde */
     var varias=lista.length>1;
     dlg.querySelector('.amp-a').hidden=!varias; dlg.querySelector('.amp-s').hidden=!varias;
   }
@@ -209,8 +220,72 @@
     lista=[].filter.call(raiz.querySelectorAll('img'),function(img){ return ampliable(img)&&grandeVisible(img); });
     lista.forEach(function(img){ img.classList.add('amp-ok'); });
   }
+  /* Teclado y lectores de pantalla en las fotos sueltas. Solo llevan botón las que de verdad se ven mayores en el visor.
+     Las demás se alcanzan desde él con las flechas. No se ve hasta que recibe el foco.
+     data-ampliar="si" o "no" en la imagen cambia la decisión. */
+  function ancho(img){
+    var m=img.naturalWidth||0;
+    (img.getAttribute('srcset')||'').split(',').forEach(function(p){ m=Math.max(m,parseInt(p.trim().split(/\s+/)[1])||0); });
+    return Math.max(m,img.getAttribute('srcset')?0:parseInt(img.getAttribute('width'))||0);
+  }
+  function propio(f){ return !!f&&[].some.call(f.querySelectorAll('a[href]'),function(a){ return /^\s*ampliar/i.test(a.textContent); }); }
+  function necesita(img){
+    var d=img.getAttribute('data-ampliar'); if(d) return d==='si';
+    if(!(img.getAttribute('alt')||'').trim()||img.closest('a[href],[aria-hidden="true"]')) return false;
+    var f=img.closest('figure'); if(!f||!f.querySelector('figcaption')||f.classList.contains('banda')) return false;
+    if(propio(f)) return false;
+    var r=img.getBoundingClientRect(); if(!r.width){ if(ojo) ojo.observe(img); return false; } /* lo que está plegado u oculto se decide al mostrarse */
+    if(r.width<90) return false;
+    var w=innerWidth>620?innerWidth-128:innerWidth-16, h=innerHeight-(innerWidth>620?150:190);
+    return Math.min(ancho(img),w,h*r.width/r.height)/r.width>=1.3;
+  }
+  var ojo=window.IntersectionObserver&&new IntersectionObserver(function(es){
+    var hay=false;
+    es.forEach(function(x){ if(x.isIntersecting&&x.boundingClientRect.width){ ojo.unobserve(x.target); hay=true; } });
+    if(hay){ preparar(); controles(); }
+  },{rootMargin:'200% 0px'});
+  function colocar(img){ img.ampB.style.cssText='left:'+img.offsetLeft+'px;top:'+img.offsetTop+'px;width:'+img.offsetWidth+'px;height:'+img.offsetHeight+'px'; }
+  function boton(img){
+    if(img.ampB) return;
+    var b=document.createElement('button'), s=document.createElement('span'), tras=img.parentNode.tagName==='PICTURE'?img.parentNode:img;
+    b.type='button'; b.className='amp-b'; b.setAttribute('aria-haspopup','dialog');
+    b.setAttribute('aria-label','Ampliar imagen: '+img.getAttribute('alt')); s.textContent='Ampliar'; b.appendChild(s);
+    b.addEventListener('focus',function(){ colocar(img); });
+    b.addEventListener('blur',function(){ b.style.cssText=''; });
+    b.addEventListener('click',function(e){ e.stopPropagation(); img.click(); });
+    tras.parentNode.insertBefore(b,tras.nextSibling); img.ampB=b;
+  }
+  function controles(){
+    var sueltas=lista.filter(function(img){ return !img.closest('a[href]'); }), con=sueltas.filter(necesita);
+    con.forEach(boton);
+    /* Cada parte a la vista (la página, o el capítulo abierto de un libro) tiene al menos una entrada al visor o un enlace propio. */
+    var zonas=[], tiene=[], primera=[];
+    lista.forEach(function(img){
+      if(img.getBoundingClientRect().width<90) return;
+      var z=img.closest('.dr-cap')||raiz, k=zonas.indexOf(z), f=img.closest('figure');
+      if(k<0){ k=zonas.push(z)-1; tiene[k]=false; primera[k]=null; }
+      if(img.ampB||img.closest('a[href]')||propio(f)) tiene[k]=true;
+      else if(!primera[k]&&(img.getAttribute('alt')||'').trim()) primera[k]=img;
+    });
+    primera.forEach(function(img,k){ if(img&&!tiene[k]) boton(img); });
+  }
   preparar();
-  window.addEventListener('load',preparar);
+  window.addEventListener('load',function(){ preparar(); controles(); });
+  /* Se repasa al girar el dispositivo, al cambiar la ventana o el zoom, y al cargarse una foto diferida, cuyo tamaño no se conocía. Los botones nunca se repiten. */
+  var espera;
+  function repasar(){
+    clearTimeout(espera);
+    espera=setTimeout(function(){
+      preparar(); controles();
+      [].forEach.call(raiz.querySelectorAll('img'),function(img){
+        var b=img.ampB, w=img.offsetWidth; if(!b) return;
+        b.hidden=w>0&&w<90; /* reducida a miniatura, el visor no la abre */
+        if(b===document.activeElement) colocar(img);
+      });
+    },150);
+  }
+  window.addEventListener('resize',repasar);
+  raiz.addEventListener('load',function(e){ if(e.target.tagName==='IMG') repasar(); },true);
   raiz.addEventListener('click',function(e){
     if(e.defaultPrevented||!e.target.closest) return;
     var img=e.target.closest('img.amp-ok'), a=e.target.closest('a[href]');
