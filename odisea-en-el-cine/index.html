@@ -65,6 +65,7 @@ main > section > .wrap{max-width:908px}
 @media (min-width:480px){.od-gal{grid-template-columns:repeat(2,1fr)}}
 @media (min-width:720px){.od-gal{grid-template-columns:repeat(3,1fr)}.od-gal.dos{grid-template-columns:repeat(2,1fr)}.od-gal .ancha{grid-column:span 2}.od-gal .ancha img{aspect-ratio:2.058/1}}
 .od-intro{display:flex;flex-wrap:wrap;gap:28px 44px;align-items:center}
+.od-intro video:focus-visible,.od-intro video:focus,.od-intro video:focus-within{outline:3px solid var(--rojo);outline-offset:3px}
 </style>
 </head>
 <body>
@@ -133,12 +134,8 @@ main > section > .wrap{max-width:908px}
       <a class="g-item ancha" href="la-sala-llena-2.jpg"><img src="la-sala-llena-2.jpg" loading="lazy" decoding="async" alt="La sala del cine llena de alumnos, vista desde la pantalla"><span>Casi cien alumnos, a punto de empezar</span></a>
       <a class="g-item" href="saludando-desde-la-sala.jpg"><img src="saludando-desde-la-sala-600.jpg" loading="lazy" decoding="async" alt="Alumnos sentados en la sala saludan con la mano, vistos desde el lateral"><span>Saludando desde la sala, antes de empezar</span></a>
     </div>
-    <h3 id="pantalla" style="font-size:24px;color:var(--rojo-osc);margin:34px 0 0">Y en la pantalla, Homero</h3>
-    <div class="galeria od-gal dos">
-      <a class="g-item" href="la-nave-en-la-pantalla.jpg"><img src="la-nave-en-la-pantalla-600.jpg" loading="lazy" decoding="async" alt="Fotograma de la película en la pantalla del cine: la nave de Odiseo con la vela roja"><span>La nave de Odiseo, con su vela roja</span></a>
-      <a class="g-item" href="odiseo-en-la-pantalla.jpg"><img src="odiseo-en-la-pantalla-600.jpg" loading="lazy" decoding="async" alt="Fotograma de la película en la pantalla del cine: Odiseo con casco"><span>Odiseo, con su casco</span></a>
-    </div>
-    <p class="nota" style="margin-top:18px;font-size:14.5px;color:#6b5d4f">Pulsa una foto para verla en grande. Fotos del profesorado del Departamento de Latín y Griego. Fotogramas de la película: <i>La Odisea</i> (Christopher Nolan, Universal Pictures, 2026), fotografiados en la sala con fines educativos.</p>
+    <p id="pantalla" style="margin:26px 0 0">Las imágenes de la película puedes verlas en el <a href="#pelicula">tráiler oficial</a>, más abajo en esta misma página.</p>
+    <p class="nota" style="margin-top:18px;font-size:14.5px;color:#6b5d4f">Pulsa una foto para verla en grande. Fotos del profesorado del Departamento de Latín y Griego. Los rostros de las demás personas se han difuminado.</p>
   </div>
 </section>
 <section class="od-sec" id="gracias">
@@ -391,6 +388,16 @@ document.getElementById('od-trailer').addEventListener('click',function(){
   </div>
 </footer>
 
+<script>
+/* Accesibilidad: con el teclado (Intro) o pulsando el pie, la foto se abre en el visor, igual que con el ratón. */
+document.querySelectorAll('.od-gal a.g-item').forEach(function(a){
+  a.addEventListener('click',function(e){
+    if(e.target.closest('img')) return;
+    var img=a.querySelector('img.amp-ok'); if(!img) return;
+    e.preventDefault(); img.click();
+  });
+});
+</script>
 <script src="../anim.js?v=20261219" defer></script>
 <script data-goatcounter="https://latinygriegosabinar.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
