@@ -388,16 +388,6 @@ document.getElementById('od-trailer').addEventListener('click',function(){
   </div>
 </footer>
 
-<script>
-/* Accesibilidad: con el teclado (Intro) o pulsando el pie, la foto se abre en el visor, igual que con el ratón. */
-document.querySelectorAll('.od-gal a.g-item').forEach(function(a){
-  a.addEventListener('click',function(e){
-    if(e.target.closest('img')) return;
-    var img=a.querySelector('img.amp-ok'); if(!img) return;
-    e.preventDefault(); img.click();
-  });
-});
-</script>
 <script src="../anim.js?v=20261219" defer></script>
 <script data-goatcounter="https://latinygriegosabinar.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

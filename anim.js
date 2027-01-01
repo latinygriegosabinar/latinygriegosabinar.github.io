@@ -144,8 +144,9 @@
   var raiz=document.querySelector('main')||document.body;
   function ampliable(img){
     if(img.closest('header,footer,button,dialog,.marca-logo,[data-no-ampliar]')) return false;
-    var a=img.closest('a[href]');
-    if(a && !/\.(jpe?g|png|webp|gif)(\?|#|$)/i.test(a.getAttribute('href'))) return false;
+    var a=img.closest('a[href]'), h=a?a.getAttribute('href'):'';
+    /* Las fichas de Wikimedia (/wiki/File:…jpg) acaban como una imagen, pero son páginas: el enlace debe abrirse. */
+    if(a && (/\/wiki\//i.test(h) || !/\.(jpe?g|png|webp|gif)(\?|#|$)/i.test(h))) return false;
     return true;
   }
   function grande(img){
@@ -171,7 +172,7 @@
   '.amp-p .od-cr,.amp-p .cred,.amp-p .not-cred{color:#BFAF98}.amp-p .od-cr a,.amp-p .cred a{color:#BFAF98}'+
   '.amp b.amp-n{display:block;font-size:13px;color:#C9923A;font-weight:600;margin-top:4px}'+
   '.amp button{position:absolute;background:rgba(27,23,20,.75);color:#FFF8EC;border:1px solid #C9923A;border-radius:999px;width:46px;height:46px;font-size:24px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}'+
-  '.amp button:hover{background:#8E2A22}.amp button:focus-visible{outline:3px solid #FFF8EC;outline-offset:2px}'+
+  '.amp button[hidden]{display:none}.amp button:hover{background:#8E2A22}.amp button:focus-visible{outline:3px solid #FFF8EC;outline-offset:2px}'+
   '.amp-x{top:12px;right:14px}.amp-a{left:12px;top:50%;transform:translateY(-50%)}.amp-s{right:12px;top:50%;transform:translateY(-50%)}'+
   '@media (max-width:620px){.amp-c{padding:56px 8px 14px}.amp-a,.amp-s{top:auto;bottom:12px;transform:none}.amp-c img{max-height:calc(100vh - 190px)}}';
   document.head.appendChild(css);
@@ -211,7 +212,12 @@
   preparar();
   window.addEventListener('load',preparar);
   raiz.addEventListener('click',function(e){
-    var img=e.target.closest&&e.target.closest('img.amp-ok'); if(!img) return;
+    if(e.defaultPrevented||!e.target.closest) return;
+    var img=e.target.closest('img.amp-ok'), a=e.target.closest('a[href]');
+    /* Con el teclado (Intro) o al pulsar el pie, el clic llega al enlace y no a la foto: se busca la foto que contiene. */
+    if(!img&&a) img=a.querySelector('img.amp-ok');
+    if(!img) return;
+    if(a&&(e.ctrlKey||e.metaKey||e.shiftKey)) return; /* abrir en otra pestaña o ventana sigue funcionando */
     preparar(); lista=lista.filter(function(x){ return x.getBoundingClientRect().width>=90; });
     var n=lista.indexOf(img); if(n<0) return;
     e.preventDefault();
